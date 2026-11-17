@@ -74,11 +74,11 @@ run = [
 
 [workspace-to-monitor-force-assignment]
 # Can find these out using `aerospace list-monitors`
-1 = ["D32u-40", "DELL U3421WE", "DELL P2720DC", "T27hv-20", "LEN T34w-20", "T34w-30"]
+1 = ["D32u-40", "DELL U3421WE", "DELL P2720DC", "T27hv-20", "LEN T34w-20", "T34w-30", "LEN P27h-10"]
 2 = ["main", "Built-in Retina Display"]
-4 = ["D32u-40", "DELL U3421WE", "DELL P2720DC", "T27hv-20", "LEN T34w-20", "T34w-30"]
+4 = ["D32u-40", "DELL U3421WE", "DELL P2720DC", "T27hv-20", "LEN T34w-20", "T34w-30", "LEN P27h-10"]
 5 = ["main", "Built-in Retina Display"]
-7 = ["D32u-40", "DELL U3421WE", "DELL P2720DC", "T27hv-20", "LEN T34w-20", "T34w-30"]
+7 = ["D32u-40", "DELL U3421WE", "DELL P2720DC", "T27hv-20", "LEN T34w-20", "T34w-30", "LEN P27h-10"]
 8 = ["main", "Built-in Retina Display"]
 
 # 'main' binding mode declaration
