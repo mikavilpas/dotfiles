@@ -13,6 +13,21 @@ return {
       -- neovim detects ~/.aws/config and similar files as confini, which has
       -- no parser of its own. The ini parser highlights it.
       vim.treesitter.language.register("ini", "confini")
+
+      -- Restricts the injections in after/queries/toml/injections.scm to mise
+      -- config files, so `run = "..."` in other TOML files stays plain.
+      -- https://mise.jdx.dev/mise-cookbook/neovim.html
+      require("vim.treesitter.query").add_predicate("is-mise?", function(_, _, bufnr, _)
+        local filepath = vim.fs.normalize(vim.api.nvim_buf_get_name(tonumber(bufnr) or 0))
+        local filename = vim.fn.fnamemodify(filepath, ":t")
+        return filename:match("^%.?mise.*%.toml$") ~= nil
+          or filepath:match("/%.?mise/config%.toml$") ~= nil
+          or filepath:match("/%.?mise/config%.local%.toml$") ~= nil
+          or filepath:match("/%.?mise/config%.[^/]+%.toml$") ~= nil
+          or filepath:match("/%.config/mise/mise%.toml$") ~= nil
+          or filepath:match("/%.config/mise/mise%.local%.toml$") ~= nil
+          or filepath:match("/%.?mise/conf%.d/[^/]+%.toml$") ~= nil
+      end, { force = true, all = false })
     end,
     ---@type TSConfig
     ---@diagnostic disable-next-line: missing-fields
@@ -27,6 +42,7 @@ return {
         "javascript",
         "json",
         "just",
+        "kdl", -- mise `#USAGE` comments
         "lua",
         "make",
         "markdown",
