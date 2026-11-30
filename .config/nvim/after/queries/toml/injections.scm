@@ -1,14 +1,14 @@
 ; extends
 
-; Highlight the scripts in mise `run` keys, using the shell (or the shebang's
-; language) of the script.
+; Highlight the scripts in mise `run` and tool `postinstall` keys, using the
+; shell (or the shebang's language) of the script.
 ; https://mise.jdx.dev/mise-cookbook/neovim.html
 ;
 ; The `is-mise?` predicate is defined in lua/plugins/nvim-treesitter.lua
 
 ; Multiline script with an `env` shebang
 (pair
-  (bare_key) @key (#eq? @key "run")
+  (bare_key) @key (#any-of? @key "run" "postinstall")
   [
     (string) @injection.content @injection.language ; run = "..."
     (array (string) @injection.content @injection.language) ; run = ["...", ...]
@@ -22,7 +22,7 @@
 
 ; Multiline script with a direct shebang
 (pair
-  (bare_key) @key (#eq? @key "run")
+  (bare_key) @key (#any-of? @key "run" "postinstall")
   [
     (string) @injection.content @injection.language
     (array (string) @injection.content @injection.language)
@@ -36,7 +36,7 @@
 
 ; Multiline script without a shebang
 (pair
-  (bare_key) @key (#eq? @key "run")
+  (bare_key) @key (#any-of? @key "run" "postinstall")
   [
     (string) @injection.content
     (array (string) @injection.content)
@@ -51,7 +51,7 @@
 
 ; Single-line command
 (pair
-  (bare_key) @key (#eq? @key "run")
+  (bare_key) @key (#any-of? @key "run" "postinstall")
   [
     (string) @injection.content
     (array (string) @injection.content)
