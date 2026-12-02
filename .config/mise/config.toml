@@ -2,6 +2,9 @@ settings.cargo.binstall = true
 settings.cargo.binstall_only = true
 settings.cargo.binstall_quickinstall = true
 settings.auto_install = false
+# keep in sync with minimumReleaseAge in renovate.json, so that renovate does
+# not propose versions that mise refuses to resolve
+settings.minimum_release_age = "3d"
 # read the pnpm version from `packageManager` in package.json, so that
 # renovate and pnpm/action-setup in CI share the same single source
 settings.idiomatic_version_file_enable_tools = ["pnpm", "node"]

@@ -8,6 +8,7 @@
     "local>mikavilpas/mika-renovate"
   ],
   "commitBodyTable": true,
+  "minimumReleaseAge": "3 days",
   "packageRules": [
     {
       "matchUpdateTypes": ["digest"],
