@@ -1,0 +1,95 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      typescript:
+        specifier: 7.1.0-dev.20261129.1
+        version: 7.1.0-dev.20261129.1
+
+packages:
+
+  '@typescript/typescript-darwin-arm64@7.1.0-dev.20261129.1':
+    resolution: {integrity: sha512-V3C2RahCmiR57P3lgchE+IOQ6Ym2hrCp1odpxBo5eIKLCc+vduTLdJ1WR/eroKZYrEuW+s0fX1xiKoLP3bYhOw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@typescript/typescript-darwin-x64@7.1.0-dev.20261129.1':
+    resolution: {integrity: sha512-rAOh50HC1YkiENNLliER9DBrgB5eVlz0pKQ63Bjbh6GD0QQ6WbL/yNnxUDGS+vNQ8SVgEh6Wm+KGAEosd4nIqQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@typescript/typescript-linux-arm64@7.1.0-dev.20261129.1':
+    resolution: {integrity: sha512-DnM8u6HHuuto/7+GhsWE3KldLzp8n0p74LMTRsYZBCNRhqPsEFJcvOdokjCg6qhS95YMQbkhM63t8Dfh0BOtqw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@typescript/typescript-linux-arm@7.1.0-dev.20261129.1':
+    resolution: {integrity: sha512-GI4TcZoHADGKkLS+cN8Sa6YmwgTpHoZwuQYMOJo6LCVx8tVXPEm20CqbdDMJFepTBnZtrQ1YvpaEaEGaUj3nQA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm]
+    os: [linux]
+
+  '@typescript/typescript-linux-x64@7.1.0-dev.20261129.1':
+    resolution: {integrity: sha512-oAHTEOIr6nDTY7Z45hZhpMThV6a/OixCsN1YA09K4kOUtAsReFcwI8srQY6KhJw5MTZgTczlT0G31TVmYYoV1w==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [linux]
+
+  '@typescript/typescript-win32-arm64@7.1.0-dev.20261129.1':
+    resolution: {integrity: sha512-ZzRahi6mwvjh2dbQhYuMcmGACE7MCWAghSh0o3Hvv1T7Q/Q0KVI3psklQLcLaJWGM0c5GbhZaArYXz6Rt/onoA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@typescript/typescript-win32-x64@7.1.0-dev.20261129.1':
+    resolution: {integrity: sha512-Om6x7ztpYLWtmKDsID6jcfJv+3wjcbwWPOBvfpsJ0bDEynZYALc3/4gJ16kn8rx4iIymWe+b/uQZd/me3//8rw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [win32]
+
+  typescript@7.1.0-dev.20261129.1:
+    resolution: {integrity: sha512-lW1HFjAxsLPdQ5EZVhSeSa6rfk6uMjjxUU6uCCz4RFnBF4VXDLZhqpdRFpX+q2kNLmNaAlffk3Mg4SW6h7tqxA==}
+    engines: {node: '>=16.20.0'}
+    hasBin: true
+
+snapshots:
+
+  '@typescript/typescript-darwin-arm64@7.1.0-dev.20261129.1':
+    optional: true
+
+  '@typescript/typescript-darwin-x64@7.1.0-dev.20261129.1':
+    optional: true
+
+  '@typescript/typescript-linux-arm64@7.1.0-dev.20261129.1':
+    optional: true
+
+  '@typescript/typescript-linux-arm@7.1.0-dev.20261129.1':
+    optional: true
+
+  '@typescript/typescript-linux-x64@7.1.0-dev.20261129.1':
+    optional: true
+
+  '@typescript/typescript-win32-arm64@7.1.0-dev.20261129.1':
+    optional: true
+
+  '@typescript/typescript-win32-x64@7.1.0-dev.20261129.1':
+    optional: true
+
+  typescript@7.1.0-dev.20261129.1:
+    optionalDependencies:
+      '@typescript/typescript-darwin-arm64': 7.1.0-dev.20261129.1
+      '@typescript/typescript-darwin-x64': 7.1.0-dev.20261129.1
+      '@typescript/typescript-linux-arm': 7.1.0-dev.20261129.1
+      '@typescript/typescript-linux-arm64': 7.1.0-dev.20261129.1
+      '@typescript/typescript-linux-x64': 7.1.0-dev.20261129.1
+      '@typescript/typescript-win32-arm64': 7.1.0-dev.20261129.1
+      '@typescript/typescript-win32-x64': 7.1.0-dev.20261129.1
