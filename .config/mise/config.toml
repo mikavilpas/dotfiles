@@ -204,7 +204,7 @@ version = "3.26.0"
 asset_pattern = "bacon_*.zip"
 bin_path = "aarch64-apple-darwin"
 
-[tools."gitlab:gitlab-org/cli"]
+[tools.glab]
 version = "1.133.0"
 postinstall = """
 mkdir -p ~/.config/fish/completions
