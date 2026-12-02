@@ -35,6 +35,15 @@
     {
       "matchPackageNames": ["ast-grep/ast-grep"],
       "allowedVersions": "!/0\\.51\\.1/"
+    },
+    {
+      "description": [
+        "pnpm 12.24.0 - 12.25.1 fail to install cypress: PAX extended header is not UTF-8",
+        "https://github.com/pnpm/pnpm/issues/18607",
+        "Fixed in 12.26.0. This rule can be removed once pnpm is at 12.26.0 or newer."
+      ],
+      "matchDepNames": ["pnpm"],
+      "allowedVersions": "!/^12\\.2[45]\\./"
     }
   ]
 }
