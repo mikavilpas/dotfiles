@@ -1925,10 +1925,10 @@ specifiers = ["7.0.2009"]
 repository = "github.com/oxc-project/tsgolint"
 
 [[tools."npm:typescript"]]
-version = "7.1.0-dev.20261126.1"
-aube = { path = "locks/npm-typescript/7.1.0-dev.20261126.1", digest = "sha256:52355c715f42cc35c389a667a1ccb453d00ceaeacf00df7f1e91bef3c3a06e4c" }
+version = "7.1.0-dev.20261128.1"
+aube = { path = "locks/npm-typescript/7.1.0-dev.20261128.1", digest = "sha256:451edf004a7e69789ef60c3adffb5e26c3869b02e6f9ab731f21db958c78dcda" }
 backend = "npm:typescript"
-specifiers = ["7.1.0-dev.20261126.1"]
+specifiers = ["7.1.0-dev.20261128.1"]
 
 [[tools."npm:yaml-language-server"]]
 version = "2.0.0"
