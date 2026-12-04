@@ -92,50 +92,50 @@ url = "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9
 url_api = "https://api.github.com/repos/fish-shell/fish-shell/releases/assets/551147059"
 
 [[tools."aqua:jdx/mise"]]
-version = "2026.11.16"
+version = "2026.12.0"
 backend = "aqua:jdx/mise"
-specifiers = ["2026.11.16"]
+specifiers = ["2026.12.0"]
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64"]
-checksum = "sha256:016f262537e1dbef4802650153084cfc669a15119f60edb5cf7125969508a543"
-url = "https://github.com/jdx/mise/releases/download/v2026.11.16/mise-v2026.11.16-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/812395900"
+checksum = "sha256:f286d45ae0e1362ce750cd8fbfcd76eb252520f65010c18292e551c99a56adda"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816214278"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64-musl"]
-checksum = "sha256:016f262537e1dbef4802650153084cfc669a15119f60edb5cf7125969508a543"
-url = "https://github.com/jdx/mise/releases/download/v2026.11.16/mise-v2026.11.16-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/812395900"
+checksum = "sha256:f286d45ae0e1362ce750cd8fbfcd76eb252520f65010c18292e551c99a56adda"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816214278"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64"]
-checksum = "sha256:ff11b3841eee23256bbb957da0dcfa6bbba99fac81db38f34ce8de5baf0d0733"
-url = "https://github.com/jdx/mise/releases/download/v2026.11.16/mise-v2026.11.16-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/812396631"
+checksum = "sha256:19ad45f6b53a90d8adb8dcbb1a33acdeb227a3e687770c85204bea5259c42b52"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215070"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64-musl"]
-checksum = "sha256:ff11b3841eee23256bbb957da0dcfa6bbba99fac81db38f34ce8de5baf0d0733"
-url = "https://github.com/jdx/mise/releases/download/v2026.11.16/mise-v2026.11.16-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/812396631"
+checksum = "sha256:19ad45f6b53a90d8adb8dcbb1a33acdeb227a3e687770c85204bea5259c42b52"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215070"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-arm64"]
-checksum = "sha256:17c8444be468dae723e2f795fb34fa4ee5b6c047971b5698823ba0d9fa1b6694"
-url = "https://github.com/jdx/mise/releases/download/v2026.11.16/mise-v2026.11.16-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/812396974"
+checksum = "sha256:95fcb1ef89468590808027cbe5f274b8317c427b730cc0a5a6ccb7defd47674a"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215494"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-x64"]
-checksum = "sha256:9de9a3036a8e662748e8874c0c1b2db5daf716bfaeddd50135ac68aa9c95a4bb"
-url = "https://github.com/jdx/mise/releases/download/v2026.11.16/mise-v2026.11.16-macos-x64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/812397109"
+checksum = "sha256:e54343f9d0f598c359b0d669e3f004c53066ecb089db3c3e29a37efbb66c4612"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-macos-x64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215599"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.windows-x64"]
-checksum = "sha256:a22f301efa7418182fc59085e95c5f782b2f3a8d59f6b9ed86f5693f01bff968"
-url = "https://github.com/jdx/mise/releases/download/v2026.11.16/mise-v2026.11.16-windows-x64.zip"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/812397266"
+checksum = "sha256:d944e6a35c05c52426b4461621acc181a97c92e48630d4e15f6c8364d1e85eb5"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-windows-x64.zip"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215930"
 provenance = "minisign"
 
 [[tools."aqua:mfontanini/presenterm"]]
@@ -1581,44 +1581,44 @@ url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8
 url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378333178"
 
 [[tools.glab]]
-version = "1.133.0"
+version = "1.134.0"
 backend = "gitlab:gitlab-org/cli"
-specifiers = ["1.133.0"]
+specifiers = ["v1.134.0"]
 
 [tools.glab."platforms.linux-arm64"]
-checksum = "sha256:a529fd254824b0f3f8d2350080c9b46633b67ff3e2b11455836d7a680c498b09"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.133.0/downloads/glab_1.133.0_linux_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E133%2E0/glab_1%2E133%2E0_linux_arm64%2Etar%2Egz"
+checksum = "sha256:6947614392e2046ea25578bbe1c34ed1b4bd0a63ba7ad20b9a3e5a0759b8b403"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E134%2E0/glab_1%2E134%2E0_linux_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-arm64-musl"]
-checksum = "sha256:a529fd254824b0f3f8d2350080c9b46633b67ff3e2b11455836d7a680c498b09"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.133.0/downloads/glab_1.133.0_linux_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E133%2E0/glab_1%2E133%2E0_linux_arm64%2Etar%2Egz"
+checksum = "sha256:6947614392e2046ea25578bbe1c34ed1b4bd0a63ba7ad20b9a3e5a0759b8b403"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E134%2E0/glab_1%2E134%2E0_linux_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-x64"]
-checksum = "sha256:b17f858b8d700f1607f8ec02fe092a455da6a8dd18dac3eb6ccb09db1befd4bf"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.133.0/downloads/glab_1.133.0_linux_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E133%2E0/glab_1%2E133%2E0_linux_amd64%2Etar%2Egz"
+checksum = "sha256:cf27589ab886285a89666d7e58dbd602ece1b54a0d98d99fad1b6b080aa4fa86"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E134%2E0/glab_1%2E134%2E0_linux_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-x64-musl"]
-checksum = "sha256:b17f858b8d700f1607f8ec02fe092a455da6a8dd18dac3eb6ccb09db1befd4bf"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.133.0/downloads/glab_1.133.0_linux_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E133%2E0/glab_1%2E133%2E0_linux_amd64%2Etar%2Egz"
+checksum = "sha256:cf27589ab886285a89666d7e58dbd602ece1b54a0d98d99fad1b6b080aa4fa86"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E134%2E0/glab_1%2E134%2E0_linux_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.macos-arm64"]
-checksum = "sha256:d81ed2620b0d1374e2e0a8bfd90a3ef8945d177667d065a0945b301a1eada3e2"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.133.0/downloads/glab_1.133.0_darwin_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E133%2E0/glab_1%2E133%2E0_darwin_arm64%2Etar%2Egz"
+checksum = "sha256:a27ab6d53b5500e432fcbbd3eec48e4fdeb72b67c3cbb1f72f0739034df75d1c"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_darwin_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E134%2E0/glab_1%2E134%2E0_darwin_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.macos-x64"]
-checksum = "sha256:62965e8361ce8ad52a5d6079f8ff155f9e3bc8bc4fb74e4c8e9c75d67043d803"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.133.0/downloads/glab_1.133.0_darwin_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E133%2E0/glab_1%2E133%2E0_darwin_amd64%2Etar%2Egz"
+checksum = "sha256:23d692037f1388e173dd76d569e73f5e58921e1028acbe0a8cc535218c849518"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_darwin_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E134%2E0/glab_1%2E134%2E0_darwin_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.windows-x64"]
-checksum = "sha256:0e8788d3d2f19e54745dae03a254d2b6726ecc033a6977e3b04e895ce8a48a0a"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.133.0/downloads/glab_1.133.0_windows_amd64.zip"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E133%2E0/glab_1%2E133%2E0_windows_amd64%2Ezip"
+checksum = "sha256:2b0d6951b783fdb417a8a04979ecf0a6c408780a6aa7552cd59fbd947a028eec"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_windows_amd64.zip"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E134%2E0/glab_1%2E134%2E0_windows_amd64%2Ezip"
 
 [[tools.hadolint]]
 version = "2.15.1"
@@ -1925,10 +1925,10 @@ specifiers = ["7.0.2009"]
 repository = "github.com/oxc-project/tsgolint"
 
 [[tools."npm:typescript"]]
-version = "7.1.0-dev.20261130.1"
-aube = { path = "locks/npm-typescript/7.1.0-dev.20261130.1", digest = "sha256:57d0e187b69a245d20780fdfd648c2d9f369b93371af3587b837d4f23669b1b4" }
+version = "7.1.0-dev.20261201.1"
+aube = { path = "locks/npm-typescript/7.1.0-dev.20261201.1", digest = "sha256:51cec2d7f11481d719000329f1ef09aea104befeef7338766ac8dcf6bca4a7e4" }
 backend = "npm:typescript"
-specifiers = ["7.1.0-dev.20261130.1"]
+specifiers = ["7.1.0-dev.20261201.1"]
 
 [[tools."npm:yaml-language-server"]]
 version = "2.0.0"
@@ -2572,49 +2572,49 @@ url = "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0
 url_api = "https://api.github.com/repos/crate-ci/typos/releases/assets/815616739"
 
 [[tools.usage]]
-version = "7.4.1"
+version = "7.5.0"
 backend = "packslip:github.com/jdx/usage"
-specifiers = ["7.4.1"]
+specifiers = ["7.5.0"]
 
 [tools.usage."platforms.linux-arm64"]
-checksum = "sha256:c2a8631b5c0601580a3d0908ac1dfddcee5e45f27f35981bf9f09c653c7608cd"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-aarch64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:ad85eec2668ab5e44354cf3a5eafcaa62d5736d91755cb25a8d20d19c8d50bc2"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-aarch64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.linux-arm64-musl"]
-checksum = "sha256:9683435e8c77ed19413e10556e2ad4e97a2e780c59ef7408992eba4b631c3403"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-aarch64-unknown-linux-musl.tar.gz"
+checksum = "sha256:f1a3335eea040e6331a7bbd280e54b15a03a84edd379f8d2ed0f4e4e9365b34f"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-aarch64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.linux-x64"]
-checksum = "sha256:4d21ce353b671d4aa4bbf4bb2719ae15c9a82d6d2268516d24f7eb5dd061533d"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:b9968b6f7d94d5eae0541fba65f1eb5b7c01ba5c47b04654b4e1edcc73611cde"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.linux-x64-musl"]
-checksum = "sha256:5b2ff85406de4a7e13ccac16f26a40df86b9e85ab6d96b098a4b725eeef889d7"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-x86_64-unknown-linux-musl.tar.gz"
+checksum = "sha256:455e15185a071fb4bf7ea45d9396ac2b2e8bb21aafe9ecfffb73c0190323e77c"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-x86_64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.macos-arm64"]
-checksum = "sha256:c10054cc2649a25c9a88522f8c891166f3a3151fe2cd1b20ebde3194a938ae91"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:f268ccc44afb585ff45235e14f2c1adbe74cec0d06fccdfdc12be60c6cfb70f0"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.macos-x64"]
-checksum = "sha256:c10054cc2649a25c9a88522f8c891166f3a3151fe2cd1b20ebde3194a938ae91"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:f268ccc44afb585ff45235e14f2c1adbe74cec0d06fccdfdc12be60c6cfb70f0"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
 [tools.usage."platforms.windows-x64"]
-checksum = "sha256:ee863aa1a1173fa84dbaa9707f52c14fcc3115e283eb6b842979cc5a38ba6fc8"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-x86_64-pc-windows-msvc.zip"
+checksum = "sha256:751a94d25e3c554e3c2d04b6997480dc8052dc57fb3d6b4baf6feca0a8367667"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-x86_64-pc-windows-msvc.zip"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
 
