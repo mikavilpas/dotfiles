@@ -1,7 +1,7 @@
 settings.cargo.binstall = true
 settings.cargo.binstall_only = true
 settings.cargo.binstall_quickinstall = true
-settings.auto_install = false
+settings.auto_install = true
 # keep in sync with minimumReleaseAge in renovate.json, so that renovate does
 # not propose versions that mise refuses to resolve
 settings.minimum_release_age = "3d"
