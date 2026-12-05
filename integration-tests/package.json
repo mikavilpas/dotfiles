@@ -17,7 +17,7 @@
     "@types/node": "26.6.11",
     "@types/tinycolor2": "1.4.6",
     "assert": "2.1.0",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "tinycolor2": "1.6.0",
     "type-fest": "6.0.3",
     "typescript": "7.0.2",
