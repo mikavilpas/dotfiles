@@ -92,50 +92,50 @@ url = "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9
 url_api = "https://api.github.com/repos/fish-shell/fish-shell/releases/assets/551147059"
 
 [[tools."aqua:jdx/mise"]]
-version = "2026.12.0"
+version = "2026.12.1"
 backend = "aqua:jdx/mise"
-specifiers = ["2026.12.0"]
+specifiers = ["2026.12.1"]
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64"]
-checksum = "sha256:f286d45ae0e1362ce750cd8fbfcd76eb252520f65010c18292e551c99a56adda"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816214278"
+checksum = "sha256:62565bbba99cb07316cfb73fa3d710b0ee0617338a6b9585d6c918927c2c869b"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.1/mise-v2026.12.1-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/821926794"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64-musl"]
-checksum = "sha256:f286d45ae0e1362ce750cd8fbfcd76eb252520f65010c18292e551c99a56adda"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816214278"
+checksum = "sha256:62565bbba99cb07316cfb73fa3d710b0ee0617338a6b9585d6c918927c2c869b"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.1/mise-v2026.12.1-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/821926794"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64"]
-checksum = "sha256:19ad45f6b53a90d8adb8dcbb1a33acdeb227a3e687770c85204bea5259c42b52"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215070"
+checksum = "sha256:886e1aa18ab6f8d00b12d19864a3ff1accc97473ab78e7dbc93fd9f9b4648cb4"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.1/mise-v2026.12.1-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/821927714"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64-musl"]
-checksum = "sha256:19ad45f6b53a90d8adb8dcbb1a33acdeb227a3e687770c85204bea5259c42b52"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215070"
+checksum = "sha256:886e1aa18ab6f8d00b12d19864a3ff1accc97473ab78e7dbc93fd9f9b4648cb4"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.1/mise-v2026.12.1-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/821927714"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-arm64"]
-checksum = "sha256:95fcb1ef89468590808027cbe5f274b8317c427b730cc0a5a6ccb7defd47674a"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215494"
+checksum = "sha512:1b28ef4670c484a168ea5e308595737eb03e1f36400eaebba064ad7b122188b320161e86e9ca9114ce0d5ef3d1a0733be219a3db1853257e742426101a433fbc"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.1/mise-v2026.12.1-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/821928025"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-x64"]
-checksum = "sha256:e54343f9d0f598c359b0d669e3f004c53066ecb089db3c3e29a37efbb66c4612"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-macos-x64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215599"
+checksum = "sha256:e6ffa0c48a63a75238f7ae3acf1a967a46edd7b28b5107cb0b694591ebfed51d"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.1/mise-v2026.12.1-macos-x64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/821928206"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.windows-x64"]
-checksum = "sha256:d944e6a35c05c52426b4461621acc181a97c92e48630d4e15f6c8364d1e85eb5"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.0/mise-v2026.12.0-windows-x64.zip"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/816215930"
+checksum = "sha256:7f1fe5e4d1d0af60111bd954508033c39e6ad2a4364e83d93a26dcf504b40cd5"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.1/mise-v2026.12.1-windows-x64.zip"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/821928481"
 provenance = "minisign"
 
 [[tools."aqua:mfontanini/presenterm"]]
@@ -233,9 +233,9 @@ url = "https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-pc-w
 url_api = "https://api.github.com/repos/ouch-org/ouch/releases/assets/561447598"
 
 [[tools."asdf:mise-plugins/mise-jfrog-cli"]]
-version = "2.134.0"
+version = "2.135.0"
 backend = "asdf:mise-plugins/mise-jfrog-cli"
-specifiers = ["2.134.0"]
+specifiers = ["2.135.0"]
 
 [[tools.ast-grep]]
 version = "0.51.3"
