@@ -123,7 +123,7 @@ tap_to_click = true
 # let renovate manage the version for mise itself. Note that in a new
 # installation this is a chicken-and-egg issue, so mise will need to be
 # bootstrapped with e.g. homebrew for the first installation.
-"aqua:jdx/mise" = "2026.12.1"
+"aqua:jdx/mise" = "2026.12.2"
 
 # renovate: datasource=crate depName=cargo-nextest
 "cargo:cargo-nextest" = "0.9.152"
@@ -154,13 +154,13 @@ tap_to_click = true
 "pipx:awslabs.cloudwatch-mcp-server" = "0.3.2"
 age = "1.4.0"
 ast-grep = "0.51.3"
-atuin = "18.25.1"
-aws-cli = { version = "2.43.1", symlink_bins = "true" }
+atuin = "18.26.0"
+aws-cli = { version = "2.43.2", symlink_bins = "true" }
 bat = "0.27.0"
 bob = "4.3.0"
 bottom = "0.15.0"
 cargo-binstall = "1.29.0"
-claude-code = "2.1.334"
+claude-code = "2.1.335"
 delta = "0.23.0"
 dotenv-linter = "4.0.0"
 fd = "10.5.2"
@@ -178,11 +178,11 @@ rtk-proxy = "v1.3.0"
 rumdl = "v0.3.10"
 sccache = "0.20.1"
 sd = "1.1.0"
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 shfmt = "3.15.0"
 starship = "1.27.0"
 stylua = "2.6.0"
-tombi = "v1.11.3"
+tombi = "v1.11.4"
 tree-sitter = "0.27.2"
 typos = "1.53.0"
 usage = "7.5.0"
@@ -190,7 +190,7 @@ uv = "0.13.12"
 vivid = "0.11.1"
 watchexec = "2.8.0"
 zizmor = "1.33.1"
-zoxide = "0.10.0"
+zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
 
 [tools."github:mikavilpas/dotfiles"]
@@ -208,14 +208,14 @@ asset_pattern = "bacon_*.zip"
 bin_path = "aarch64-apple-darwin"
 
 [tools.glab]
-version = "v1.134.0"
+version = "v1.135.0"
 postinstall = """
 mkdir -p ~/.config/fish/completions
 glab completion -s fish > ~/.config/fish/completions/glab.fish
 """
 
 [tools.fnox]
-version = "1.50.0"
+version = "v1.51.0"
 postinstall = """
 mkdir -p ~/.config/fish/completions
 mise exec -- fnox completion fish > ~/.config/fish/completions/fnox.fish
