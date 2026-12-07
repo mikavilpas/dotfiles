@@ -1899,7 +1899,7 @@ url_api = "https://api.github.com/repos/lycheeverse/lychee/releases/assets/40995
 
 [[tools."npm:@fsouza/prettierd"]]
 version = "0.29.0"
-aube = { path = "locks/npm-fsouza-prettierd/0.29.0", digest = "sha256:17f31a9582bca1953cf2417582549e0522b3ebdeb6703adf5efdded3b9b99317" }
+aube = { path = "locks/npm-fsouza-prettierd/0.29.0", digest = "sha256:3a151d43a67171f5c39f98c5a4fdc294f10cc8a9e76d61bb423faf8eaa3e2df9" }
 backend = "npm:@fsouza/prettierd"
 specifiers = ["0.29.0"]
 
@@ -1932,7 +1932,7 @@ specifiers = ["7.1.0-dev.20261202.1"]
 
 [[tools."npm:yaml-language-server"]]
 version = "2.0.0"
-aube = { path = "locks/npm-yaml-language-server/2.0.0", digest = "sha256:535c3c99cef18e2c589ccec0cb0c3d0b26fe315e023f67300449353670588bca" }
+aube = { path = "locks/npm-yaml-language-server/2.0.0", digest = "sha256:003c783b0c57922caacc12989ba1816524b2e37750ccde295461facc42e8646a" }
 backend = "npm:yaml-language-server"
 specifiers = ["2.0.0"]
 
