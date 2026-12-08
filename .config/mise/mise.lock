@@ -233,9 +233,9 @@ url = "https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-pc-w
 url_api = "https://api.github.com/repos/ouch-org/ouch/releases/assets/561447598"
 
 [[tools."asdf:mise-plugins/mise-jfrog-cli"]]
-version = "2.135.0"
+version = "2.136.0"
 backend = "asdf:mise-plugins/mise-jfrog-cli"
-specifiers = ["2.135.0"]
+specifiers = ["2.136.0"]
 
 [[tools.ast-grep]]
 version = "0.51.3"
