@@ -37,7 +37,7 @@ describe("lazygit", () => {
     cy.typeIntoTerminal('git commit -m "initial commit"{enter}')
     cy.typeIntoTerminal("lazygit{enter}")
 
-    cy.contains("Donate")
+    cy.contains("Keybindings")
 
     // enter the branch pane and wait for the branch to be selected
 
@@ -64,7 +64,7 @@ describe("lazygit", () => {
     cy.typeIntoTerminal('git commit -m "initial commit"{enter}')
     cy.typeIntoTerminal("lazygit{enter}")
 
-    cy.contains("Donate")
+    cy.contains("Keybindings")
 
     // enter the commits pane and wait for the commit to be selected
     cy.contains("insertions(+)").should("not.exist")

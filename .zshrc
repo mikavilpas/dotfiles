@@ -173,12 +173,6 @@ function ww() {
 # https://github.com/eza-community/eza
 alias l="eza --oneline --all --long --no-user --icons=auto --no-permissions --time-style=long-iso"
 
-# jelpp-env stuff
-# alias klm="cd /Users/mikavilpas/git/jelpp/jelpp-env; npm run klm --"
-klm() {
-  (cd /Users/mikavilpas/git/jelpp/jelpp-env && fnm use && npm run klm "$@")
-}
-
 #source ~/bin/aws-profile.zsh
 # fzf --preview "bat --color=always --style=numbers --line-range=:500 {}"
 
@@ -248,10 +242,7 @@ alias top="btm"
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 eval "$(atuin init zsh)"
 
-# fnm (🚀 Fast and simple Node.js version manager, built in Rust)
-# https://github.com/Schniz/fnm
-eval "$(fnm env --use-on-cd --version-file-strategy=recursive)"
-alias nvm="fnm"
+eval "$(mise activate zsh)"
 
 prepend_text_to_last_command() {
   # Get the previous command
