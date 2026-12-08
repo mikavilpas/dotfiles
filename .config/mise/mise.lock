@@ -327,34 +327,34 @@ url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/825290081"
 provenance = "github-attestations"
 
 [[tools.aws-cli]]
-version = "2.43.2"
+version = "2.43.3"
 backend = "aqua:aws/aws-cli"
-specifiers = ["2.43.2"]
+specifiers = ["2.43.3"]
 unsupported_platforms = ["windows-x64"]
 
 [tools.aws-cli."platforms.linux-arm64"]
-checksum = "sha256:52e04e8ca1543c04096cbea59e5cad719b7f3fbefe78745ada59eab35cee1a04"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.2.zip"
+checksum = "sha256:e73c277e4e1f3e374092915ab9eaff6622578fae64ea4bb27dbdf073acf20ca7"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.3.zip"
 
 [tools.aws-cli."platforms.linux-arm64-musl"]
-checksum = "sha256:52e04e8ca1543c04096cbea59e5cad719b7f3fbefe78745ada59eab35cee1a04"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.2.zip"
+checksum = "sha256:e73c277e4e1f3e374092915ab9eaff6622578fae64ea4bb27dbdf073acf20ca7"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.3.zip"
 
 [tools.aws-cli."platforms.linux-x64"]
-checksum = "sha256:2202f3325020120d15bb607616addab35844abc415ed948a325aa8d6b634b705"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.2.zip"
+checksum = "sha256:9308a3d27aa5f34985ed59ff79bfd29b5378d407eee9d507f86e8f8da5a17919"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.3.zip"
 
 [tools.aws-cli."platforms.linux-x64-musl"]
-checksum = "sha256:2202f3325020120d15bb607616addab35844abc415ed948a325aa8d6b634b705"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.2.zip"
+checksum = "sha256:9308a3d27aa5f34985ed59ff79bfd29b5378d407eee9d507f86e8f8da5a17919"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.3.zip"
 
 [tools.aws-cli."platforms.macos-arm64"]
-checksum = "sha256:c85493d8ba839a6185354bc2c66b2cd1a7603d8f43aad8bb0c23af8d540c671a"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.2.pkg"
+checksum = "sha256:b71cb83e77382ae06700840a2ee647550637d437e0b42a72ddb2c4769000d20a"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.3.pkg"
 
 [tools.aws-cli."platforms.macos-x64"]
-checksum = "sha256:c85493d8ba839a6185354bc2c66b2cd1a7603d8f43aad8bb0c23af8d540c671a"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.2.pkg"
+checksum = "sha256:b71cb83e77382ae06700840a2ee647550637d437e0b42a72ddb2c4769000d20a"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.3.pkg"
 
 [[tools.bat]]
 version = "0.27.0"
@@ -555,51 +555,51 @@ backend = "cargo:eza"
 specifiers = ["0.23.5"]
 
 [[tools.claude-code]]
-version = "2.1.336"
+version = "2.1.337"
 backend = "aqua:anthropics/claude-code"
-specifiers = ["2.1.336"]
+specifiers = ["2.1.337"]
 
 [tools.claude-code."platforms.linux-arm64"]
-checksum = "sha256:0ed046476e107e47d1464330c4ab51d0e7337da99b53aa03592cad99c329887e"
+checksum = "sha256:498350d386ee30eeb623544f96ea35f3a887c61e22c482868c4fe05e2ea20f52"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.336/claude-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/828428827"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.337/claude-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/833128435"
 
 [tools.claude-code."platforms.linux-arm64-musl"]
-checksum = "sha256:998d31e2202fd3bc66a6b4a317766a8d82b65af46d71d7b9f35e1fac8cbe97bb"
+checksum = "sha256:28eefcc55bb6d77d2174799c61ad6cd0063b253a7fae2c9fc1bfcc81a3d24a34"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.336/claude-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/828428823"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.337/claude-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/833128446"
 
 [tools.claude-code."platforms.linux-x64"]
-checksum = "sha256:e317697c3f95db4c980335a467a6947604951e977ac623691e4cb8845c37b86c"
+checksum = "sha256:9aabbc5c3ee3c6e3bc2af573ee547ce209f6d5d763cf27096693d6da6b9bd978"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.336/claude-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/828429532"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.337/claude-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/833128892"
 
 [tools.claude-code."platforms.linux-x64-musl"]
-checksum = "sha256:89b752576d1e38a4a4bd4e775cda605bc848629843faffa7c9bc9519008278b2"
+checksum = "sha256:bf480f740122e4cadba2e5fac7e5ccd56db029ddb89449a99b00f99b1bab3a7b"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.336/claude-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/828428816"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.337/claude-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/833128439"
 
 [tools.claude-code."platforms.macos-arm64"]
-checksum = "sha256:ded3d65bb6fd52e9c42099a50792abb4ad6b59b8a04737920c5296963df7ed72"
+checksum = "sha256:707bc55bcef0f89d7d91e1c8c70184154f626d75b1a35927b434d2e551bc5af8"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.336/claude-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/828428830"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.337/claude-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/833128443"
 
 [tools.claude-code."platforms.macos-x64"]
-checksum = "sha256:a814650796128192c45444c2b2e3a60ef739ce21d48df5ebf0ebe5a8c933eb0f"
+checksum = "sha256:80f058b035680512a491b2934ddfba5785a476d8d0d0d48f5d83c8f9329db795"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.336/claude-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/828428820"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.337/claude-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/833128438"
 
 [tools.claude-code."platforms.windows-x64"]
-checksum = "sha256:d2ca784c621944c5cf25f56658863d6b2332c6ed1af5e0b21add85e3da4332c6"
+checksum = "sha256:b153e5b55be19df57485f9a905975fbd62f2f4710b10d33d003e192389e7e692"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.336/claude-win32-x64.zip"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/828429594"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.337/claude-win32-x64.zip"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/833128940"
 
 [[tools.delta]]
 version = "0.23.0"
@@ -2149,51 +2149,51 @@ url_api = "https://api.github.com/repos/rvben/rumdl/releases/assets/809471393"
 provenance = "github-attestations"
 
 [[tools.sccache]]
-version = "0.20.1"
+version = "0.21.0"
 backend = "aqua:mozilla/sccache"
-specifiers = ["0.20.1"]
+specifiers = ["0.21.0"]
 
 [tools.sccache."platforms.linux-arm64"]
-checksum = "sha256:505324daad5fcbb1a3cab5d57d26ef42baf4d10b236df7de93a008196f1f2230"
+checksum = "sha256:3665b29aa28a6bf40eb13cbc559a0597822d3cf6c868015de1dacd8372266918"
 checksum_source = "mise-versions"
-url = "https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/788075355"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834439618"
 
 [tools.sccache."platforms.linux-arm64-musl"]
-checksum = "sha256:505324daad5fcbb1a3cab5d57d26ef42baf4d10b236df7de93a008196f1f2230"
+checksum = "sha256:3665b29aa28a6bf40eb13cbc559a0597822d3cf6c868015de1dacd8372266918"
 checksum_source = "mise-versions"
-url = "https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/788075355"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834439618"
 
 [tools.sccache."platforms.linux-x64"]
-checksum = "sha256:c9f6c5a3ae84d9da0956b28c357a365827bda33f3383647fc0b67484c74a5ea9"
+checksum = "sha256:178e37c0b0d48f8f95f72b6ea9e1f2c1327be93822dc98de36d25c851dc65c80"
 checksum_source = "mise-versions"
-url = "https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/788078671"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834440259"
 
 [tools.sccache."platforms.linux-x64-musl"]
-checksum = "sha256:c9f6c5a3ae84d9da0956b28c357a365827bda33f3383647fc0b67484c74a5ea9"
+checksum = "sha256:178e37c0b0d48f8f95f72b6ea9e1f2c1327be93822dc98de36d25c851dc65c80"
 checksum_source = "mise-versions"
-url = "https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/788078671"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834440259"
 
 [tools.sccache."platforms.macos-arm64"]
-checksum = "sha256:d2658c9a24bab25a24fdc1917cb5b614b7c20a4ce8f363e5303d37b7e699d5ec"
+checksum = "sha256:64d017986906adbec6cadbae46d3c43ede9ce9a330c5a79fc4f00aaa80abecb1"
 checksum_source = "mise-versions"
-url = "https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/788075078"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834439465"
 
 [tools.sccache."platforms.macos-x64"]
-checksum = "sha256:9e828824e52e12bd9c164859e893f0fb344cb3811faf7ea708f3c718d108c100"
+checksum = "sha256:6147262d206bc0ab3ceff0bae4abdcbc22e9e0ff9993aea1f1d56217b84157de"
 checksum_source = "mise-versions"
-url = "https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/788078345"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834440105"
 
 [tools.sccache."platforms.windows-x64"]
-checksum = "sha256:d96117e04c04449151a84818596356df7887026809f6fb988817ff76460d1073"
+checksum = "sha256:70c0123db19dca4599c572908846b974c4e1a24525e34a311ce2c6476504ca22"
 checksum_source = "mise-versions"
-url = "https://github.com/mozilla/sccache/releases/download/v0.20.1/sccache-v0.20.1-x86_64-pc-windows-msvc.tar.gz"
-url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/788078516"
+url = "https://github.com/mozilla/sccache/releases/download/v0.21.0/sccache-v0.21.0-x86_64-pc-windows-msvc.tar.gz"
+url_api = "https://api.github.com/repos/mozilla/sccache/releases/assets/834440185"
 
 [[tools.sd]]
 version = "1.1.0"
