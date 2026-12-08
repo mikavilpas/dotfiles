@@ -175,7 +175,7 @@ oxfmt = "0.75.0"
 ripgrep = { version = "16.0.0", exe = "rg" }
 rtk = "v1.3.0"
 rtk-proxy = "v1.3.0"
-rumdl = "v0.3.10"
+rumdl = "v0.3.11"
 sccache = "0.21.0"
 sd = "1.1.0"
 shellcheck = "0.12.0"
