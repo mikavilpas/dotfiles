@@ -20,7 +20,16 @@ return {
   opts = {
     servers = {
       taplo = { enabled = false },
-      tombi = { mason = false },
+      tombi = {
+        mason = false,
+        ---@type lspconfig.settings.tombi
+        settings = {
+          tombi = {
+            lsp = { formatting = { enabled = false } },
+            lint = { rules = { ["tables-out-of-order"] = "off" } },
+          },
+        },
+      },
     },
   },
 }
