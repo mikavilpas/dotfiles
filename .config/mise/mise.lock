@@ -1398,51 +1398,51 @@ url_api = "https://api.github.com/repos/mikavilpas/dotfiles/releases/assets/6463
 provenance = "github-attestations"
 
 [[tools."github:pranshuparmar/witr"]]
-version = "0.3.4"
+version = "0.4.0"
 backend = "github:pranshuparmar/witr"
-specifiers = ["0.3.4"]
+specifiers = ["v0.4.0"]
 
 [tools."github:pranshuparmar/witr"."platforms.linux-arm64"]
-checksum = "sha256:ecd737fcca418026514ed45a6ad06ecc2e02997e1b75ed6e7100ac8cc69eee54"
-checksum_source = "mise-versions"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.3.4/witr-linux-arm64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/610282260"
+checksum = "sha256:cbe0293cbfccae2516ea246411142f59e24a6e301a391e930ebdf63bbd558ade"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-arm64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481325"
+provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.linux-arm64-musl"]
-checksum = "sha256:ecd737fcca418026514ed45a6ad06ecc2e02997e1b75ed6e7100ac8cc69eee54"
-checksum_source = "mise-versions"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.3.4/witr-linux-arm64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/610282260"
+checksum = "sha256:cbe0293cbfccae2516ea246411142f59e24a6e301a391e930ebdf63bbd558ade"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-arm64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481325"
+provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.linux-x64"]
-checksum = "sha256:d99098c61002f9b8a5337977d527dbe8ee29453f2a62c531038ea2749ea738eb"
-checksum_source = "mise-versions"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.3.4/witr-linux-amd64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/610282199"
+checksum = "sha256:17edcebf0382ae506caf55804fe0afa24d0e8972ebc72f8eb82c4f2ec69fb93e"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-amd64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481322"
+provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.linux-x64-musl"]
-checksum = "sha256:d99098c61002f9b8a5337977d527dbe8ee29453f2a62c531038ea2749ea738eb"
-checksum_source = "mise-versions"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.3.4/witr-linux-amd64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/610282199"
+checksum = "sha256:17edcebf0382ae506caf55804fe0afa24d0e8972ebc72f8eb82c4f2ec69fb93e"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-amd64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481322"
+provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.macos-arm64"]
-checksum = "sha256:731b7ed07b07e4c413bfcfae7e4865b5020f7f2379c7f1cdea09c235c5280515"
-checksum_source = "mise-versions"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.3.4/witr-darwin-arm64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/610282197"
+checksum = "sha256:362f575218e1c086cc68670c69f5434e11da635807bb7a1a675cc051a878b937"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-darwin-arm64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481260"
+provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.macos-x64"]
-checksum = "sha256:e8dae6b77e71826805fb1e27a22ca2ec90d85cb50809044dab3a3232269b5f74"
-checksum_source = "mise-versions"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.3.4/witr-darwin-amd64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/610282258"
+checksum = "sha256:4742f1c5246ab519c2af7549002448554428e16523e2b5ebd117cfb0727f043c"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-darwin-amd64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481305"
+provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.windows-x64"]
-checksum = "sha256:34ef930e6f53c026e952f5952442281640bae551e59477137a045f9a2141188f"
-checksum_source = "mise-versions"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.3.4/witr-windows-amd64.zip"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/610282312"
+checksum = "sha256:f3d3aab9433449c423dac82b9c92a16f3c5be8994a9a1f52a13800dea4ec21c7"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-amd64.zip"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481377"
+provenance = "github-attestations"
 
 [[tools."github:reteps/dockerfmt"]]
 version = "1.0.0"
