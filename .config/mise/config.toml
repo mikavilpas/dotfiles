@@ -194,7 +194,7 @@ zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
 
 [tools."github:mikavilpas/dotfiles"]
-version = "2.0.1"
+version = "2.0.2"
 postinstall = """
 mkdir -p ~/.config/fish/completions ~/.config/fish/mika
 # run initialization for the fish shell after installing / updating

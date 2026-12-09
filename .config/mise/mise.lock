@@ -1379,9 +1379,9 @@ url_api = "https://api.github.com/repos/kjanat/actionlint/releases/assets/727138
 provenance = "github-attestations"
 
 [[tools."github:mikavilpas/dotfiles"]]
-version = "2.0.1"
+version = "2.0.2"
 backend = "github:mikavilpas/dotfiles"
-specifiers = ["2.0.1"]
+specifiers = ["2.0.2"]
 unsupported_platforms = [
     "linux-arm64",
     "linux-arm64-musl",
@@ -1392,9 +1392,9 @@ unsupported_platforms = [
 ]
 
 [tools."github:mikavilpas/dotfiles"."platforms.macos-arm64"]
-checksum = "sha256:22a76ebbb63159c6da2da095f4e370e99a45c29cf0b8bb82a8d3df9800696bcd"
-url = "https://github.com/mikavilpas/dotfiles/releases/download/v2.0.1/mika-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/mikavilpas/dotfiles/releases/assets/646338222"
+checksum = "sha256:5749fdd2e2110076f336045651dc4c580e6e0402319041cf3062ebcd6ff41b71"
+url = "https://github.com/mikavilpas/dotfiles/releases/download/v2.0.2/mika-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/mikavilpas/dotfiles/releases/assets/854647220"
 provenance = "github-attestations"
 
 [[tools."github:pranshuparmar/witr"]]
