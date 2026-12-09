@@ -81,7 +81,7 @@ settings.dotfiles.default_mode = "symlink"
 # yazi previewers
 "brew:imagemagick" = "latest"
 "brew:exiftool" = "latest"
-"brew:media-info" = "latest" # installs mediainfo
+"brew:media-info" = "latest"  # installs mediainfo
 
 "brew-cask:caffeine" = "latest"
 "brew-cask:font-dejavu-sans-mono-nerd-font" = "latest"
@@ -136,9 +136,7 @@ tap_to_click = true
 "aqua:fish-shell/fish-shell" = "4.9.3"
 "aqua:mfontanini/presenterm" = "0.16.1"
 "aqua:ouch-org/ouch" = "0.8.3"
-"github:DeusData/codebase-memory-mcp" = "v0.12.1"
 "github:aaronriekenberg/rust-parallel" = "1.24.0"
-"github:afshinm/zerobox" = "0.3.3"
 "github:ankitpokhrel/jira-cli" = { version = "1.7.0" }
 "github:atkrad/wait4x" = "3.7.3"
 "github:k1LoW/git-wt" = "0.30.0"
@@ -187,7 +185,6 @@ tree-sitter = "0.27.2"
 typos = "1.53.0"
 usage = "7.5.0"
 uv = "0.13.13"
-vivid = "0.11.1"
 watchexec = "2.8.0"
 zizmor = "1.33.1"
 zoxide = "0.11.0"

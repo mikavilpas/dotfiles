@@ -1012,53 +1012,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/Canop/bacon/releases/download/v3.26.0/bacon_3.26.0.zip"
 url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/590336630"
 
-[[tools."github:DeusData/codebase-memory-mcp"]]
-version = "0.12.1"
-backend = "github:DeusData/codebase-memory-mcp"
-specifiers = ["v0.12.1"]
-
-[tools."github:DeusData/codebase-memory-mcp"."platforms.linux-arm64"]
-checksum = "sha256:8575f126092660b93b170bdc2e06f3ef2dd28d3cc49ad6d0895dc3e4767219cd"
-url = "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/DeusData/codebase-memory-mcp/releases/assets/648934884"
-provenance = "github-attestations"
-
-[tools."github:DeusData/codebase-memory-mcp"."platforms.linux-arm64-musl"]
-checksum = "sha256:8575f126092660b93b170bdc2e06f3ef2dd28d3cc49ad6d0895dc3e4767219cd"
-url = "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/DeusData/codebase-memory-mcp/releases/assets/648934884"
-provenance = "github-attestations"
-
-[tools."github:DeusData/codebase-memory-mcp"."platforms.linux-x64"]
-checksum = "sha256:8453015145f072c1b9b019cbdd02cea8cc6f18cc5e116036dd20992631c638c7"
-url = "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/DeusData/codebase-memory-mcp/releases/assets/648934889"
-provenance = "github-attestations"
-
-[tools."github:DeusData/codebase-memory-mcp"."platforms.linux-x64-musl"]
-checksum = "sha256:8453015145f072c1b9b019cbdd02cea8cc6f18cc5e116036dd20992631c638c7"
-url = "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/DeusData/codebase-memory-mcp/releases/assets/648934889"
-provenance = "github-attestations"
-
-[tools."github:DeusData/codebase-memory-mcp"."platforms.macos-arm64"]
-checksum = "sha256:9bfcbe38414b47969a3e1d1c1999f5357409387c86fa3d24221b5458267660d2"
-url = "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/DeusData/codebase-memory-mcp/releases/assets/648934881"
-provenance = "github-attestations"
-
-[tools."github:DeusData/codebase-memory-mcp"."platforms.macos-x64"]
-checksum = "sha256:ca6e64397a8ae80cec898a8205a6aa16750ac798acc05a0c3ed983837944a581"
-url = "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-darwin-amd64.tar.gz"
-url_api = "https://api.github.com/repos/DeusData/codebase-memory-mcp/releases/assets/648934905"
-provenance = "github-attestations"
-
-[tools."github:DeusData/codebase-memory-mcp"."platforms.windows-x64"]
-checksum = "sha256:4e4e0f16b45233af5c757a1fcbe3c3b16e9056375b1fbe2ce020b6de75dedcc0"
-url = "https://github.com/DeusData/codebase-memory-mcp/releases/download/v0.12.1/codebase-memory-mcp-windows-amd64.zip"
-url_api = "https://api.github.com/repos/DeusData/codebase-memory-mcp/releases/assets/648934899"
-provenance = "github-attestations"
-
 [[tools."github:aaronriekenberg/rust-parallel"]]
 version = "1.24.0"
 backend = "github:aaronriekenberg/rust-parallel"
@@ -1100,48 +1053,6 @@ checksum = "sha256:40ec1bc713f39f149d3391dd1fee6b0888cd2c3e18bbaf859d446733ce1e9
 checksum_source = "mise-versions"
 url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.24.0/rust-parallel-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/515859156"
-
-[[tools."github:afshinm/zerobox"]]
-version = "0.3.3"
-backend = "github:afshinm/zerobox"
-specifiers = ["0.3.3"]
-unsupported_platforms = ["windows-x64"]
-
-[tools."github:afshinm/zerobox"."platforms.linux-arm64"]
-checksum = "sha256:7b840b4d562f51386368b4cdcaed34731012677872fa698dfbe5ea529ba683db"
-checksum_source = "mise-versions"
-url = "https://github.com/afshinm/zerobox/releases/download/v0.3.3/zerobox-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/afshinm/zerobox/releases/assets/422756108"
-
-[tools."github:afshinm/zerobox"."platforms.linux-arm64-musl"]
-checksum = "sha256:c98f069a8df2b3007caa6b7769cb11e3e772a30190774fa656058e6d368ed8e6"
-checksum_source = "mise-versions"
-url = "https://github.com/afshinm/zerobox/releases/download/v0.3.3/zerobox-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/afshinm/zerobox/releases/assets/422756106"
-
-[tools."github:afshinm/zerobox"."platforms.linux-x64"]
-checksum = "sha256:a00528269321d30e011f4b61c9b9b210f01b70033102bd24892b194eab47f286"
-checksum_source = "mise-versions"
-url = "https://github.com/afshinm/zerobox/releases/download/v0.3.3/zerobox-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/afshinm/zerobox/releases/assets/422756105"
-
-[tools."github:afshinm/zerobox"."platforms.linux-x64-musl"]
-checksum = "sha256:8c1e80454983d66a50e0426e02bb00c58622c11ab7d2b10134fb854e57ec1f6a"
-checksum_source = "mise-versions"
-url = "https://github.com/afshinm/zerobox/releases/download/v0.3.3/zerobox-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/afshinm/zerobox/releases/assets/422756112"
-
-[tools."github:afshinm/zerobox"."platforms.macos-arm64"]
-checksum = "sha256:a8e7c8cd37531ca662401467a1a5a113edb43e804e629e63efad4ac35c760bc4"
-checksum_source = "mise-versions"
-url = "https://github.com/afshinm/zerobox/releases/download/v0.3.3/zerobox-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/afshinm/zerobox/releases/assets/422756107"
-
-[tools."github:afshinm/zerobox"."platforms.macos-x64"]
-checksum = "sha256:567733d03f5fe7cf875c04276c4c45e1371d85913cd2653951dea63b64e8b431"
-checksum_source = "mise-versions"
-url = "https://github.com/afshinm/zerobox/releases/download/v0.3.3/zerobox-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/afshinm/zerobox/releases/assets/422756104"
 
 [[tools."github:ankitpokhrel/jira-cli"]]
 version = "1.7.0"
@@ -2664,53 +2575,6 @@ checksum = "sha256:b656d0fee47bfac6d2656743c74131b248aaadcfa7359fa0b0c05b07d8ed5
 url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/832744048"
 provenance = "github-attestations"
-
-[[tools.vivid]]
-version = "0.11.1"
-backend = "aqua:sharkdp/vivid"
-specifiers = ["0.11.1"]
-
-[tools.vivid."platforms.linux-arm64"]
-checksum = "sha256:99bf6438b3403bc9255a83363fe5ed49a0f8bd86377a561420836af14dc8e9ee"
-checksum_source = "mise-versions"
-url = "https://github.com/sharkdp/vivid/releases/download/v0.11.1/vivid-v0.11.1-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/sharkdp/vivid/releases/assets/392656126"
-
-[tools.vivid."platforms.linux-arm64-musl"]
-checksum = "sha256:99bf6438b3403bc9255a83363fe5ed49a0f8bd86377a561420836af14dc8e9ee"
-checksum_source = "mise-versions"
-url = "https://github.com/sharkdp/vivid/releases/download/v0.11.1/vivid-v0.11.1-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/sharkdp/vivid/releases/assets/392656126"
-
-[tools.vivid."platforms.linux-x64"]
-checksum = "sha256:7060e45ba1fc5b25d521704e65d2e5d92c1b219c06b7183ec120a87e1fc376d7"
-checksum_source = "mise-versions"
-url = "https://github.com/sharkdp/vivid/releases/download/v0.11.1/vivid-v0.11.1-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/sharkdp/vivid/releases/assets/392655762"
-
-[tools.vivid."platforms.linux-x64-musl"]
-checksum = "sha256:f1a80a39c75ceae43c4187f302e66c0a45d941ed1479456a0d5ddef665663181"
-checksum_source = "mise-versions"
-url = "https://github.com/sharkdp/vivid/releases/download/v0.11.1/vivid-v0.11.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/sharkdp/vivid/releases/assets/392656024"
-
-[tools.vivid."platforms.macos-arm64"]
-checksum = "sha256:82b23caf7c2fd0adeead0df197c76d5d997c57887a6265e7e63e729daec18570"
-checksum_source = "mise-versions"
-url = "https://github.com/sharkdp/vivid/releases/download/v0.11.1/vivid-v0.11.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/sharkdp/vivid/releases/assets/392655755"
-
-[tools.vivid."platforms.macos-x64"]
-checksum = "sha256:b10548ea09e54d3015fb348466d0c33356106e52e8848545dc5b40fbe57b5547"
-checksum_source = "mise-versions"
-url = "https://github.com/sharkdp/vivid/releases/download/v0.11.1/vivid-v0.11.1-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/sharkdp/vivid/releases/assets/392655819"
-
-[tools.vivid."platforms.windows-x64"]
-checksum = "sha256:2bc2700c9cae57c43c6abbb1063e755977972b81e8eb34f266750aabd02a9cf1"
-checksum_source = "mise-versions"
-url = "https://github.com/sharkdp/vivid/releases/download/v0.11.1/vivid-v0.11.1-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/sharkdp/vivid/releases/assets/392656693"
 
 [[tools.watchexec]]
 version = "2.8.0"
