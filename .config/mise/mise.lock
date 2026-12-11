@@ -330,6 +330,7 @@ provenance = "github-attestations"
 version = "2.43.4"
 backend = "aqua:aws/aws-cli"
 specifiers = ["2.43.4"]
+unsupported_platforms = ["windows-x64"]
 
 [tools.aws-cli."platforms.linux-arm64"]
 checksum = "sha256:36d5592b1232af449a4e72c971b3e9bff0b508085d1e8216254b0652c35f1e76"
