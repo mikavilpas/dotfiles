@@ -153,12 +153,12 @@ tap_to_click = true
 age = "1.4.0"
 ast-grep = "0.51.3"
 atuin = "18.26.0"
-aws-cli = { version = "2.43.3", symlink_bins = "true" }
+aws-cli = { version = "2.43.4", symlink_bins = "true" }
 bat = "0.27.0"
 bob = "4.3.0"
 bottom = "0.15.0"
 cargo-binstall = "1.29.0"
-claude-code = "2.1.337"
+claude-code = "2.1.339"
 delta = "0.23.0"
 dotenv-linter = "4.0.0"
 fd = "10.5.2"
@@ -212,7 +212,7 @@ glab completion -s fish > ~/.config/fish/completions/glab.fish
 """
 
 [tools.fnox]
-version = "v1.51.0"
+version = "v1.52.0"
 postinstall = """
 mkdir -p ~/.config/fish/completions
 mise exec -- fnox completion fish > ~/.config/fish/completions/fnox.fish
