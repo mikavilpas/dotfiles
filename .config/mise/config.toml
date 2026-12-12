@@ -152,7 +152,7 @@ tap_to_click = true
 "pipx:awslabs.cloudwatch-mcp-server" = "0.3.2"
 age = "1.4.0"
 ast-grep = "0.51.3"
-atuin = "18.26.0"
+atuin = "18.27.0"
 aws-cli = { version = "2.43.5", symlink_bins = "true" }
 bat = "0.27.0"
 bob = "4.3.0"
