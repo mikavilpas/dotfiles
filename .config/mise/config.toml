@@ -123,7 +123,7 @@ tap_to_click = true
 # let renovate manage the version for mise itself. Note that in a new
 # installation this is a chicken-and-egg issue, so mise will need to be
 # bootstrapped with e.g. homebrew for the first installation.
-"aqua:jdx/mise" = "2026.12.5"
+"aqua:jdx/mise" = "2026.12.6"
 
 # renovate: datasource=crate depName=cargo-nextest
 "cargo:cargo-nextest" = "0.9.152"
@@ -131,7 +131,7 @@ tap_to_click = true
 "cargo:eza" = "0.23.5"
 
 # renovate: datasource=npm depName=jfrog-cli-v2
-"asdf:mise-plugins/mise-jfrog-cli" = "2.136.0"
+"asdf:mise-plugins/mise-jfrog-cli" = "2.137.0"
 
 "aqua:fish-shell/fish-shell" = "4.9.3"
 "aqua:mfontanini/presenterm" = "0.16.1"
@@ -143,7 +143,7 @@ tap_to_click = true
 "github:kjanat/actionlint" = "1.17.1"
 "github:pranshuparmar/witr" = "v0.4.0"
 "github:reteps/dockerfmt" = "1.0.0"
-"github:tekumara/typos-lsp" = "0.1.58"
+"github:tekumara/typos-lsp" = "v0.1.59"
 "npm:@fsouza/prettierd" = "0.29.0"
 "npm:oxlint" = "1.97.0"
 "npm:oxlint-tsgolint" = "7.0.2009"
@@ -185,7 +185,7 @@ tree-sitter = "0.27.2"
 typos = "1.53.0"
 usage = "7.6.0"
 uv = "0.13.13"
-watchexec = "2.8.0"
+watchexec = "2.9.0"
 zizmor = "1.33.1"
 zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
@@ -205,7 +205,7 @@ asset_pattern = "bacon_*.zip"
 bin_path = "aarch64-apple-darwin"
 
 [tools.glab]
-version = "v1.136.0"
+version = "v1.137.0"
 postinstall = """
 mkdir -p ~/.config/fish/completions
 glab completion -s fish > ~/.config/fish/completions/glab.fish
