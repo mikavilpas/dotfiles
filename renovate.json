@@ -30,7 +30,7 @@
     },
     {
       "description": ["https://github.com/watchexec/watchexec/issues/1209"],
-      "matchPackageNames": ["watchexec"],
+      "matchDepNames": ["watchexec"],
       "allowedVersions": "!/^2\\.9\\.0/"
     }
   ]
