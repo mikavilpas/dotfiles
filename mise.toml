@@ -10,3 +10,37 @@ config_roots = ["."]
 # `tui` rejects. Run it directly so arguments arrive untouched.
 [tasks.tui]
 run = "pnpm --filter ./integration-tests/ exec tui"
+
+[tasks.auto-update]
+description = "Fast-forward main from origin, then install tools and packages"
+run = '''
+set -eu
+echo "Starting auto-update at $(date)"
+cd "{{config_root}}"
+# Wait for an unlocked screen: the fetch signs with the Secretive key, which
+# needs a fingerprint and cannot prompt while the screen is locked.
+while [ "$(/usr/bin/notifyutil -g com.apple.sessionagent.screenIsLocked | /usr/bin/awk '{print $2}')" = 1 ]; do
+  /usr/bin/notifyutil -1 com.apple.sessionagent.screenIsUnlocked >/dev/null
+done
+if [ "$(git branch --show-current)" != main ]; then
+  echo "Not on main, skipping"
+  exit 0
+fi
+if [ -n "$(git status --porcelain)" ]; then
+  echo "Working tree is dirty, skipping"
+  exit 0
+fi
+git pull --ff-only origin main
+mise install
+pnpm install --frozen-lockfile
+'''
+
+# run automatically. Apply with `mise bootstrap macos launchd-agents status` / apply
+[bootstrap.macos.launchd.agents.dotfiles-update]
+program = "/usr/bin/env"
+args = ["MISE_TASK_RUN_AUTO_INSTALL=0", "{{mise_bin}}", "run", "auto-update"]
+working_directory = "{{config_root}}"
+start_calendar_interval = { hour = 6, minute = 30 }
+run_at_load = true
+stdout_path = "~/Library/Logs/dotfiles-update.log"
+stderr_path = "~/Library/Logs/dotfiles-update.log"
