@@ -32,7 +32,6 @@ if [ -n "$(git status --porcelain)" ]; then
 fi
 git pull --ff-only origin main
 mise install
-pnpm install --frozen-lockfile
 mise bootstrap packages up --manager brew
 '''
 
