@@ -2,6 +2,8 @@
 # https://github.com/jesseduffield/lazygit/blob/master/docs/Config.md
 # https://github.com/jesseduffield/lazygit/blob/master/docs/Custom_Command_Keybindings.md#placeholder-values
 
+update:
+  method: never
 worktree:
   defaultPath: ~/git/worktrees/
 services:
