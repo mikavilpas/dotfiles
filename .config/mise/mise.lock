@@ -92,7 +92,7 @@ url = "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9
 url_api = "https://api.github.com/repos/fish-shell/fish-shell/releases/assets/551147059"
 
 [[tools."aqua:jdx/mise"]]
-version = "2026.12.5"
+version = "2026.12.6"
 backend = "aqua:jdx/mise"
 specifiers = ["2026.12.5"]
 
@@ -1397,7 +1397,7 @@ url = "https://github.com/reteps/dockerfmt/releases/download/v1.0.0/dockerfmt-v1
 url_api = "https://api.github.com/repos/reteps/dockerfmt/releases/assets/746326023"
 
 [[tools."github:tekumara/typos-lsp"]]
-version = "0.1.58"
+version = "0.1.59"
 backend = "github:tekumara/typos-lsp"
 specifiers = ["0.1.58"]
 
