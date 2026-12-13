@@ -5,3 +5,8 @@ settings.task.auto_infer = ["node"]
 [monorepo]
 lockfile = true
 config_roots = ["."]
+
+# pnpm forwards the literal `--` that mise adds to inferred node tasks, which
+# `tui` rejects. Run it directly so arguments arrive untouched.
+[tasks.tui]
+run = "pnpm --filter ./integration-tests/ exec tui"
