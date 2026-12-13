@@ -1,1 +1,7 @@
+monorepo_root = true
 settings.lockfile = true
+settings.task.auto_infer = ["node"]
+
+[monorepo]
+lockfile = true
+config_roots = ["."]
