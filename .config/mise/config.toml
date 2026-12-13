@@ -153,12 +153,12 @@ tap_to_click = true
 age = "1.4.0"
 ast-grep = "0.51.3"
 atuin = "18.27.0"
-aws-cli = { version = "2.43.5", symlink_bins = "true" }
+aws-cli = { version = "2.43.6", symlink_bins = "true" }
 bat = "0.27.0"
 bob = "4.3.0"
 bottom = "0.15.0"
 cargo-binstall = "1.29.0"
-claude-code = "2.1.340"
+claude-code = "2.1.341"
 delta = "0.23.0"
 dotenv-linter = "4.0.0"
 fd = "10.5.2"
@@ -180,12 +180,12 @@ shellcheck = "0.12.0"
 shfmt = "3.15.0"
 starship = "1.28.0"
 stylua = "2.6.0"
-tombi = "v1.11.4"
+tombi = "v1.12.0"
 tree-sitter = "0.27.2"
 typos = "1.53.0"
 usage = "7.6.0"
 uv = "0.13.13"
-watchexec = "2.8.0"
+watchexec = "2.9.0"
 zizmor = "1.33.1"
 zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
@@ -205,7 +205,7 @@ asset_pattern = "bacon_*.zip"
 bin_path = "aarch64-apple-darwin"
 
 [tools.glab]
-version = "v1.137.0"
+version = "v1.138.0"
 postinstall = """
 mkdir -p ~/.config/fish/completions
 glab completion -s fish > ~/.config/fish/completions/glab.fish
