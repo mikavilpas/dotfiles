@@ -33,6 +33,7 @@ fi
 git pull --ff-only origin main
 mise install
 pnpm install --frozen-lockfile
+mise bootstrap packages up --manager brew
 '''
 
 # run automatically. Apply with `mise bootstrap macos launchd-agents status` / apply
