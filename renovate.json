@@ -27,6 +27,11 @@
       ],
       "matchDepNames": ["aqua:fish-shell/fish-shell"],
       "groupName": "fish-shell"
+    },
+    {
+      "description": ["https://github.com/watchexec/watchexec/issues/1209"],
+      "matchPackageNames": ["watchexec"],
+      "allowedVersions": "!/^2\\.9\\.0/"
     }
   ]
 }
