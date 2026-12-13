@@ -94,48 +94,48 @@ url_api = "https://api.github.com/repos/fish-shell/fish-shell/releases/assets/55
 [[tools."aqua:jdx/mise"]]
 version = "2026.12.6"
 backend = "aqua:jdx/mise"
-specifiers = ["2026.12.5"]
+specifiers = ["2026.12.6"]
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64"]
-checksum = "sha256:257420de4374d9ff6510f7994517e5c89a49d9b70535e75890e3a4feef5681c8"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/845180488"
+checksum = "sha256:e32ee2b14b1576ec934e1faf711b087f2a38b85404cf47cda388bc5d22948986"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.6/mise-v2026.12.6-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/855123964"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64-musl"]
-checksum = "sha256:257420de4374d9ff6510f7994517e5c89a49d9b70535e75890e3a4feef5681c8"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/845180488"
+checksum = "sha256:e32ee2b14b1576ec934e1faf711b087f2a38b85404cf47cda388bc5d22948986"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.6/mise-v2026.12.6-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/855123964"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64"]
-checksum = "sha256:1a1413b809cc756184053f8e589b3d92acbcae04e447946fc217b64d5d46ea1f"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/845182193"
+checksum = "sha256:63f11b397341161da357890df744606eae4734f8adfa9253ffefc6c106590424"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.6/mise-v2026.12.6-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/855125528"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64-musl"]
-checksum = "sha256:1a1413b809cc756184053f8e589b3d92acbcae04e447946fc217b64d5d46ea1f"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/845182193"
+checksum = "sha256:63f11b397341161da357890df744606eae4734f8adfa9253ffefc6c106590424"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.6/mise-v2026.12.6-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/855125528"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-arm64"]
-checksum = "sha256:9cef44fe9ea5941a6374e189cecfc805c0017ddf871fea138bb0e6f658e3978a"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/845182910"
+checksum = "sha512:07651cecb6727e3a98ecc5c0c783db2e6d37e071f0de185b3780ebef35b92e794e8dfb1a4201c58f001c03f0e5a039335e012ad39386a10669579b79678d6af8"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.6/mise-v2026.12.6-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/855125949"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-x64"]
-checksum = "sha256:542f7eb2c9d25b66895bb19d2c885fa0af4e4a4b599e2d500522e56bf89a3ac0"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-macos-x64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/845183142"
+checksum = "sha256:048b6f7858c66efc1d862911045a2df51dfaa2f2b13f8fbdb7ddf5af7506a9d9"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.6/mise-v2026.12.6-macos-x64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/855126137"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.windows-x64"]
-checksum = "sha256:57e7f70bab97a67afd7dd599283eff5782b52f7934e6c4d5912621d955b63d6e"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.5/mise-v2026.12.5-windows-x64.zip"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/845183631"
+checksum = "sha256:fb7f1e496c64343c94170e21a21a2d8ec944df98930c3b608d043ed4281a85b2"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.6/mise-v2026.12.6-windows-x64.zip"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/855126427"
 provenance = "minisign"
 
 [[tools."aqua:mfontanini/presenterm"]]
@@ -233,9 +233,9 @@ url = "https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-pc-w
 url_api = "https://api.github.com/repos/ouch-org/ouch/releases/assets/561447598"
 
 [[tools."asdf:mise-plugins/mise-jfrog-cli"]]
-version = "2.136.0"
+version = "2.137.0"
 backend = "asdf:mise-plugins/mise-jfrog-cli"
-specifiers = ["2.136.0"]
+specifiers = ["2.137.0"]
 
 [[tools.ast-grep]]
 version = "0.51.3"
@@ -327,33 +327,34 @@ url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/853083212"
 provenance = "github-attestations"
 
 [[tools.aws-cli]]
-version = "2.43.5"
+version = "2.43.6"
 backend = "aqua:aws/aws-cli"
-specifiers = ["2.43.5"]
+specifiers = ["2.43.6"]
+unsupported_platforms = ["windows-x64"]
 
 [tools.aws-cli."platforms.linux-arm64"]
-checksum = "sha256:2e962fb09daa93fc89497c5bced4aa8259b007720390335c4583ebc13458ac55"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.5.zip"
+checksum = "sha256:c42638d9089dccc1ff2cec9c3aa7cd8559a557b37b0c5f7e9c997b46788b29e3"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.6.zip"
 
 [tools.aws-cli."platforms.linux-arm64-musl"]
-checksum = "sha256:2e962fb09daa93fc89497c5bced4aa8259b007720390335c4583ebc13458ac55"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.5.zip"
+checksum = "sha256:c42638d9089dccc1ff2cec9c3aa7cd8559a557b37b0c5f7e9c997b46788b29e3"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.6.zip"
 
 [tools.aws-cli."platforms.linux-x64"]
-checksum = "sha256:79708dd15abac523dbc878ee4354169651b35c3b7590794402ce9bfe01117606"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.5.zip"
+checksum = "sha256:c435cfde7e21708fb004da4e8cf18b6bb0a2b1da8069f542df5a62627759d794"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.6.zip"
 
 [tools.aws-cli."platforms.linux-x64-musl"]
-checksum = "sha256:79708dd15abac523dbc878ee4354169651b35c3b7590794402ce9bfe01117606"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.5.zip"
+checksum = "sha256:c435cfde7e21708fb004da4e8cf18b6bb0a2b1da8069f542df5a62627759d794"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.6.zip"
 
 [tools.aws-cli."platforms.macos-arm64"]
-checksum = "sha256:8ed49f83b64b8de794aac3bf4d4c6220ce5942f6ab658348ac8e901a50f27730"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.5.pkg"
+checksum = "blake3:cb187b636dce865ed3c9e8a2830f333fa0066c6aac6f81e833512f3b38116184"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.6.pkg"
 
 [tools.aws-cli."platforms.macos-x64"]
-checksum = "sha256:8ed49f83b64b8de794aac3bf4d4c6220ce5942f6ab658348ac8e901a50f27730"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.5.pkg"
+checksum = "sha256:c26b8c6e26e2cf1347fb7d57c1c696a3d72e1b1224af99f939d69149c55f67bf"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.6.pkg"
 
 [[tools.bat]]
 version = "0.27.0"
@@ -554,51 +555,50 @@ backend = "cargo:eza"
 specifiers = ["0.23.5"]
 
 [[tools.claude-code]]
-version = "2.1.340"
+version = "2.1.341"
 backend = "aqua:anthropics/claude-code"
-specifiers = ["2.1.340"]
+specifiers = ["2.1.341"]
 
 [tools.claude-code."platforms.linux-arm64"]
-checksum = "sha256:87d2cbe7ece05e26f073f87d0cd3ff19457cc9b5b11ef244fb50933f57b46fce"
+checksum = "sha256:8fd849094d117f317b5ccff24bc397edce7dc82f3bfda440c2b33045d2e7193d"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/852097223"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634956"
 
 [tools.claude-code."platforms.linux-arm64-musl"]
-checksum = "sha256:a1944ba7b9ae772ff06d44c3c8bfc1b9f89da01f16de0e624d648d6b3a59b408"
+checksum = "sha256:8a80a5d7cdebba39ff5999dc269175bffcb835716801a687c92bffcff62aae88"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/852097225"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634955"
 
 [tools.claude-code."platforms.linux-x64"]
-checksum = "sha256:78d0fe2d0c5ce23278fff9b14e3cb1e907f3bbc4026d3538c41d6e12c099aecd"
+checksum = "sha256:524fc7cbeff59b7a862634f3aabe953f3597c8c381fab92e1ffaf06e149c483f"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/852097835"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856635621"
 
 [tools.claude-code."platforms.linux-x64-musl"]
-checksum = "sha256:55e899772d7ddc3f9d7267eaf4514dd1214e654813ed17bb36dcd42dff40860b"
+checksum = "sha256:ab84488dc4bda1f3775b74abc507f51dde8b6bfec70d286afe91a0a95a42f72b"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/852097218"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634950"
 
 [tools.claude-code."platforms.macos-arm64"]
-checksum = "sha256:96fda964ffca41146d3e370ea55be15e773c1f4654587abd6122a9bc686b6a22"
-checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/852097227"
+checksum = "sha256:9a5058c7230d88e2fcfa19626412f52a3b678d59d8fbeff67a7b0984739544ee"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634957"
 
 [tools.claude-code."platforms.macos-x64"]
-checksum = "sha256:3b1f02f03eff678b5b7b03ffff5dda18cab9eba0dd75029395e6807dcc0922a5"
+checksum = "sha256:1765e36a90c770114ea359c1f1a3a90e6796ffe57e00b11653494c3e6393b8ac"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/852097216"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856634961"
 
 [tools.claude-code."platforms.windows-x64"]
-checksum = "sha256:1b8b1b7f29a5552214b573c20f165f7e0c5abc7c49b3ab949a4327d5607cadeb"
+checksum = "sha256:0d3ac5f85b927077275390782d02f9b4e79590a6523e6d85d0386add76fbe652"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.340/claude-win32-x64.zip"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/852097869"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-win32-x64.zip"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856635660"
 
 [[tools.delta]]
 version = "0.23.0"
@@ -1399,49 +1399,48 @@ url_api = "https://api.github.com/repos/reteps/dockerfmt/releases/assets/7463260
 [[tools."github:tekumara/typos-lsp"]]
 version = "0.1.59"
 backend = "github:tekumara/typos-lsp"
-specifiers = ["0.1.58"]
+specifiers = ["v0.1.59"]
 
 [tools."github:tekumara/typos-lsp"."platforms.linux-arm64"]
-checksum = "sha256:3d9bd0d2f3a832716404860c779ff2b5bd07c2f02d61767b81497864462cf6e1"
+checksum = "sha256:494871f9d95e146ebf1ad2ccdd5f0149729c68f2124d548f25f1d225b5b56e05"
 checksum_source = "mise-versions"
-url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.58/typos-lsp-v0.1.58-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/715746773"
+url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.59/typos-lsp-v0.1.59-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/869828694"
 
 [tools."github:tekumara/typos-lsp"."platforms.linux-arm64-musl"]
-checksum = "sha256:effdb52a670f3591b360d0d1ba66bcdbcd851338192e665dd7298f9c05e3c7c4"
+checksum = "sha256:8a7529b80a221823e1f5f95cfc87ceb65ce0ffc4373fac240bf256dc96b8b34f"
 checksum_source = "mise-versions"
-url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.58/typos-lsp-v0.1.58-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/715746769"
+url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.59/typos-lsp-v0.1.59-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/869828686"
 
 [tools."github:tekumara/typos-lsp"."platforms.linux-x64"]
-checksum = "sha256:fb10d2dd5dc1be33bb53cd9245e5e07484c187c13e8ed9ec848da5df0bdc9f89"
+checksum = "sha256:cdd113975772a51362b9a56a162c532ee75b73700bcb3c1205618ed9a4726d27"
 checksum_source = "mise-versions"
-url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.58/typos-lsp-v0.1.58-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/715746760"
+url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.59/typos-lsp-v0.1.59-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/869828679"
 
 [tools."github:tekumara/typos-lsp"."platforms.linux-x64-musl"]
-checksum = "sha256:c25cfe09258dfa9c759727f75269eaee940741fffb18826f66b5787b93f19550"
+checksum = "sha256:56493a96119e5f191415c723e74fd41adb388981cb239ff797fcd39995fe6a96"
 checksum_source = "mise-versions"
-url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.58/typos-lsp-v0.1.58-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/715746768"
+url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.59/typos-lsp-v0.1.59-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/869828683"
 
 [tools."github:tekumara/typos-lsp"."platforms.macos-arm64"]
-checksum = "sha256:ef2bd582fc4a180bb5ac139fd9eb231d63dc7f11707651066bd62620f5ee57ce"
-checksum_source = "mise-versions"
-url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.58/typos-lsp-v0.1.58-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/715746778"
+checksum = "sha256:89d6b148e58481d46a12ceb34777eb8025a2e0d1eca006cfe0f3d530776690cb"
+url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.59/typos-lsp-v0.1.59-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/869828698"
 
 [tools."github:tekumara/typos-lsp"."platforms.macos-x64"]
-checksum = "sha256:53da2d2f688eb1e8b79c9e67fe21711fce651fcba9d797d444ff7444e440ae05"
+checksum = "sha256:a2923290528e7ed3731d074d25693f7cca389b5c5f2325f7601df4976390ceb8"
 checksum_source = "mise-versions"
-url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.58/typos-lsp-v0.1.58-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/715746765"
+url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.59/typos-lsp-v0.1.59-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/869828690"
 
 [tools."github:tekumara/typos-lsp"."platforms.windows-x64"]
-checksum = "sha256:626fc52b7f056c9b84714fecb8cc6af926a11cca5b7e17126d809d8615ccab95"
+checksum = "sha256:1423b4846d137aaffdf1df3278cdc22786b0540d909d48578ec21a5d6b3744c3"
 checksum_source = "mise-versions"
-url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.58/typos-lsp-v0.1.58-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/715746774"
+url = "https://github.com/tekumara/typos-lsp/releases/download/v0.1.59/typos-lsp-v0.1.59-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tekumara/typos-lsp/releases/assets/869828681"
 
 [[tools.gitleaks]]
 version = "8.30.1"
@@ -1491,44 +1490,44 @@ url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8
 url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378333178"
 
 [[tools.glab]]
-version = "1.136.0"
+version = "1.138.0"
 backend = "gitlab:gitlab-org/cli"
-specifiers = ["v1.136.0"]
+specifiers = ["v1.138.0"]
 
 [tools.glab."platforms.linux-arm64"]
-checksum = "sha256:bd3dfb355320f8841773e4639edc0126ecdbbbe16aec9650541cf63bf6f77990"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_linux_arm64%2Etar%2Egz"
+checksum = "sha256:568c4b073c3d5c3740e03652e54fdd879424108571c5d4b91313ad1ca2143f93"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_linux_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E138%2E0/glab_1%2E138%2E0_linux_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-arm64-musl"]
-checksum = "sha256:bd3dfb355320f8841773e4639edc0126ecdbbbe16aec9650541cf63bf6f77990"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_linux_arm64%2Etar%2Egz"
+checksum = "sha256:568c4b073c3d5c3740e03652e54fdd879424108571c5d4b91313ad1ca2143f93"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_linux_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E138%2E0/glab_1%2E138%2E0_linux_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-x64"]
-checksum = "sha256:e2fbfd86f1fd4387e43b65390cc4afaaae4b4c35c774c79c12fb1f5cf149d235"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_linux_amd64%2Etar%2Egz"
+checksum = "sha256:e05114f037d4d93a80003c410473c271421808c2939163d490fc30d4107d9971"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_linux_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E138%2E0/glab_1%2E138%2E0_linux_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-x64-musl"]
-checksum = "sha256:e2fbfd86f1fd4387e43b65390cc4afaaae4b4c35c774c79c12fb1f5cf149d235"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_linux_amd64%2Etar%2Egz"
+checksum = "sha256:e05114f037d4d93a80003c410473c271421808c2939163d490fc30d4107d9971"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_linux_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E138%2E0/glab_1%2E138%2E0_linux_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.macos-arm64"]
-checksum = "sha256:edca4800c8dca4443734f0c419fa9bce13efa7290c5d6a01d043f6806eb2f80f"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_darwin_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_darwin_arm64%2Etar%2Egz"
+checksum = "sha256:cb55e007079663a9a5ecb76dc18e546b8c516d187c2d05db500ab5cae9135c18"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_darwin_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E138%2E0/glab_1%2E138%2E0_darwin_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.macos-x64"]
-checksum = "sha256:9ead5097ca282191766dfc263ce5f8f336ba79e66f0809f81f79b1308020e2c5"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_darwin_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_darwin_amd64%2Etar%2Egz"
+checksum = "sha256:2b24e47d386bfe955bf943f70bcca9e30f76d45d8da1d21fbc6829d20760bf2d"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_darwin_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E138%2E0/glab_1%2E138%2E0_darwin_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.windows-x64"]
-checksum = "sha256:9166ff5ce237fc433dbb688486e34cf16f0ef4e6dcaae970f9bd06a29394ac65"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_windows_amd64.zip"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_windows_amd64%2Ezip"
+checksum = "sha256:71861d71896de594bc20cc0dec21067fdd981187b85dafaa32096ab2436dc7af"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0/downloads/glab_1.138.0_windows_amd64.zip"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E138%2E0/glab_1%2E138%2E0_windows_amd64%2Ezip"
 
 [[tools.hadolint]]
 version = "2.16.1"
@@ -2341,50 +2340,50 @@ url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.6.0/stylua-w
 url_api = "https://api.github.com/repos/JohnnyMorganz/StyLua/releases/assets/628186216"
 
 [[tools.tombi]]
-version = "v1.11.4"
+version = "v1.12.0"
 backend = "aqua:tombi-toml/tombi"
-specifiers = ["v1.11.4"]
+specifiers = ["v1.12.0"]
 
 [tools.tombi."platforms.linux-arm64"]
-checksum = "sha256:b87d2a5b98e3c489e290da7565173b9578f0bfdd0993b8dbba50396a92efabe8"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/826137081"
+checksum = "sha256:cddbe3a4cf0ca32e1ad92041d5db28f27feb4403c784aca53e25bae5245179b3"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856060812"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-arm64-musl"]
-checksum = "sha256:b87d2a5b98e3c489e290da7565173b9578f0bfdd0993b8dbba50396a92efabe8"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/826137081"
+checksum = "sha256:cddbe3a4cf0ca32e1ad92041d5db28f27feb4403c784aca53e25bae5245179b3"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856060812"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64"]
-checksum = "sha256:6f9146498d2c3f8a1db9a4ea5b3b3e32ab1000c53d9392b6141aafc0c22d0b6b"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/826137165"
+checksum = "sha256:54dc0e8041b5e0cf4e8ad51687789a88c251cc478f299899bf0d2a2a7dc9b474"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856061035"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64-musl"]
-checksum = "sha256:6f9146498d2c3f8a1db9a4ea5b3b3e32ab1000c53d9392b6141aafc0c22d0b6b"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/826137165"
+checksum = "sha256:54dc0e8041b5e0cf4e8ad51687789a88c251cc478f299899bf0d2a2a7dc9b474"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856061035"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-arm64"]
-checksum = "sha256:b80f3efcb6ea9bab05b26855d1c4c2173bddbcf77da89494c0c04c62facaa92c"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/826137083"
+checksum = "sha256:84b81a11b2ad176496d8e244aab65cc92643ca873d500d8e6a83052250e0c15a"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856060807"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-x64"]
-checksum = "sha256:50fa598299dc4f4fbd4cdbbfd6bde11c57fbf6853a65511099ad8c886ec2d01f"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/826137085"
+checksum = "sha256:52c17958abb5a445fd9d06544d4c0c617e927c753cd010b7feb55609003d6a17"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856060797"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.windows-x64"]
-checksum = "sha256:0a009e3c4ffbe34d02565c56f304a47d5b5a4caed83934c2c3d5d8f5279c1999"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.11.4/tombi-cli-1.11.4-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/826137152"
+checksum = "sha256:9e58fccae8a9af1d293ab905cc12cfa3a019c6ba6cdd70af8ac8ec6ccc3ea2a3"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.0/tombi-cli-1.12.0-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/856060975"
 provenance = "github-attestations"
 
 [[tools.tree-sitter]]
