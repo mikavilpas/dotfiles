@@ -24,6 +24,10 @@ config-version = 2
 # bindings below (0-9); version 2 needs it to be explicit.
 persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
 
+# Treat macOS native tabs (e.g. ghostty tabs) as AeroSpace containers. Needs an
+# AeroSpace restart. https://github.com/nikitabobko/AeroSpace/issues/68
+experimental-native-tabs = true
+
 # Start AeroSpace at login
 start-at-login = true
 
