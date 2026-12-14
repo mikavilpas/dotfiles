@@ -29,6 +29,7 @@ settings.dotfiles.default_mode = "symlink"
 "~/.config/delta" = {}
 "~/.config/fd" = {}
 "~/.config/fish" = {}
+"~/.config/ghostty" = {}
 "~/.config/husky" = {}
 "~/.config/lazygit" = {}
 "~/.config/mise" = {}
@@ -84,6 +85,7 @@ settings.dotfiles.default_mode = "symlink"
 "brew:exiftool" = "latest"
 "brew:media-info" = "latest"
 
+"brew-cask:ghostty" = "latest"
 "brew-cask:nikitabobko/tap/aerospace" = "latest"
 "brew-cask:caffeine" = "latest"
 "brew-cask:font-dejavu-sans-mono-nerd-font" = "latest"
