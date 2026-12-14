@@ -6,6 +6,9 @@ settings.task.auto_infer = ["node"]
 lockfile = true
 config_roots = ["."]
 
+[tools]
+"github:joshdk/retry" = "1.4.0"
+
 # pnpm forwards the literal `--` that mise adds to inferred node tasks, which
 # `tui` rejects. Run it directly so arguments arrive untouched.
 [tasks.tui]
@@ -30,9 +33,13 @@ if [ -n "$(git status --porcelain)" ]; then
   echo "Working tree is dirty, skipping"
   exit 0
 fi
-git pull --ff-only origin main
+
+echo "Pulling main from origin"
+retry -attempts=6 -sleep=5s git pull --ff-only origin main
+echo "Running mise install"
 mise install
-mise bootstrap packages up --manager brew
+echo "Running mise bootstrap packages up --manager brew"
+mise bootstrap packages up --manager brew --yes
 '''
 
 # run automatically. Apply with `mise bootstrap macos launchd-agents status` / apply
