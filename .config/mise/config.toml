@@ -176,7 +176,7 @@ oxfmt = "0.75.0"
 ripgrep = { version = "16.0.0", exe = "rg" }
 rtk = "v1.3.0"
 rtk-proxy = "v1.3.0"
-rumdl = "v0.4.1"
+rumdl = "v0.4.2"
 sccache = "0.21.0"
 sd = "1.1.0"
 shellcheck = "0.12.0"
@@ -192,7 +192,7 @@ watchexec = "2.8.0"
 zizmor = "1.33.1"
 zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
-go = "1.27.4"
+go = "1.27.5"
 
 [tools."github:mikavilpas/dotfiles"]
 version = "2.0.2"
