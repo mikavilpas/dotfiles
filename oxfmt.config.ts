@@ -8,6 +8,7 @@ export default defineConfig({
     "pnpm-lock.yaml",
     "mise.lock",
     ".config/mise/locks",
+    ".mise/locks",
     ".repro",
     "CHANGELOG.md",
   ],
