@@ -192,6 +192,7 @@ watchexec = "2.8.0"
 zizmor = "1.33.1"
 zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
+go = "1.27.4"
 
 [tools."github:mikavilpas/dotfiles"]
 version = "2.0.2"
