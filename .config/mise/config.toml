@@ -153,12 +153,12 @@ tap_to_click = true
 age = "1.4.0"
 ast-grep = "0.51.3"
 atuin = "18.27.0"
-aws-cli = { version = "2.43.6", symlink_bins = "true" }
+aws-cli = { version = "2.43.7", symlink_bins = "true" }
 bat = "0.27.0"
 bob = "4.3.0"
 bottom = "0.15.0"
 cargo-binstall = "1.29.0"
-claude-code = "2.1.341"
+claude-code = "2.1.345"
 delta = "0.23.0"
 dotenv-linter = "4.0.0"
 fd = "10.5.2"
@@ -219,7 +219,7 @@ mise exec -- fnox completion fish > ~/.config/fish/completions/fnox.fish
 """
 
 [tools.github-cli]
-version = "2.106.1"
+version = "2.107.0"
 postinstall = """
 mkdir -p ~/.config/fish/completions
 mise exec -- gh completion --shell fish > ~/.config/fish/completions/gh.fish
