@@ -126,7 +126,7 @@ tap_to_click = true
 # let renovate manage the version for mise itself. Note that in a new
 # installation this is a chicken-and-egg issue, so mise will need to be
 # bootstrapped with e.g. homebrew for the first installation.
-"aqua:jdx/mise" = "2026.12.6"
+"aqua:jdx/mise" = "2026.12.7"
 
 # renovate: datasource=crate depName=cargo-nextest
 "cargo:cargo-nextest" = "0.9.152"
@@ -160,7 +160,7 @@ aws-cli = { version = "2.43.7", symlink_bins = "true" }
 bat = "0.27.0"
 bob = "4.3.0"
 bottom = "0.15.0"
-cargo-binstall = "1.29.0"
+cargo-binstall = "1.30.0"
 claude-code = "2.1.346"
 delta = "0.23.0"
 dotenv-linter = "4.0.0"
@@ -187,8 +187,8 @@ tombi = "v1.12.0"
 tree-sitter = "0.27.2"
 typos = "1.53.0"
 usage = "7.6.0"
-uv = "0.13.14"
-watchexec = "2.8.0"
+uv = "0.13.15"
+watchexec = "2.9.1"
 zizmor = "1.33.1"
 zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
@@ -204,7 +204,7 @@ mika init fish --output-dir ~/.config/fish/mika/
 
 # The release zip bundles every platform, one directory per target triple
 [tools."github:Canop/bacon"]
-version = "3.26.0"
+version = "v3.27.0"
 asset_pattern = "bacon_*.zip"
 bin_path = "aarch64-apple-darwin"
 
