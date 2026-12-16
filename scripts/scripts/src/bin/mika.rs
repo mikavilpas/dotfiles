@@ -1,4 +1,4 @@
-use clap::Parser;
+use clap::{CommandFactory, Parser};
 use std::process::exit;
 
 use scripts::{
@@ -51,6 +51,11 @@ pub fn main() {
                 }
             },
         }
+        return;
+    }
+
+    if let Commands::Completions { shell } = &cli.command {
+        clap_complete::generate(*shell, &mut Cli::command(), "mika", &mut std::io::stdout());
         return;
     }
 
@@ -171,5 +176,6 @@ pub fn main() {
         // Already handled above before git repo discovery
         Commands::AutosquashBranch { .. } => unreachable!(),
         Commands::Init { .. } => unreachable!(),
+        Commands::Completions { .. } => unreachable!(),
     }
 }

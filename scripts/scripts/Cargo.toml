@@ -1,6 +1,6 @@
 [package]
 name = "scripts"
-version = "2.0.2"
+version = "3.0.0"
 edition = "2024"
 
 [dependencies]
@@ -24,7 +24,3 @@ insta = "=1.49.0"
 pretty_assertions = "=1.4.1"
 tempfile = "=3.27.0"
 test_utils = { path = "../test_utils" }
-
-[build-dependencies]
-clap = { version = "4.5.47", features = ["derive"] }
-clap_complete = { version = "4.5.57" }
