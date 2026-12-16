@@ -1960,6 +1960,7 @@ specifiers = ["0.75.0"]
 version = "0.3.2"
 backend = "pipx:awslabs.cloudwatch-mcp-server"
 specifiers = ["0.3.2"]
+uv = { path = ".mise/locks/pipx-awslabs-cloudwatch-mcp-server/0.3.2", digest = "sha256:d121a7be904b26f26aac2d50d4516a6d18be448a78f1ac50555853f9b6935e0b" }
 
 [[tools.pnpm]]
 version = "12.29.0"
