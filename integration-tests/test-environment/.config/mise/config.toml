@@ -7,8 +7,8 @@ experimental = true # [completions] is experimental
 [tool_alias]
 mika = "github:mikavilpas/dotfiles"
 
-[tools]
-mika = "3.0.0"
+# The mika version is set by the test with MISE_MIKA_VERSION, pointing at the
+# binary built from this repo.
 
 # mise runs this at the first Tab (no shell, in a temp dir) and caches the
 # script per mika version.

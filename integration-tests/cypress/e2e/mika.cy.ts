@@ -15,7 +15,8 @@ describe("mika terminal application (personal application)", () => {
         // load ~/dotfiles/.config/mise/config.toml as project config. Stop the
         // search at HOME (the test directory) so only the test config applies.
         MISE_CEILING_PATHS: "~",
-        MISE_DATA_DIR: z.string().parse(Cypress.expose("MISE_DATA_DIR")),
+        // test the mika built from this repo, not a released version
+        MISE_MIKA_VERSION: `path:${z.string().parse(Cypress.expose("MIKA_CARGO_ROOT"))}`,
       },
       configureTerminal: t => {
         t.recipes.supportDA1()

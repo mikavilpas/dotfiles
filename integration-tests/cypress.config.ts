@@ -5,9 +5,9 @@ import { defineConfig } from "cypress"
 
 export default defineConfig({
   expose: {
-    // the test environment overrides HOME, so tests that run mise need the
-    // real data dir to find the installed tools
-    MISE_DATA_DIR: process.env["MISE_DATA_DIR"] ?? join(homedir(), ".local", "share", "mise"),
+    // `cargo install --path scripts/` puts the mika under test here. The test
+    // environment overrides HOME, so the path is resolved outside of it.
+    MIKA_CARGO_ROOT: process.env["CARGO_HOME"] ?? join(homedir(), ".cargo"),
   },
   e2e: {
     baseUrl: "http://localhost:3000",
