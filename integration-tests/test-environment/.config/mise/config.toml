@@ -1,0 +1,16 @@
+# The global mise config of the test environment (HOME is the test directory).
+# Only mika: the real ~/.config/mise/config.toml is deliberately not linked
+# here, so the tests do not depend on it.
+[settings]
+experimental = true # [completions] is experimental
+
+[tool_alias]
+mika = "github:mikavilpas/dotfiles"
+
+# The mika version is set by the test with MISE_MIKA_VERSION, pointing at the
+# binary built from this repo.
+
+# mise runs this at the first Tab (no shell, in a temp dir) and caches the
+# script per mika version.
+[completions]
+mika = "mika completions {shell}"

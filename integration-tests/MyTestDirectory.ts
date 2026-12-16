@@ -14,7 +14,19 @@ export const MyTestDirectorySchema = z.object({
   name: z.literal("test-environment/"),
   type: z.literal("directory"),
   contents: z.object({
-    ".config": z.object({ name: z.literal(".config/"), type: z.literal("directory"), contents: z.object({}) }),
+    ".config": z.object({
+      name: z.literal(".config/"),
+      type: z.literal("directory"),
+      contents: z.object({
+        fish: z.object({ name: z.literal("fish/"), type: z.literal("directory"), contents: z.object({}) }),
+        lazygit: z.object({ name: z.literal("lazygit/"), type: z.literal("directory"), contents: z.object({}) }),
+        mise: z.object({
+          name: z.literal("mise/"),
+          type: z.literal("directory"),
+          contents: z.object({ "config.toml": z.object({ name: z.literal("config.toml"), type: z.literal("file") }) }),
+        }),
+      }),
+    }),
     ".gitconfig": z.object({
       name: z.literal(".gitconfig"),
       type: z.literal("file-symlink"),
@@ -28,6 +40,14 @@ export type MyTestDirectoryContentsSchemaType = z.infer<typeof MyTestDirectorySc
 
 export type MyTestDirectory = MyTestDirectoryContentsSchemaType["contents"]
 
-export const testDirectoryFiles = z.enum([".config", ".gitconfig", "."])
+export const testDirectoryFiles = z.enum([
+  ".config/fish",
+  ".config/lazygit",
+  ".config/mise/config.toml",
+  ".config/mise",
+  ".config",
+  ".gitconfig",
+  ".",
+])
 export type MyTestDirectoryFile = z.infer<typeof testDirectoryFiles>
 export type MyNeovimAppName = "nvim"

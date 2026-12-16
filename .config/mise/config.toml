@@ -10,6 +10,7 @@ settings.minimum_release_age = "3d"
 settings.idiomatic_version_file_enable_tools = ["pnpm", "node"]
 settings.dotfiles.root = "~/dotfiles"
 settings.dotfiles.default_mode = "symlink"
+settings.experimental = true
 
 [dotfiles]
 # ~/.npmrc is intentionally NOT managed here: the real ~/.npmrc holds secret
@@ -126,7 +127,7 @@ tap_to_click = true
 # let renovate manage the version for mise itself. Note that in a new
 # installation this is a chicken-and-egg issue, so mise will need to be
 # bootstrapped with e.g. homebrew for the first installation.
-"aqua:jdx/mise" = "2026.12.7"
+"aqua:jdx/mise" = "2026.12.10"
 
 # renovate: datasource=crate depName=cargo-nextest
 "cargo:cargo-nextest" = "0.9.152"
@@ -193,17 +194,15 @@ zizmor = "1.33.1"
 zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
 go = "1.27.5"
+mika = "3.0.0"
 
 [tool_alias]
 mika = "github:mikavilpas/dotfiles"
 
-[tools.mika]
-version = "2.0.2"
-postinstall = """
-mkdir -p ~/.config/fish/completions ~/.config/fish/mika
-# run initialization for the fish shell after installing / updating
-mika init fish --output-dir ~/.config/fish/mika/
-"""
+# mise runs this at the first Tab (no shell, in a temp dir) and caches the
+# script per mika version. Needs settings.experimental at the time of writing.
+[completions]
+mika = "mika completions {shell}"
 
 # The release zip bundles every platform, one directory per target triple
 [tools."github:Canop/bacon"]

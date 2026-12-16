@@ -38,7 +38,7 @@ fish_add_path ~/.local/share/mise/installs/aqua-jdx-mise/latest/mise/bin
 set --global --export MISE_GITHUB_CREDENTIAL_COMMAND "gh auth token --hostname github.com"
 fish_add_path $HOME/.local/share/nvim/mason/bin
 
-# activate the lazy loadable completions for the mika tool
+# activate the lazy loadable completions for some of my own tools
 set --append fish_function_path ~/.config/fish/mika
 
 # skip everything in CI because initialization will fail if all the required
