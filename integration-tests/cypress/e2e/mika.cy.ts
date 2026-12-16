@@ -1,13 +1,21 @@
 import assert from "assert"
 
+import * as z from "zod"
+
 describe("mika terminal application (personal application)", () => {
-  it.skip("provides tab completions for the commands", () => {
+  it("provides tab completions for the commands", () => {
     cy.visit("/")
     cy.startTerminalApplication({
-      commandToRun: ["fish"],
+      // CI skips `mise activate fish` in config.fish, so activate it here: mise
+      // provides the mika completions
+      commandToRun: ["fish", "--init-command", "mise activate fish | source"],
       additionalEnvironmentVariables: {
-        MISE_NO_CONFIG: "1", // disable mise config for the test
         CI: "1", // skip fish config init (fnm, atuin, etc.) that isn't available in tests
+        // The test directory is inside the dotfiles repo, so mise would also
+        // load ~/dotfiles/.config/mise/config.toml as project config. Stop the
+        // search at HOME (the test directory) so only the test config applies.
+        MISE_CEILING_PATHS: "~",
+        MISE_DATA_DIR: z.string().parse(Cypress.expose("MISE_DATA_DIR")),
       },
       configureTerminal: t => {
         t.recipes.supportDA1()
