@@ -154,7 +154,7 @@ tap_to_click = true
 "npm:yaml-language-server" = "2.0.0"
 "pipx:awslabs.cloudwatch-mcp-server" = "0.3.2"
 age = "1.4.0"
-ast-grep = "0.51.3"
+ast-grep = "0.51.4"
 atuin = "18.28.0"
 aws-cli = { version = "2.43.7", symlink_bins = "true" }
 bat = "0.27.0"
