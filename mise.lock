@@ -970,50 +970,47 @@ version = "3.27.0"
 backend = "github:Canop/bacon"
 specifiers = ["v3.27.0"]
 
-[tools."github:Canop/bacon".options]
-asset_pattern = "bacon_*.zip"
-
 [tools."github:Canop/bacon"."platforms.linux-arm64"]
-checksum = "sha256:1cdf17bff2b72bcf344f4161b3770d522a0fe6a9683f456aa03d7b3e51cc7fea"
+checksum = "sha256:2d58dfc5fd74b03647fcad1deb696ee74ebcbac9c838fa04a81f56c6bb5014e4"
 checksum_source = "mise-versions"
-url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon_3.27.0.zip"
-url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741949"
+url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741847"
 
 [tools."github:Canop/bacon"."platforms.linux-arm64-musl"]
-checksum = "sha256:1cdf17bff2b72bcf344f4161b3770d522a0fe6a9683f456aa03d7b3e51cc7fea"
+checksum = "sha256:a8113f7a22a4ce76ee0b5b7626dbd90eca30f9acb12a849ade4347fcb4dfbea6"
 checksum_source = "mise-versions"
-url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon_3.27.0.zip"
-url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741949"
+url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741848"
 
 [tools."github:Canop/bacon"."platforms.linux-x64"]
-checksum = "sha256:1cdf17bff2b72bcf344f4161b3770d522a0fe6a9683f456aa03d7b3e51cc7fea"
+checksum = "sha256:8c79e6817b41c3f48307797654b430afdc5af95581b8f16de5a715f036849c7f"
 checksum_source = "mise-versions"
-url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon_3.27.0.zip"
-url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741949"
+url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741850"
 
 [tools."github:Canop/bacon"."platforms.linux-x64-musl"]
-checksum = "sha256:1cdf17bff2b72bcf344f4161b3770d522a0fe6a9683f456aa03d7b3e51cc7fea"
+checksum = "sha256:3450503b6c2e6f11d13d1cad868c4ebf5f95d455204d7305a0e69bb86dd64654"
 checksum_source = "mise-versions"
-url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon_3.27.0.zip"
-url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741949"
+url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741932"
 
 [tools."github:Canop/bacon"."platforms.macos-arm64"]
-checksum = "sha256:1cdf17bff2b72bcf344f4161b3770d522a0fe6a9683f456aa03d7b3e51cc7fea"
+checksum = "sha256:c9a2106073b5421ace629a1b149a342069e36146cc86aa30e5ed3dfbfa16e3f5"
 checksum_source = "mise-versions"
-url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon_3.27.0.zip"
-url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741949"
+url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741846"
 
 [tools."github:Canop/bacon"."platforms.macos-x64"]
-checksum = "sha256:1cdf17bff2b72bcf344f4161b3770d522a0fe6a9683f456aa03d7b3e51cc7fea"
+checksum = "sha256:1398bacade8963e3fbbb7c48ee12a65504777b5ed6d3aa34f3bac9106a8354e4"
 checksum_source = "mise-versions"
-url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon_3.27.0.zip"
-url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741949"
+url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741849"
 
 [tools."github:Canop/bacon"."platforms.windows-x64"]
-checksum = "sha256:1cdf17bff2b72bcf344f4161b3770d522a0fe6a9683f456aa03d7b3e51cc7fea"
+checksum = "sha256:67548183923cc452eefce93b768bf8e624bdd67007eb06a62a8908a7d292a462"
 checksum_source = "mise-versions"
-url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon_3.27.0.zip"
-url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741949"
+url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-pc-windows-gnu.zip"
+url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741993"
 
 [[tools."github:aaronriekenberg/rust-parallel"]]
 version = "1.24.0"
