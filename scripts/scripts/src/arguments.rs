@@ -99,6 +99,13 @@ pub enum Commands {
         output_dir: PathBuf,
     },
 
+    /// Print the shell completion script for mika to stdout.
+    Completions {
+        /// The shell to generate completions for
+        #[arg(value_enum)]
+        shell: clap_complete::Shell,
+    },
+
     /// Autosquash only the specified branch in a stack, preserving fixups in branches above.
     AutosquashBranch {
         #[command(subcommand)]

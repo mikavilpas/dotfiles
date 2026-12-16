@@ -1,17 +1,14 @@
 use std::fs;
 use std::path::Path;
 
-use clap::CommandFactory;
-use clap_complete::aot::Fish;
-use clap_complete::generate;
-
-use crate::arguments::Cli;
-
-/// Write fish shell function and completion files to the given output directory.
+/// Write fish shell function files to the given output directory.
 ///
 /// - Deletes all existing `.fish` files in the directory first (to clean up stale functions)
 /// - Creates the directory if it doesn't exist
-/// - Writes one file per function, plus a completions file
+/// - Writes one file per function
+///
+/// Completions are not written here: `mika completions <shell>` prints them,
+/// and mise loads them through the `[completions]` table.
 pub fn write_fish_init(output_dir: &Path) -> std::io::Result<String> {
     // Create the directory if it doesn't exist
     fs::create_dir_all(output_dir)?;
@@ -51,15 +48,7 @@ end
         summary_lines.push(format!("  wrote {}", file_path.display()));
     }
 
-    // Generate and write fish completions
-    let completions_path = output_dir.join("mika.fish");
-    let mut buf = Vec::new();
-    let cmd = &mut Cli::command();
-    generate(Fish, cmd, "mika", &mut buf);
-    fs::write(&completions_path, buf)?;
-    summary_lines.push(format!("  wrote {}", completions_path.display()));
-
-    let total = files.len() + 1; // functions + completions
+    let total = files.len();
     Ok(format!(
         "Wrote {total} fish files to {}:\n{}",
         output_dir.display(),
@@ -83,7 +72,6 @@ mod tests {
         assert!(output_dir.exists());
         assert!(output_dir.join("prs.fish").exists());
         assert!(output_dir.join("mrs.fish").exists());
-        assert!(output_dir.join("mika.fish").exists());
     }
 
     #[test]
@@ -104,7 +92,6 @@ mod tests {
         // New files should exist
         assert!(output_dir.join("prs.fish").exists());
         assert!(output_dir.join("mrs.fish").exists());
-        assert!(output_dir.join("mika.fish").exists());
     }
 
     #[test]
@@ -130,17 +117,6 @@ mod tests {
     }
 
     #[test]
-    fn writes_fish_completions() {
-        let tmp = TempDir::new().unwrap();
-        write_fish_init(tmp.path()).unwrap();
-
-        let content = fs::read_to_string(tmp.path().join("mika.fish")).unwrap();
-        assert!(content.contains("complete -c mika"));
-        assert!(content.contains("summary"));
-        assert!(content.contains("branch-summary"));
-    }
-
-    #[test]
     fn does_not_delete_non_fish_files() {
         let tmp = TempDir::new().unwrap();
         let other_file = tmp.path().join("keep_me.txt");
@@ -156,9 +132,8 @@ mod tests {
         let tmp = TempDir::new().unwrap();
         let summary = write_fish_init(tmp.path()).unwrap();
 
-        assert!(summary.contains("Wrote 3 fish files"));
+        assert!(summary.contains("Wrote 2 fish files"));
         assert!(summary.contains("prs.fish"));
         assert!(summary.contains("mrs.fish"));
-        assert!(summary.contains("mika.fish"));
     }
 }
