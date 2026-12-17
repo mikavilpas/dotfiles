@@ -207,7 +207,7 @@ mika = "github:mikavilpas/dotfiles"
 mika = "mika completions {shell}"
 
 [tools.glab]
-version = "v1.138.0"
+version = "v1.139.0"
 postinstall = """
 mkdir -p ~/.config/fish/completions
 glab completion -s fish > ~/.config/fish/completions/glab.fish
