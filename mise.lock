@@ -1927,6 +1927,9 @@ aube = { path = ".mise/locks/npm-fsouza-prettierd/0.29.0", digest = "sha256:0c5c
 backend = "npm:@fsouza/prettierd"
 specifiers = ["0.29.0"]
 
+[tools."npm:@fsouza/prettierd".provenance]
+repository = "github.com/fsouza/prettierd"
+
 [[tools."npm:oxlint"]]
 version = "1.97.0"
 aube = { path = ".mise/locks/npm-oxlint/1.97.0", digest = "sha256:5f5b2fc2d70c16fe9b75f4de3d008dd4a11d155b11eaf2242ab108d662055811" }
