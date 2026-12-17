@@ -197,6 +197,7 @@ jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
 go = "1.27.5"
 mika = "3.0.0"
 fnox = "v1.52.0"
+github-cli = "2.107.0"
 
 [tool_alias]
 mika = "github:mikavilpas/dotfiles"
@@ -211,13 +212,6 @@ version = "v1.139.0"
 postinstall = """
 mkdir -p ~/.config/fish/completions
 glab completion -s fish > ~/.config/fish/completions/glab.fish
-"""
-
-[tools.github-cli]
-version = "2.107.0"
-postinstall = """
-mkdir -p ~/.config/fish/completions
-mise exec -- gh completion --shell fish > ~/.config/fish/completions/gh.fish
 """
 
 [tools.yq]
