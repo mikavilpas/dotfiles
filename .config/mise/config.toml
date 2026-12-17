@@ -199,6 +199,7 @@ mika = "3.0.0"
 fnox = "v1.52.0"
 github-cli = "2.107.0"
 yq = "4.55.1"
+glab = "1.139.0"
 
 [tool_alias]
 mika = "github:mikavilpas/dotfiles"
@@ -207,13 +208,6 @@ mika = "github:mikavilpas/dotfiles"
 # script per mika version. Needs settings.experimental at the time of writing.
 [completions]
 mika = "mika completions {shell}"
-
-[tools.glab]
-version = "v1.139.0"
-postinstall = """
-mkdir -p ~/.config/fish/completions
-glab completion -s fish > ~/.config/fish/completions/glab.fish
-"""
 
 [tools."github:ducaale/xh"]
 version = "0.26.3"
