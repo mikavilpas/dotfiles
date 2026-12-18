@@ -196,10 +196,10 @@ zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
 go = "1.27.5"
 mika = "3.0.0"
-fnox = "v1.52.0"
+fnox = "v1.53.0"
 github-cli = "2.107.0"
 yq = "4.55.1"
-glab = "1.139.0"
+glab = "v1.140.0"
 xh = "0.26.3"
 
 [tool_alias]
