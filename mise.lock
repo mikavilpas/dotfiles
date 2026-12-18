@@ -327,37 +327,37 @@ url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091796"
 provenance = "github-attestations"
 
 [[tools.aws-cli]]
-version = "2.43.7"
+version = "2.44.0"
 backend = "aqua:aws/aws-cli"
-specifiers = ["2.43.7"]
+specifiers = ["2.44.0"]
 
 [tools.aws-cli."platforms.linux-arm64"]
-checksum = "sha256:823285d1dfb9ed0f1df8a5ac28591a58d574fbf4680df53d74452e9a44937557"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.7.zip"
+checksum = "sha256:2fbfc895601ef6c136a4d21e36e866334103377251f773a3d3303b64e7024450"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.0.zip"
 
 [tools.aws-cli."platforms.linux-arm64-musl"]
-checksum = "sha256:823285d1dfb9ed0f1df8a5ac28591a58d574fbf4680df53d74452e9a44937557"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.7.zip"
+checksum = "sha256:2fbfc895601ef6c136a4d21e36e866334103377251f773a3d3303b64e7024450"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.0.zip"
 
 [tools.aws-cli."platforms.linux-x64"]
-checksum = "sha256:392c068dbe744158b8d78b799d45ce2cab314718a59c52ca87f1a023351260c7"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.7.zip"
+checksum = "sha256:69a1b056e16e7900df1995097187c658e3ecc4230f69592933537e4e027baade"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.0.zip"
 
 [tools.aws-cli."platforms.linux-x64-musl"]
-checksum = "sha256:392c068dbe744158b8d78b799d45ce2cab314718a59c52ca87f1a023351260c7"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.7.zip"
+checksum = "sha256:69a1b056e16e7900df1995097187c658e3ecc4230f69592933537e4e027baade"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.0.zip"
 
 [tools.aws-cli."platforms.macos-arm64"]
-checksum = "sha256:1b127928d0ab5383fbeba6af3ce03adb67b43d8a8d068c4873efbe9c627a8958"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.7.pkg"
+checksum = "sha256:5044a0baa0a079b12519e75e5c3d52fdb90ca259a1c4d33777ae7889180c941c"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.0.pkg"
 
 [tools.aws-cli."platforms.macos-x64"]
-checksum = "sha256:1b127928d0ab5383fbeba6af3ce03adb67b43d8a8d068c4873efbe9c627a8958"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.7.pkg"
+checksum = "sha256:5044a0baa0a079b12519e75e5c3d52fdb90ca259a1c4d33777ae7889180c941c"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.0.pkg"
 
 [tools.aws-cli."platforms.windows-x64"]
-checksum = "sha256:09c98923814c2a00c7df4cc50642ad8e8c4f0a630fc21353e25d521f44ffd80f"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.7.msi"
+checksum = "sha256:6c4da3821a822b4835056143a3ee0eefc40c229261e3c95d4ba5435dd4b79133"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.0.msi"
 
 [[tools.bat]]
 version = "0.27.0"
@@ -548,9 +548,9 @@ url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/asset
 provenance = "github-attestations"
 
 [[tools."cargo:cargo-nextest"]]
-version = "0.9.152"
+version = "0.9.154"
 backend = "cargo:cargo-nextest"
-specifiers = ["0.9.152"]
+specifiers = ["0.9.154"]
 
 [[tools."cargo:eza"]]
 version = "0.23.5"
@@ -558,51 +558,51 @@ backend = "cargo:eza"
 specifiers = ["0.23.5"]
 
 [[tools.claude-code]]
-version = "2.1.346"
+version = "2.1.347"
 backend = "aqua:anthropics/claude-code"
-specifiers = ["2.1.346"]
+specifiers = ["2.1.347"]
 
 [tools.claude-code."platforms.linux-arm64"]
-checksum = "sha256:e586b14e6a44af84be0b100b4409324c37e8e4064c94e9c00757725e0c850373"
+checksum = "sha256:0a0f45935fb7b0795153ddf80af9793e950217634bd7ac59d4309967e49cd75b"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/866310705"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.347/claude-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/880670348"
 
 [tools.claude-code."platforms.linux-arm64-musl"]
-checksum = "sha256:b5f179ff2dea51a3e61fc82be21b33ab059887d795ad14cde0bb08bde271256c"
+checksum = "sha256:14a9e2bbf760bbfd8866a7fd6efe77cc5e97109bd47088bb67f97d67ddd786fd"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/866310382"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.347/claude-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/880669772"
 
 [tools.claude-code."platforms.linux-x64"]
-checksum = "sha256:60f9a09285b5e4cc8dad9c9851a59ddd9d51012f6cb5b6fa0e2584fc29f1ad6e"
+checksum = "sha256:d80db2dba58bf15b0860b4f003581a3ad7e102e64932140b26be7711c91fd462"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/866312469"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.347/claude-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/880671366"
 
 [tools.claude-code."platforms.linux-x64-musl"]
-checksum = "sha256:6cfb6813c3d9c6d5e2db6aefddb12e4d7513ab8be2c6c3e7ec84a5892b98b18e"
+checksum = "sha256:72ed9b570c3a4c03d74b98a475027f6fdf35f07e49ac7f716747ee7fb97a7412"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/866311121"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.347/claude-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/880670833"
 
 [tools.claude-code."platforms.macos-arm64"]
-checksum = "sha256:aade56f4eceeaa1c89e9c252389695d822300924fec57d026c6cc096cca78cea"
+checksum = "sha256:1a4aa87e2f80de662363c4e05162f1603674abf5a8baa65667671839dacd8d3d"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/866309543"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.347/claude-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/880668771"
 
 [tools.claude-code."platforms.macos-x64"]
-checksum = "sha256:41cd557bfc46c12b66e1f2dd886604609d75fccbc0d6c55f74a658dda941a27b"
+checksum = "sha256:095cdd45f15a314a4790625c00d1f509d9fad3304799d64a963e1c676639abaf"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/866309999"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.347/claude-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/880669274"
 
 [tools.claude-code."platforms.windows-x64"]
-checksum = "sha256:a15d6d16d103327ce0d147c3fb8434b573e21963f2fb1684873e2135ab86046b"
+checksum = "sha256:363839b5ad1f6e228e2fcdd7c57f05a2e8cf1ac493ab263ff9d2d8fdb11be1a6"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.346/claude-win32-x64.zip"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/866313036"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.347/claude-win32-x64.zip"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/880672672"
 
 [[tools.delta]]
 version = "0.23.0"
@@ -780,51 +780,51 @@ signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.ym
 repository_ids = { repository = "1078762196" }
 
 [[tools.fzf]]
-version = "0.75.0"
+version = "0.76.0"
 backend = "aqua:junegunn/fzf"
-specifiers = ["0.75.0"]
+specifiers = ["0.76.0"]
 
 [tools.fzf."platforms.linux-arm64"]
-checksum = "sha256:bd0717badb6a5620387e014bb94209aac4d9eab6ab77b5348eabb0833aeb4d59"
+checksum = "sha256:1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590838"
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879720977"
 
 [tools.fzf."platforms.linux-arm64-musl"]
-checksum = "sha256:bd0717badb6a5620387e014bb94209aac4d9eab6ab77b5348eabb0833aeb4d59"
+checksum = "sha256:1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590838"
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879720977"
 
 [tools.fzf."platforms.linux-x64"]
-checksum = "sha256:0d6640f83582d991cf429754baad64b07e3a4e439a6019670f4b91da1314141c"
+checksum = "sha256:7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590794"
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721166"
 
 [tools.fzf."platforms.linux-x64-musl"]
-checksum = "sha256:0d6640f83582d991cf429754baad64b07e3a4e439a6019670f4b91da1314141c"
+checksum = "sha256:7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590794"
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721166"
 
 [tools.fzf."platforms.macos-arm64"]
-checksum = "sha256:1e76698eb481436e42119bea6aa6e2bd9552ff090789d769c286e3c3a4e0ded6"
+checksum = "sha256:f081dc20c9f255b9ad1d4258f4b0cbb62a394783047202c0782f9c1497de1b0a"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590797"
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721172"
 
 [tools.fzf."platforms.macos-x64"]
-checksum = "sha256:8fa67fa874468b8e73ecad2df82cc110026f45d10605128aaac6b191262d2844"
+checksum = "sha256:bd9bda839b8c317845f3e1175cf061ec5c2ddf20a29211b3785a866538814bba"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590841"
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879721065"
 
 [tools.fzf."platforms.windows-x64"]
-checksum = "sha256:e3fb809d48094bea7f9f4df03b2fea33ae6e28a6cd32fdad9970cd79e1103901"
+checksum = "sha256:5d6a8aa923a912ca29e06e954387f7fae12db33e65d8b3600e370c2657763c42"
 checksum_source = "mise-versions"
-url = "https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-windows_amd64.zip"
-url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/720590885"
+url = "https://github.com/junegunn/fzf/releases/download/v0.76.0/fzf-0.76.0-windows_amd64.zip"
+url_api = "https://api.github.com/repos/junegunn/fzf/releases/assets/879720970"
 
 [[tools.github-cli]]
 version = "2.107.0"
@@ -1884,10 +1884,13 @@ specifiers = ["0.29.0"]
 repository = "github.com/fsouza/prettierd"
 
 [[tools."npm:oxlint"]]
-version = "1.97.0"
-aube = { path = ".mise/locks/npm-oxlint/1.97.0", digest = "sha256:5f5b2fc2d70c16fe9b75f4de3d008dd4a11d155b11eaf2242ab108d662055811" }
+version = "1.98.0"
+aube = { path = ".mise/locks/npm-oxlint/1.98.0", digest = "sha256:08176e56ebd471454848065d9995e8c78ff6a1bf3f29c7db5e4f08be3f73daf5" }
 backend = "npm:oxlint"
-specifiers = ["1.97.0"]
+specifiers = ["1.98.0"]
+
+[tools."npm:oxlint".provenance]
+repository = "github.com/oxc-project/oxc"
 
 [[tools."npm:oxlint-tsgolint"]]
 version = "7.0.2009"
