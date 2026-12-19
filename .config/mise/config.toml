@@ -23,6 +23,8 @@ settings.experimental = true
 # Manage with:
 # $ mise dot apply [--dry-run]
 
+"~/.claude/CLAUDE.md" = {}
+"~/.claude/hooks/guard-git-commands" = {}
 "~/.claude/skills/*" = {}
 "~/.config/aerospace" = {}
 "~/.config/atuin" = {}
