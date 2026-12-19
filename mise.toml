@@ -14,6 +14,12 @@ config_roots = ["."]
 [tasks.tui]
 run = "pnpm --filter ./integration-tests/ exec tui"
 
+# Runs in Rex's own Lua, so it needs Rex and is not run in CI.
+[tasks.test-rex]
+description = "Test the hint keys of the Rex configuration"
+dir = "{{config_root}}"
+run = "rex do .config/rex/test/init_test.lua"
+
 [tasks.auto-update]
 description = "Fast-forward main from origin, then install tools and packages"
 run = '''

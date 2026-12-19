@@ -1,0 +1,57 @@
+#!/bin/sh
+# Runs rex-fingers, with one more hint kind, "word": any word, such as a file
+# name or an identifier. rex-fingers gives its own extra patterns to every key,
+# so a key that lists "word" in its patterns gets the word pattern from here,
+# and the other keys do not.
+#
+# The wrapper takes "word" out of --patterns and adds --extra with the word
+# pattern. It passes every other argument on as it is:
+#
+#   rex-fingers-words matches --vt-file F --rows 3 --patterns path,file-line,word
+#   runs
+#   rex-fingers matches --vt-file F --rows 3 --patterns path,file-line --extra '[\w.@-]+'
+#
+#   rex-fingers-words matches --vt-file F --rows 3 --patterns url,markdown-url
+#   runs
+#   rex-fingers matches --vt-file F --rows 3 --patterns url,markdown-url
+#
+# For a screen that shows
+#
+#   useAuthToken in src/a.ts:4:2 https://x.io/y
+#
+# the patterns path,file-line,word hint
+#
+#   src/a.ts:4:2, /x.io/y, useAuthToken, in, https
+#
+# and the patterns url,markdown-url hint
+#
+#   https://x.io/y
+#
+# A path stays one hint with its line and column, and its parts get no hints
+# of their own. The path kind also matches the path inside a URL (/x.io/y).
+# ../test/init_test.lua tests the keys of ../init.lua through this wrapper,
+# with this example too. Keep the two the same.
+set -eu
+program="$HOME/.local/share/nvim/lazy/rex-fingers/bin/rex-fingers"
+word='[\w.@-]+'
+
+words=false
+count=$#
+while [ "$count" -gt 0 ]; do
+  argument=$1
+  shift
+  count=$((count - 1))
+  set -- "$@" "$argument"
+  if [ "$argument" = "--patterns" ] && [ "$count" -gt 0 ]; then
+    patterns=$(printf '%s\n' "$1" | tr ',' '\n' | grep --invert-match --line-regexp word | paste -s -d , - || true)
+    [ "$patterns" = "$1" ] || words=true
+    shift
+    count=$((count - 1))
+    set -- "$@" "$patterns"
+  fi
+done
+
+if [ "$words" = true ]; then
+  set -- "$@" --extra "$word"
+fi
+exec "$program" "$@"

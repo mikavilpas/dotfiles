@@ -30,7 +30,6 @@ settings.experimental = true
 "~/.config/delta" = {}
 "~/.config/fd" = {}
 "~/.config/fish" = {}
-"~/.config/ghostty" = {}
 "~/.config/husky" = {}
 "~/.config/lazygit" = {}
 "~/.config/mise" = {}
@@ -38,6 +37,7 @@ settings.experimental = true
 "~/.config/nvim" = {}
 "~/.config/pnpm/config.yaml" = {}
 "~/.config/presenterm" = {}
+"~/.config/rex" = {}
 "~/.config/starship.toml" = {}
 "~/.config/wezterm" = {}
 "~/.config/yazi" = {}
@@ -86,7 +86,7 @@ settings.experimental = true
 "brew:exiftool" = "latest"
 "brew:media-info" = "latest"
 
-"brew-cask:ghostty" = "latest"
+"brew-cask:rex-app" = { version = "latest", os = ["macos"] }
 "brew-cask:nikitabobko/tap/aerospace" = "latest"
 "brew-cask:caffeine" = "latest"
 "brew-cask:font-dejavu-sans-mono-nerd-font" = "latest"
