@@ -1,0 +1,68 @@
+#!/usr/bin/env bash
+# Runs a command in a new background Rex tab named "Claude: <command>", waits
+# for it to end, prints the end of its output, and exits with its exit status.
+# The background-to-rex-tab hook of the personal-hooks Claude Code plugin runs
+# Claude Code's background commands through this script, so that I can watch
+# them in a tab.
+set -euo pipefail
+
+command=$1
+first_line=${command%%$'\n'*}
+label="Claude: ${first_line:0:40}"
+
+# Runs the command in the tab, and reports to Rex with the Program Status
+# Protocol (OSC 7501) that it is working, so that the tab shows a spinner. Rex
+# drops the report when the command exits. The result is not reported that
+# way, because Rex notifies me of a failure, and the result is for Claude.
+# The variables expand in the tab's shell, not in this script.
+# shellcheck disable=SC2016
+wrapper='printf "\e]7501;state=working:app=claude-tab\e\\"; exec /bin/zsh -c "$1"'
+
+# Marks the tab with the result of its command, and starts the script that
+# closes finished tabs after a while, unless it is running. That script stops
+# when no finished tab is left.
+finish() {
+  rex window rename "$window" "$1 $label"
+  if ! pgrep -f claude-tabs-retire.lua >/dev/null; then
+    perl -MPOSIX -e 'POSIX::setsid(); exec @ARGV' \
+      rex "do" --all "$HOME/.config/rex/claude-tabs-retire.lua" \
+      >>"$HOME/Library/Logs/claude-tabs-retire.log" 2>&1 </dev/null &
+  fi
+}
+
+created=$(rex window new "$label" --cwd "$PWD" --keep-open --focus=false --env PATH --json -- /bin/zsh -c "$wrapper" claude-tab "$command")
+block=$(jq --exit-status --raw-output '.block_ids[0]' <<<"$created")
+window=$(jq --exit-status --raw-output '.window_id' <<<"$created")
+
+# Claude Code stops a background command by signaling this script. Pass the
+# stop on to the command in the tab, such as a development server.
+trap 'rex send-key -b "$block" ctrl+c; finish "⚪"; exit 130' TERM INT HUP
+
+# Bash runs a trap only after a foreground command ends, so rex wait runs in
+# the background, and the wait builtin lets the trap run at once. rex wait exits
+# with the command's status, and prints an error for a status other than 0.
+result=$(mktemp)
+rex wait "$block" --json >"$result" 2>/dev/null &
+wait $! || true
+exit_code=$(jq --raw-output '.exit_code // empty' "$result")
+rm -f "$result"
+
+if [ -z "$exit_code" ]; then
+  echo "The Rex tab \"$label\" was closed before its command ended, so its output and exit status are lost."
+  exit 1
+fi
+
+if [ "$exit_code" = 0 ]; then
+  finish "🟢"
+else
+  finish "🔴 exit $exit_code"
+fi
+
+output=$(rex capture -b "$block" --trim --unwrap)
+lines=$(wc -l <<<"$output")
+if [ "$lines" -gt 200 ]; then
+  echo "(The last 200 of $lines lines. All of them: rex capture -b $block --trim --unwrap)"
+fi
+tail -n 200 <<<"$output"
+
+exit "$exit_code"
