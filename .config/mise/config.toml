@@ -24,7 +24,9 @@ settings.experimental = true
 # $ mise dot apply [--dry-run]
 
 "~/.claude/CLAUDE.md" = {}
-"~/.claude/hooks/guard-git-commands" = {}
+# Only the keys in the source. The rest of the file, such as auto mode's
+# description of my work environment, stays on this machine.
+"~/.claude/settings.json/shared" = { source = "../claude/merge-into-settings.json", merge = true }
 "~/.claude/skills/*" = {}
 "~/.config/aerospace" = {}
 "~/.config/atuin" = {}

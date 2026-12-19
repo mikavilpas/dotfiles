@@ -1,0 +1,11 @@
+{
+  "name": "dotfiles",
+  "owner": { "name": "Mika Vilpas" },
+  "plugins": [
+    {
+      "name": "personal-hooks",
+      "source": "./plugins/personal-hooks",
+      "description": "Hooks that enforce my rules instead of asking Claude to follow them"
+    }
+  ]
+}

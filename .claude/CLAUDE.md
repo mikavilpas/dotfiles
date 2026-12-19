@@ -1,4 +1,4 @@
-@RTK.md
+@~/.claude/RTK.md
 
 - This file and `~/dotfiles` are public. Never add work details, internal names or URLs, or secrets to them, and point
   out anything that might not be public so I can review it.

@@ -1,0 +1,28 @@
+{
+  "extraKnownMarketplaces": {
+    "dotfiles": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/mikavilpas/dotfiles/.config/claude"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "personal-hooks@dotfiles": true
+  },
+  "permissions": {
+    "deny": [
+      "Read(~/.aws/**)",
+      "Read(~/.ssh/**)",
+      "Read(~/.gnupg/**)",
+      "Read(~/.npmrc)",
+      "Read(~/.config/gh/**)",
+      "Read(**/.env)",
+      "Read(**/.env.local)",
+      "Read(**/.env.*.local)",
+      "Artifact",
+      "ArtifactComments",
+      "ArtifactData"
+    ]
+  }
+}

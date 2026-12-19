@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Claude Code PreToolUse hook for Bash. I stage, commit and continue rebases in
-# lazygit after reviewing the change, so Claude may not do them. A push asks me
-# first, because I sometimes ask Claude to push.
+# Claude Code PreToolUse hook for Bash. I commit and continue rebases in lazygit
+# after reviewing the change, so Claude may not do them. Staging and pushing ask
+# me first, because I sometimes ask Claude to do them.
 set -euo pipefail
 
 command=$(jq -r '.tool_input.command // ""')
@@ -17,12 +17,16 @@ decide() {
   exit 0
 }
 
-if grep --quiet --extended-regexp "$git +(add|commit)$end|(^|[;&|({[:space:]])jouet +commit$end" <<<"$command"; then
-  decide deny "I stage and commit in lazygit after reviewing the change. Write a commit message draft to COMMIT_EDITMSG.claude in the directory that \`git rev-parse --git-dir\` prints, and tell me it is there."
+if grep --quiet --extended-regexp "$git +commit$end|(^|[;&|({[:space:]])jouet +commit$end" <<<"$command"; then
+  decide deny "I commit in lazygit after reviewing the change. Write a commit message draft to COMMIT_EDITMSG.claude in the directory that \`git rev-parse --git-dir\` prints, and tell me it is there."
 fi
 
 if grep --quiet --extended-regexp "$git +rebase .*--(continue|abort|skip)$end" <<<"$command"; then
   decide deny "I continue, abort and skip rebases in lazygit. Resolve any conflicts in the working tree and tell me when it is ready."
+fi
+
+if grep --quiet --extended-regexp "$git +add$end" <<<"$command"; then
+  decide ask "Staging needs my approval."
 fi
 
 if grep --quiet --extended-regexp "$git +push$end" <<<"$command"; then
