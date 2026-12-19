@@ -158,12 +158,12 @@ tap_to_click = true
 age = "1.4.0"
 ast-grep = "0.51.4"
 atuin = "18.28.0"
-aws-cli = { version = "2.44.0", symlink_bins = "true" }
+aws-cli = { version = "2.44.1", symlink_bins = "true" }
 bat = "0.27.0"
 bob = "4.3.0"
 bottom = "0.15.0"
 cargo-binstall = "1.30.0"
-claude-code = "2.1.347"
+claude-code = "2.1.348"
 delta = "0.23.0"
 dotenv-linter = "4.0.0"
 fd = "10.5.2"
