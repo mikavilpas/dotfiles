@@ -14,6 +14,15 @@ config_roots = ["."]
 [tasks.tui]
 run = "pnpm --filter ./integration-tests/ exec tui"
 
+[tasks.oxfmt]
+run = "oxfmt"
+
+[tasks.stylua]
+run = "stylua . .config"
+
+[tasks.format]
+depends = ["stylua", "oxfmt"]
+
 # Runs in Rex's own Lua, so it needs Rex and is not run in CI.
 [tasks.test-rex]
 description = "Test the hint keys of the Rex configuration"
