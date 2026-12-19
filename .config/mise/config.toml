@@ -202,6 +202,9 @@ yq = "4.55.1"
 glab = "v1.140.0"
 xh = "0.26.3"
 
+# for evaluating aerospace's tap
+ruby = "4.0.10"
+
 [tool_alias]
 mika = "github:mikavilpas/dotfiles"
 
