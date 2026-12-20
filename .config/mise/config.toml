@@ -237,3 +237,9 @@ else
   echo "weave-cli postinstall: weave-driver not yet on PATH, skipping setup"
 fi
 """
+
+[env]
+# The active mise environments, from MISE_ENV or a .miserc.toml file, for the
+# prompt to show. The shell's own MISE_ENV does not include an environment that
+# a .miserc.toml file selects.
+PROMPT_MISE_ENV = "{{ mise_env | default(value=[]) | join(sep=',') }}"

@@ -23,7 +23,9 @@ $git_status\
 [](fg:peach bg:mauve)\
 $nodejs\
 $rust\
-[](fg:mauve bg:teal)\
+[](fg:mauve bg:pink)\
+${env_var.PROMPT_MISE_ENV}\
+[](fg:pink bg:teal)\
 $aws\
 $jobs\
 $status\
@@ -75,6 +77,16 @@ format = "[[ $symbol ($version) ](fg:crust bg:mauve)]($style)"
 symbol = ""
 style = "fg:crust bg:mauve"
 format = "[[ $symbol ($version) ](fg:crust bg:mauve)]($style)"
+
+# The active mise environments, which the [env] section of the global mise
+# configuration exports.
+#
+# Caveat: `mise activate` does not notice a change to a .miserc file until the
+# directory changes, so the value stays old until then. To refresh it in place,
+# open a new shell, or run `mise hook-env --force -s fish | source`.
+[env_var.PROMPT_MISE_ENV]
+style = "fg:crust bg:pink"
+format = "[( 󰬔 $env_value )]($style)"
 
 [time]
 disabled = false
