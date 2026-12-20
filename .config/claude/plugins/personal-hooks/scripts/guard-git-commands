@@ -17,7 +17,7 @@ decide() {
   exit 0
 }
 
-if grep --quiet --extended-regexp "$git +commit$end|(^|[;&|({[:space:]])jouet +commit$end" <<<"$command"; then
+if grep --quiet --extended-regexp "$git +commit$end" <<<"$command"; then
   decide deny "I commit in lazygit after reviewing the change. Write a commit message draft to COMMIT_EDITMSG.claude in the directory that \`git rev-parse --git-dir\` prints, and tell me it is there."
 fi
 
