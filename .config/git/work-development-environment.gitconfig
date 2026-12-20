@@ -1,0 +1,3 @@
+# work worktrees go in the work-development-environment
+[wt]
+	basedir = ~/git/work-development-environment/projects/worktrees/{gitroot}

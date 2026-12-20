@@ -31,8 +31,15 @@ elif [[ -f "package-lock.json" ]]; then
   HOOK_ARGS=(--hook "mise exec -- npm i")
 fi
 
-# Create worktree (--nocd prints the path instead of changing directory)
-WORKTREE_PATH=$(mise exec -- git-wt --nocd "${HOOK_ARGS[@]}" "$BRANCH")
+# keep stdout clean for the worktree path, use stderr for git-wt output and
+# hook output
+mise exec -- git-wt --nocd "${HOOK_ARGS[@]}" "$BRANCH" >&2
+WORKTREE_PATH=$(git worktree list --porcelain |
+  awk -v ref="branch refs/heads/$BRANCH" '/^worktree /{path=substr($0,10)} $0==ref{print path}')
+if [[ -z "$WORKTREE_PATH" ]]; then
+  echo "No worktree found for branch $BRANCH" >&2
+  exit 1
+fi
 
 # Copy local config files preserving relative paths
 # - .mise.local.toml: local mise tool configuration
@@ -41,5 +48,4 @@ mise exec -- fd --hidden --no-ignore --type f \
   "^\.mise\.local\.toml$|^\.env(\.local|\..*\.local)?$" . \
   --exec sh -c 'cp "$1" "'"$WORKTREE_PATH"'/$1"' _ {}
 
-echo "git worktree created to path: $WORKTREE_PATH"
-cd "$WORKTREE_PATH"
+echo "$WORKTREE_PATH"

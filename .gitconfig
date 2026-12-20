@@ -129,6 +129,10 @@
 [wt]
 	basedir = ~/git/worktrees/{gitroot}
 
+# After [wt], so that its basedir replaces the one above.
+[includeIf "gitdir:~/git/work-development-environment/"]
+	path = ~/.config/git/work-development-environment.gitconfig
+
 # weave — entity-level semantic merge driver. Patterns that route files
 # through this driver live in ~/dotfiles/.gitattributes (maintained by
 # `weave setup`; see the postinstall hook in ~/dotfiles/.config/mise/config.toml).

@@ -34,6 +34,7 @@ settings.experimental = true
 "~/.config/delta" = {}
 "~/.config/fd" = {}
 "~/.config/fish" = {}
+"~/.config/git/work-development-environment.gitconfig" = {}
 "~/.config/husky" = {}
 "~/.config/lazygit" = {}
 "~/.config/mise" = {}
