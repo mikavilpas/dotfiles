@@ -23,11 +23,12 @@ run = "stylua . .config"
 [tasks.format]
 depends = ["stylua", "oxfmt"]
 
-# Runs in Rex's own Lua, so it needs Rex and is not run in CI.
+# Needs Rex, so it is not run in CI. The hint key tests run in the Lua of the
+# running Rex server, and the Claude tab tests start a server of their own.
 [tasks.test-rex]
-description = "Test the hint keys of the Rex configuration"
+description = "Test the hint keys and the Claude tabs of the Rex configuration"
 dir = "{{config_root}}"
-run = "rex do .config/rex/test/init_test.lua"
+run = ["rex do .config/rex/test/init_test.lua", ".config/rex/test/claude_tabs_test.sh"]
 
 [tasks.auto-update]
 description = "Fast-forward main from origin, then install tools and packages"

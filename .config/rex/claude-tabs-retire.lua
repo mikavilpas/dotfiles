@@ -22,16 +22,20 @@ local idle_since = {}
 local next_check = nil
 
 --- Whether every terminal in the window has ended its command.
+---@param session_id string
 ---@param window RexOut_session_view_windows_item
 ---@return boolean
-local function has_ended(window)
+local function has_ended(session_id, window)
   for _, layer in ipairs(window.layers or {}) do
     for _, block in ipairs(layer.blocks or {}) do
+      -- Without the session, the call looks for the block in the session of
+      -- the terminal that started this script, and finds nothing in another
+      -- session.
       local ok, process = pcall(
         rex.block.call,
         "com.superlogical.terminal",
         "process",
-        { block_id = block.block_id }
+        { block_id = block.block_id, session_id = session_id }
       )
       if
         not ok
@@ -80,7 +84,11 @@ local function check()
     for _, window in ipairs(view.windows or {}) do
       local id = window.window_id
       local label = window.label or ""
-      if id and label:find(LABEL, 1, true) and has_ended(window) then
+      if
+        id
+        and label:find(LABEL, 1, true)
+        and has_ended(session.session_id, window)
+      then
         seen[id] = true
         ---@type integer?
         local minutes_left = nil
