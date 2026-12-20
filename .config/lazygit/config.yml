@@ -156,6 +156,10 @@ customCommands:
             echo "Unsupported forge for PR creation: $REMOTE_URL" >&2
             exit 1
           fi
+  - key: "T"
+    context: worktrees
+    description: Open worktree in a Rex tab
+    command: ~/.config/rex/open-tabs '{{.SelectedWorktree.Path}}'
   - key: "="
     description: "Update MR/PR description"
     context: localBranches

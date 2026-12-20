@@ -215,6 +215,12 @@ on = ["g", "<right>"]
 run = "plugin vcs-files"
 desc = "Show Git file changes"
 
+# Open one Rex tab per selected directory
+[[mgr.prepend_keymap]]
+on = ["T"]
+run = "shell '~/.config/rex/open-tabs %s'"
+desc = "Open a Rex tab per selected directory"
+
 [[mgr.prepend_keymap]]
 on = ["F"]
 run = "plugin fd"

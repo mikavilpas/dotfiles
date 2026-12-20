@@ -1,0 +1,28 @@
+#!/bin/sh
+# Opens one Rex tab per directory given as an argument, in the session of the
+# terminal that runs this script. For a file, the tab opens in the file's
+# directory. The tab is named after its directory, and runs fish as a login
+# shell.
+set -eu
+
+# The same fish that the client.setting.terminal.shell.command setting in
+# init.lua starts in new tabs. The `latest` link follows mise's fish upgrades.
+fish="$HOME/.local/share/mise/installs/aqua-fish-shell-fish-shell/latest/fish.pkg/Payload/usr/local/bin/fish"
+
+if [ -z "${REX_BLOCK:-}" ]; then
+  echo "not running inside Rex: REX_BLOCK is unset" >&2
+  exit 1
+fi
+
+for path in "$@"; do
+  # `cd` makes the path absolute, so that the tab does not depend on the
+  # directory of this script.
+  if [ -d "$path" ]; then
+    directory=$(cd -- "$path" && pwd)
+  else
+    directory=$(cd -- "$(dirname -- "$path")" && pwd)
+  fi
+
+  rex window new --session "$REX_BLOCK" --cwd "$directory" --shell none \
+    "$(basename -- "$directory")" -- "$fish" -l >/dev/null
+done
