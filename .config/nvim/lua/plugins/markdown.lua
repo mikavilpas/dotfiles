@@ -42,4 +42,15 @@ return {
       },
     },
   },
+
+  {
+    -- rumdl implements the markdownlint rules and reads markdownlint configs,
+    -- so the markdownlint-cli2 linter from the LazyVim extra only duplicates
+    -- its diagnostics. A function is needed because a table would be merged
+    -- into the extra's list instead of replacing it.
+    "mfussenegger/nvim-lint",
+    opts = function(_, opts)
+      opts.linters_by_ft.markdown = {}
+    end,
+  },
 }

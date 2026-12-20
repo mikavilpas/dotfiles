@@ -1,0 +1,4 @@
+# User-level rumdl config, used when a project has no rumdl or markdownlint
+# config of its own. Check which file is used with `rumdl config file --explain`
+[global]
+disable = ["MD013"] # line length
