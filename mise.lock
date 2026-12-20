@@ -233,9 +233,9 @@ url = "https://github.com/ouch-org/ouch/releases/download/0.8.3/ouch-x86_64-pc-w
 url_api = "https://api.github.com/repos/ouch-org/ouch/releases/assets/561447598"
 
 [[tools."asdf:mise-plugins/mise-jfrog-cli"]]
-version = "2.138.0"
+version = "2.138.1"
 backend = "asdf:mise-plugins/mise-jfrog-cli"
-specifiers = ["2.138.0"]
+specifiers = ["2.138.1"]
 
 [[tools.ast-grep]]
 version = "0.51.4"
@@ -1923,50 +1923,50 @@ specifiers = ["0.3.2"]
 uv = { path = ".mise/locks/pipx-awslabs-cloudwatch-mcp-server/0.3.2", digest = "sha256:d121a7be904b26f26aac2d50d4516a6d18be448a78f1ac50555853f9b6935e0b" }
 
 [[tools.pnpm]]
-version = "12.30.0"
+version = "12.30.1"
 backend = "aqua:pnpm/pnpm"
-specifiers = ["12.30.0"]
+specifiers = ["12.30.1"]
 
 [tools.pnpm."platforms.linux-arm64"]
-checksum = "sha256:784b1ed36b8561f70ca2df62b944a32ff30cdeac92c75e57d85a9639833e0326"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/892878943"
+checksum = "sha256:678a1e17b3c7e2c47222b6b0c64e461bac9aa5a392c093fe86842591a9c48322"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790867"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-arm64-musl"]
-checksum = "sha256:6b9d5bf42b328017bdef4ce7d6ff0bd6c33015adab3c0c2ca8d44a6c6cc2e7d4"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/892878959"
+checksum = "sha256:b9fb727a2d2c80d114a078b6d9af53b64c789eced10dd948e632128b173cc95b"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790873"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64"]
-checksum = "sha256:b94dadf5b03e734cf77340d2b30fdfeca787ecd3f98aa9841582d76c57d00cf5"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/892878982"
+checksum = "sha256:49bb526fbc273538be733746d044ac016f20b12c74bf57dd35f5296c433ca2c2"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790856"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64-musl"]
-checksum = "sha256:63c0e4ea78ff28f45b0d44bdbce9831d27d3d528ae79910af56c3d6ae4520295"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/892878966"
+checksum = "sha256:c59267a416546864ad3a7b9497c3d5b012114a7e944570524b15f71a407bd6ff"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790863"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-arm64"]
-checksum = "sha256:d04353b41e238f9dc52aec55e45cb56514a556075ec3e91aeabeea3a433cf307"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/892878948"
+checksum = "sha256:b122680cd2a0c6278567d03318348d4bc7236f59d51b4e875ee433386a6df747"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790862"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-x64"]
-checksum = "sha256:84710c7023337d597cf0ee9940b78b527d40aee0f3c7e97433cf59f4ebb2005f"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/892878944"
+checksum = "sha256:5b56f33892e5d6434375d93cab0b010333f169f4379605541867fcaafb79240c"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790857"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.windows-x64"]
-checksum = "sha256:86e8fa4f6cad734d57fa6604a12eba0289520ed48d08c25bdd46b3d52e3c3696"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-win32-x64.zip"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/892878942"
+checksum = "sha256:90e7697be80a6ccc0d34cdd5cf69594060979a920553e4e0f8459edb44cd05ac"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-x64.zip"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/894790860"
 provenance = "github-attestations"
 
 [[tools.ripgrep]]
