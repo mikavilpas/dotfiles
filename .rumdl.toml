@@ -24,6 +24,7 @@ exclude = [
   "vendor",
   "dist",
   "build",
+  ".claude/CLAUDE.md",
 
   # Specific files or patterns
   "CHANGELOG.md",
