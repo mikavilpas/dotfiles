@@ -161,10 +161,6 @@ customCommands:
     context: localBranches
     output: log
     command: ~/.config/lazygit/update-pr-description.sh "{{.SelectedLocalBranch.Name}}"
-  - key: "T"
-    context: worktrees
-    description: Open worktree in wezterm tab
-    command: ~/.config/yazi/scripts/open-wezterm-tabs.sh '{{.SelectedWorktree.Path}}'
 keybinding:
   universal:
     edit: e

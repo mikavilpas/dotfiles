@@ -28,9 +28,9 @@ if io.open(fingers_dir .. "/bin/rex-fingers") then
     highlight_style = "fg=white",
   })
 
-  -- Only URLs, also the URL of a markdown link, as WezTerm's cmd+a>o did.
+  -- Only URLs, also the URL of a markdown link.
   rex.bind("cmd+a>o", "rex_fingers", { patterns = "url,markdown-url" })
-  -- Paths with their line and column, and any word, as WezTerm's cmd+a>y did.
+  -- Paths with their line and column, and any word.
   rex.bind("cmd+a>y", "rex_fingers", { patterns = "path,file-line,word" })
 end
 

@@ -92,7 +92,6 @@
   "vim-fugitive": { "branch": "master", "commit": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0" },
   "vim-indent-object": { "branch": "master", "commit": "8ab36d5ec2a3a60468437a95e142ce994df598c6" },
   "vim-rhubarb": { "branch": "master", "commit": "5496d7c94581c4c9ad7430357449bb57fc59f501" },
-  "wezterm-types": { "branch": "main", "commit": "230ad1fa651e0459c9a16fc59c328855604cc4e0" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" },
   "yazi-flavor-catppuccin-macchiato": { "branch": "main", "commit": "4c8d7064eabd6b991218845c90e8cdd6b0092c85" },
   "yazi-rs-plugins": { "branch": "main", "commit": "67cefda7b8084fccc4ae13a1c0dc8c797aecfd94" },

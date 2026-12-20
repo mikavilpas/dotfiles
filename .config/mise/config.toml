@@ -43,7 +43,6 @@ settings.experimental = true
 "~/.config/presenterm" = {}
 "~/.config/rex" = {}
 "~/.config/starship.toml" = {}
-"~/.config/wezterm" = {}
 "~/.config/yazi" = {}
 "~/.fdignore" = {}
 "~/.gitattributes" = {}
@@ -95,7 +94,6 @@ settings.experimental = true
 "brew-cask:caffeine" = "latest"
 "brew-cask:font-dejavu-sans-mono-nerd-font" = "latest"
 "brew-cask:secretive" = "latest"
-"brew-cask:wezterm@nightly" = "latest"
 
 [bootstrap.hooks]
 # some mise tools still ship x86_64-only builds, so rosetta has to exist before
