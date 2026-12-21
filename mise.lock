@@ -285,45 +285,45 @@ url = "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-
 url_api = "https://api.github.com/repos/ast-grep/ast-grep/releases/assets/871894247"
 
 [[tools.atuin]]
-version = "18.28.0"
+version = "18.29.0"
 backend = "aqua:atuinsh/atuin"
-specifiers = ["18.28.0"]
+specifiers = ["18.29.0"]
 unsupported_platforms = ["macos-x64"]
 
 [tools.atuin."platforms.linux-arm64"]
-checksum = "sha256:a913dc6c1bc365b0de1f846908eb53a722ea81b2a9e7f326865a0e4d17af8430"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091527"
+checksum = "sha256:f173d4ee3200c43970c4e960815d6ecc408c3e2b6627a5605ae70f39073f7b35"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259541"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.linux-arm64-musl"]
-checksum = "sha256:8848770807b2a9916d644ab84353f6f897b00ed5f9607d9c06b00d24d48621ba"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091554"
+checksum = "sha256:1bd68ef35b39188d004664b5a66227f7fe2c73b599fdf5b4dfca0589fccd7b3c"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259589"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.linux-x64"]
-checksum = "sha256:666c459d10732bc675bb97c04b335bde3726702bc3a2108c78660cdd2f439f30"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091812"
+checksum = "sha256:5cfb3fdd75cbc5ca17c3d709381d67fc2dcc83f34234c957264dad0a15d3cca6"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259889"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.linux-x64-musl"]
-checksum = "sha256:f497f5c9af88c45f2015683330d292939ede572283f86b11bf97102d221e0119"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091843"
+checksum = "sha256:69b19c4b4eed11dcea413d1b43364cb0b31b649b9fc82ebd16d55b1f7e03eb74"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259916"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.macos-arm64"]
-checksum = "sha256:5cd735f8522a202249b371707dab09bd78669c557fac6c31360878fe7a861c34"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091492"
+checksum = "sha256:229223e86a7fa265c168e644a17452a63c56aaad5bed6682ed47e43aaa595ffd"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259477"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.windows-x64"]
-checksum = "sha256:5b1a9e2f726201a734c462a812f41c50525dacda4750c39635816777e68d5ab0"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091796"
+checksum = "sha256:6a3e95c13e06f3c9e9fbffe5c8c1c505af202943b88dbcc7be4e1d97f661b343"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259861"
 provenance = "github-attestations"
 
 [[tools.aws-cli]]
