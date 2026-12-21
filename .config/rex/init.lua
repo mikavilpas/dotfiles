@@ -8,6 +8,7 @@ rex.bind("ctrl+6", "pane.send_key", { key = "ctrl+shift+6" })
 rex.bind("ctrl+7", "pane.send_key", { key = "ctrl+shift+-" })
 rex.bind("ctrl+8", "pane.send_key", { key = "backspace" })
 rex.bind("ctrl+-", "pane.send_key", { key = "ctrl+shift+-" })
+rex.bind("cmd+b", "client.sidebar.toggle", { key = "cmd+b" })
 
 -- Letter hints over the URLs, paths and hashes on the screen: a hint copies its
 -- text, shift and the hint pastes it, and ctrl and the hint opens it. Neovim's
