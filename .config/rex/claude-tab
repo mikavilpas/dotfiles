@@ -1,12 +1,15 @@
 #!/usr/bin/env bash
 # Runs a command in a new background Rex tab named "Claude: <command>", waits
 # for it to end, prints the end of its output, and exits with its exit status.
+# The tab starts with a header: the description, when one is given as the
+# second argument, and the command. The output it prints leaves the header out.
 # The background-to-rex-tab hook of the personal-hooks Claude Code plugin runs
 # Claude Code's background commands through this script, so that I can watch
 # them in a tab.
 set -euo pipefail
 
 command=$1
+description=${2:-}
 first_line=${command%%$'\n'*}
 label="Claude: ${first_line:0:40}"
 
@@ -16,7 +19,15 @@ label="Claude: ${first_line:0:40}"
 # way, because Rex notifies me of a failure, and the result is for Claude.
 # The variables expand in the tab's shell, not in this script.
 # shellcheck disable=SC2016
-wrapper='printf "\e]7501;state=working:app=claude-tab\e\\"; exec /bin/zsh -c "$1"'
+wrapper='printf "\e]7501;state=working:app=claude-tab\e\\"; printf "%s" "$2"; exec /bin/zsh -c "$1"'
+
+# The header: the description in bold, the command dimmed, and a rule.
+header=""
+if [ -n "$description" ]; then
+  header+=$'\e[1m'"$description"$'\e[0m\n'
+fi
+header+=$'\e[2m'"$command"$'\e[0m\n\e[2m────────\e[0m\n'
+header_lines=$(printf '%s' "$header" | wc -l)
 
 # Marks the tab with the result of its command, and starts the script that
 # closes finished tabs after a while, unless it is running. That script stops
@@ -30,7 +41,7 @@ finish() {
   fi
 }
 
-created=$(rex window new "$label" --cwd "$PWD" --keep-open --focus=false --env PATH --json -- /bin/zsh -c "$wrapper" claude-tab "$command")
+created=$(rex window new "$label" --cwd "$PWD" --keep-open --focus=false --env PATH --json -- /bin/zsh -c "$wrapper" claude-tab "$command" "$header")
 block=$(jq --exit-status --raw-output '.block_ids[0]' <<<"$created")
 window=$(jq --exit-status --raw-output '.window_id' <<<"$created")
 
@@ -58,7 +69,7 @@ else
   finish "🔴 exit $exit_code"
 fi
 
-output=$(rex capture -b "$block" --trim --unwrap)
+output=$(rex capture -b "$block" --trim --unwrap | tail -n +$((header_lines + 1)))
 lines=$(wc -l <<<"$output")
 if [ "$lines" -gt 200 ]; then
   echo "(The last 200 of $lines lines. All of them: rex capture -b $block --trim --unwrap)"

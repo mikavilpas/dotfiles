@@ -75,6 +75,14 @@ claude_tab true >/dev/null
 eq "claude-tab marks a tab that succeeds" \
   "$(labels main | grep --count '^🟢 Claude: true$')" 1
 
+output=$(claude_tab 'echo the body' 'Print the body')
+eq "claude-tab leaves the header out of the output it prints" "$output" "the body"
+header_block=$(rex window ls --session main --json |
+  jq --raw-output '.windows[] | select(.label == "🟢 Claude: echo the body") | .focused_block_id')
+eq "claude-tab starts the tab with the description, the command and a rule" \
+  "$(rex capture -b "$header_block" --trim --unwrap | head -n 3)" \
+  "$(printf 'Print the body\necho the body\n────────')"
+
 unset REX_BLOCK
 
 # claude-tabs-retire.lua -------------------------------------------------------

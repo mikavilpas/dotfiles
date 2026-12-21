@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Claude Code PreToolUse hook for Bash. In a Rex terminal, a command that Claude
 # runs in the background runs in a Rex tab through ~/.config/rex/claude-tab, so
-# that I can watch it. Claude still gets the output and the exit status.
+# that I can watch it. The tab shows the command's description and the command
+# at the top. Claude still gets the output and the exit status.
 set -euo pipefail
 
 input=$(cat)
@@ -12,5 +13,5 @@ jq --arg tab "$HOME/.config/rex/claude-tab" '
   | select(.tool_input.command | startswith($tab) | not)
   | {hookSpecificOutput: {
       hookEventName: "PreToolUse",
-      updatedInput: (.tool_input + {command: ($tab + " " + (.tool_input.command | @sh))})
+      updatedInput: (.tool_input + {command: ($tab + " " + (.tool_input.command | @sh) + " " + (.tool_input.description // "" | @sh))})
     }}' <<<"$input"
