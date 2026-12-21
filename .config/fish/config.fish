@@ -53,6 +53,12 @@ if status is-interactive && test -z "$CI"
     atuin init fish | source
     starship init fish | source
     zoxide init fish | source
+    # zoxide defines `zi` as an alias, so wrap it here to name the Rex session
+    # after the project that was jumped to
+    function zi --wraps __zoxide_zi
+        __zoxide_zi $argv; or return
+        __rex_name_session
+    end
     fzf --fish | source
 
     abbr --add -- n nvim
