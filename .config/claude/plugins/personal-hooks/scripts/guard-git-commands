@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
 # Claude Code PreToolUse hook for Bash. I commit in lazygit after reviewing the
 # change, so Claude may not. Claude may continue a rebase, but never abort or
-# skip one, because both can drop my work. Staging and pushing ask me first,
-# because I sometimes ask Claude to do them.
+# skip one, because both can drop my work. Claude may stage while nothing is
+# staged, so it never mixes into a selection of mine. Otherwise staging asks me
+# first, and so does pushing.
 set -euo pipefail
 
-command=$(jq -r '.tool_input.command // ""')
+input=$(cat)
+command=$(jq -r '.tool_input.command // ""' <<<"$input")
+directory=$(jq -r '.cwd // ""' <<<"$input")
 
 # The start of a git command, with any options before its subcommand, such as
 # `git -C dir` or `git -c key=value`.
@@ -27,7 +30,13 @@ if grep --quiet --extended-regexp "$git +rebase .*--(abort|skip)$end" <<<"$comma
 fi
 
 if grep --quiet --extended-regexp "$git +add$end" <<<"$command"; then
-  decide ask "Staging needs my approval."
+  # Unmerged paths also make the index differ from HEAD. A `git -C` command
+  # may stage in another repository than the one checked here.
+  if ! grep --quiet --extended-regexp "$git +-C " <<<"$command" &&
+    [ -n "$directory" ] && git -C "$directory" diff --cached --quiet 2>/dev/null; then
+    decide allow "Nothing is staged yet, so staging does not mix into my selection."
+  fi
+  decide ask "I have staged changes of my own, so staging needs my approval."
 fi
 
 if grep --quiet --extended-regexp "$git +push$end" <<<"$command"; then
