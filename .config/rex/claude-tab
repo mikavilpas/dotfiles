@@ -39,8 +39,27 @@ created=$(rex window new "$label" --cwd "$PWD" --keep-open --focus=false --env P
 block=$(jq --exit-status --raw-output '.block_ids[0]' <<<"$created")
 window=$(jq --exit-status --raw-output '.window_id' <<<"$created")
 
-# Passes Claude Code's stop on to the command in the tab.
-trap 'rex send-key -b "$block" ctrl+c; finish "⚪"; exit 130' TERM INT HUP
+# Passes Claude Code's stop on to the command in the tab. A ctrl+c would reach
+# only the tab's foreground process group, and commands such as timeout leave
+# it, so this ends every process under the tab's shell.
+# shellcheck disable=SC2329 # The trap calls it.
+stop() {
+  local pids parents
+  pids=$(rex block call -b "$block" process | jq --raw-output '.child.pid // empty') || true
+  if [ -n "$pids" ]; then
+    # Collects the descendants one generation at a time. pgrep fails when a
+    # generation has no children.
+    parents=$pids
+    while parents=$(pgrep -d , -P "$parents"); do
+      pids+=",$parents"
+    done
+    # shellcheck disable=SC2086 # Splits the IDs into arguments.
+    kill -TERM ${pids//,/ } 2>/dev/null || true
+  fi
+  finish "⚪"
+  exit 130
+}
+trap stop TERM INT HUP
 
 # Bash runs a trap only after a foreground command ends, so rex wait runs in
 # the background.
