@@ -57,6 +57,9 @@ export REX_BLOCK
 mkdir "$tmp/bin"
 printf '#!/bin/sh\nexit 0\n' >"$tmp/bin/pgrep"
 chmod +x "$tmp/bin/pgrep"
+# The tab's shell evaluates `mise env`. This mise exports one variable.
+printf '#!/bin/sh\necho export CLAUDE_TAB_FROM_MISE=yes\n' >"$tmp/bin/mise"
+chmod +x "$tmp/bin/mise"
 claude_tab() {
   PATH="$tmp/bin:$PATH" "$rex_dir/claude-tab" "$@"
 }
@@ -75,13 +78,17 @@ claude_tab true >/dev/null
 eq "claude-tab marks a tab that succeeds" \
   "$(labels main | grep --count '^🟢 Claude: true$')" 1
 
+eq "claude-tab gives the command mise's environment" "$(claude_tab 'printenv CLAUDE_TAB_FROM_MISE')" "yes"
+
 output=$(claude_tab 'echo the body' 'Print the body')
 eq "claude-tab leaves the header out of the output it prints" "$output" "the body"
 header_block=$(rex window ls --session main --json |
-  jq --raw-output '.windows[] | select(.label == "🟢 Claude: echo the body") | .focused_block_id')
-eq "claude-tab starts the tab with the description, the command and a rule" \
-  "$(rex capture -b "$header_block" --trim --unwrap | head -n 3)" \
-  "$(printf 'Print the body\necho the body\n────────')"
+  jq --raw-output '.windows[] | select(.label == "🟢 Claude: Print the body") | .focused_block_id')
+eq "claude-tab names the tab after the description" \
+  "$(labels main | grep --count '^🟢 Claude: Print the body$')" 1
+eq "claude-tab starts the tab with the description, the directory, the command and a rule" \
+  "$(rex capture -b "$header_block" --trim --unwrap | head -n 4)" \
+  "$(printf 'Print the body\n%s\necho the body\n────────' "${PWD/#$HOME/~}")"
 
 unset REX_BLOCK
 
