@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# Claude Code PreToolUse hook for Bash. I commit and continue rebases in lazygit
-# after reviewing the change, so Claude may not do them. Staging and pushing ask
-# me first, because I sometimes ask Claude to do them.
+# Claude Code PreToolUse hook for Bash. I commit in lazygit after reviewing the
+# change, so Claude may not. Claude may continue a rebase, but never abort or
+# skip one, because both can drop my work. Staging and pushing ask me first,
+# because I sometimes ask Claude to do them.
 set -euo pipefail
 
 command=$(jq -r '.tool_input.command // ""')
@@ -21,8 +22,8 @@ if grep --quiet --extended-regexp "$git +commit$end" <<<"$command"; then
   decide deny "I commit in lazygit after reviewing the change. Write a commit message draft to COMMIT_EDITMSG.claude in the directory that \`git rev-parse --git-dir\` prints, and tell me it is there."
 fi
 
-if grep --quiet --extended-regexp "$git +rebase .*--(continue|abort|skip)$end" <<<"$command"; then
-  decide deny "I continue, abort and skip rebases in lazygit. Resolve any conflicts in the working tree and tell me when it is ready."
+if grep --quiet --extended-regexp "$git +rebase .*--(abort|skip)$end" <<<"$command"; then
+  decide deny "I abort and skip rebases in lazygit, because both can drop work. Say what you found and stop."
 fi
 
 if grep --quiet --extended-regexp "$git +add$end" <<<"$command"; then

@@ -13,4 +13,5 @@
 - In markdown, link git-tracked files with relative links, so lychee finds broken ones. Untracked files stay backticked.
 - Ask before changing my environment: shell or git config, git hooks, global packages, daemons, LaunchAgents, cron jobs.
 - I often stop a lazygit interactive rebase and ask you to edit the working tree. The detached HEAD is expected. Resolve
-  conflicts when I continue, but never run `git rebase --continue`, `--abort` or `--skip` yourself.
+  conflicts when I continue. Run `git rebase --continue` only when a workflow I picked says to and the tree is clean, and
+  never `--abort` or `--skip`.
