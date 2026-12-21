@@ -130,7 +130,7 @@ tap_to_click = true
 # let renovate manage the version for mise itself. Note that in a new
 # installation this is a chicken-and-egg issue, so mise will need to be
 # bootstrapped with e.g. homebrew for the first installation.
-"aqua:jdx/mise" = "2026.12.10"
+"aqua:jdx/mise" = "2026.12.11"
 
 # renovate: datasource=crate depName=cargo-nextest
 "cargo:cargo-nextest" = "0.9.154"
@@ -154,19 +154,19 @@ tap_to_click = true
 "github:tekumara/typos-lsp" = "v0.1.59"
 "npm:@fsouza/prettierd" = "0.29.0"
 "npm:oxlint" = "1.98.0"
-"npm:oxlint-tsgolint" = "7.0.2009"
-"npm:typescript" = "7.1.0-dev.20261202.1"
+"npm:oxlint-tsgolint" = "7.1.2000"
+"npm:typescript" = "7.1.2"
 "npm:yaml-language-server" = "2.0.0"
 "pipx:awslabs.cloudwatch-mcp-server" = "0.3.2"
 age = "1.4.0"
 ast-grep = "0.51.4"
 atuin = "18.28.0"
-aws-cli = { version = "2.44.2", symlink_bins = "true" }
+aws-cli = { version = "2.44.3", symlink_bins = "true" }
 bat = "0.27.0"
 bob = "4.3.0"
 bottom = "0.15.0"
 cargo-binstall = "1.30.0"
-claude-code = "2.1.351"
+claude-code = "2.1.352"
 delta = "0.24.0"
 dotenv-linter = "4.0.0"
 fd = "10.5.2"
@@ -192,7 +192,7 @@ tombi = "v1.12.0"
 tree-sitter = "0.27.3"
 typos = "1.53.0"
 usage = "7.6.0"
-uv = "0.13.17"
+uv = "0.14.0"
 watchexec = "2.9.1"
 zizmor = "1.33.1"
 zoxide = "0.11.0"
