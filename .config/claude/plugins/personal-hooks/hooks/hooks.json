@@ -16,6 +16,17 @@
           }
         ]
       }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/scripts/show-rex-blocks",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   }
 }

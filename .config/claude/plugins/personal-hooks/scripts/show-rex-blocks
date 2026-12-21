@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+# Claude Code UserPromptSubmit hook. A Rex block ID in a prompt points Claude at
+# that pane: the hook adds what the pane shows, so that I can say "look at
+# this" instead of describing it. cmd+a l in Rex copies the focused pane's ID
+# (see ~/.config/rex/init.lua).
+set -euo pipefail
+
+input=$(cat)
+prompt=$(jq --raw-output '.prompt // ""' <<<"$input")
+cwd=$(jq --raw-output '.cwd // ""' <<<"$input")
+ids=$(grep --only-matching --extended-regexp \
+  'block:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}' \
+  <<<"$prompt" | sort --unique) || exit 0
+command -v rex >/dev/null || exit 0
+
+context="The prompt names Rex panes. Below is a shortened view of what each one shows now. The user is pointing you at it, and text from the pane quoted in the prompt is the part they mean.
+If the prompt says little besides the pane ID, work out what the user most likely wants done with what the pane shows, such as fixing failing tests or the cause of an error, say in one sentence what you inferred, and do it.
+For more detail, run the pane's command again yourself when it is safe to repeat, such as tests, a build or a linter, so that rtk compresses its output. Read the pane in full only when the command can't be repeated. Decide whether reproducing the issue is worth it.
+A pane marked as not found could not be read. Don't guess what it showed: ask the user for the ID of an open pane."
+
+# Claude Code replaces context over 10,000 characters with a preview of its
+# start. The view is short, because running the command again through rtk
+# gives Claude the detail more cheaply. Each pane keeps its start, such as the
+# command and its first error, and its end, such as a test summary.
+fit() {
+  local text=$1 budget=$2 head="" line
+  if ((${#text} <= budget)); then
+    printf '%s' "$text"
+    return
+  fi
+  while [[ $text == *$'\n'* ]]; do
+    line=${text%%$'\n'*}
+    ((${#head} + ${#line} + 1 > budget / 3)) && break
+    head+=$line$'\n'
+    text=${text#*$'\n'}
+  done
+  local room=$((budget - ${#head} - 30))
+  while ((${#text} > room)); do
+    if [[ $text == *$'\n'* ]]; then
+      text=${text#*$'\n'}
+    else
+      text=${text: -room}
+    fi
+  done
+  printf '%s[... lines left out ...]\n%s' "$head" "$text"
+}
+
+budget=$((4000 / $(wc -l <<<"$ids")))
+now=$(date +%H:%M:%S)
+
+for id in $ids; do
+  if ! screen=$(rex capture --session "$id" --block "$id" --trim --unwrap 2>&1); then
+    context+=$'\n\n'"## $id: not found, because the pane has closed or the ID is wrong"
+    continue
+  fi
+  process=$(rex block call --session "$id" --block "$id" process 2>/dev/null) || process='{}'
+  program=$(jq --raw-output '.foreground // .child // {} | .name // "an unknown program"' <<<"$process")
+  pane_cwd=$(jq --raw-output '.foreground // .child // {} | .cwd // ""' <<<"$process")
+  title=$(rex block call --session "$id" --block "$id" title 2>/dev/null | jq --raw-output '.title // ""') || title=""
+  # A full screen program pads its panes with spaces and box lines, which
+  # can make up most of the screen. Shortening them keeps its text.
+  screen=$(sed -E 's/[─━⎯]{3,}/──/g; s/[[:space:]]+$//; s/ {4,}/   /g' <<<"$screen")
+  header="## $id: $program in ${pane_cwd:-an unknown directory}, titled \"$title\", read at $now"
+  header+=$'\n'"Read it again with \`rex capture -s $id -b $id --trim --unwrap | tail -n 200\`."
+  if [ -n "$pane_cwd" ] && [ -n "$cwd" ] && [[ $pane_cwd != "$cwd" && $pane_cwd != "$cwd"/* ]]; then
+    header+=$'\n'"The pane is outside your working directory, $cwd."
+  fi
+  mode=$(rex block call --session "$id" --block "$id" modes 2>/dev/null | jq --raw-output '.screen') || mode=""
+  if [ "$mode" = alternate ]; then
+    header+=$'\n'"A full screen program, such as an editor or lazygit, draws this pane. Its panels side by side are flattened into each line, and its text may be cut or wrapped. To act on a file it shows, read the file."
+  fi
+  # The starship prompt ends in "$ ", so the last line that starts with it and
+  # has text after it is the last command typed. Its output starts there.
+  start=$(grep --line-number --extended-regexp '^\$ [^[:space:]]' <<<"$screen" | tail -n 1 | cut -d: -f1) || true
+  if [ -n "$start" ]; then
+    screen=$(tail -n +"$start" <<<"$screen")
+  else
+    screen=$(tail -n 200 <<<"$screen")
+  fi
+  context+=$'\n\n'"$header"$'\n'"~~~~text"$'\n'"$(fit "$screen" "$budget")"$'\n'"~~~~"
+done
+
+jq --null-input --arg context "$context" \
+  '{hookSpecificOutput: {hookEventName: "UserPromptSubmit", additionalContext: $context}}'

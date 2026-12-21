@@ -34,6 +34,10 @@ if io.open(fingers_dir .. "/bin/rex-fingers") then
   rex.bind("cmd+a>y", "rex_fingers", { patterns = "path,file-line,word" })
 end
 
+-- Copies the focused pane's ID. Pasted into a prompt, it shows Claude Code what
+-- the pane shows, through the show-rex-blocks hook of the personal-hooks plugin.
+rex.bind("cmd+a>l", "pane.copy_id")
+
 -- Rex has no Catppuccin theme of its own. This action imports the theme file
 -- of catppuccin-rex, which lazy.nvim installs, and a machine needs it once
 -- before "Apply My Settings" can select the theme. Each run imports another
