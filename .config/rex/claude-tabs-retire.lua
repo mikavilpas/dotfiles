@@ -66,6 +66,124 @@ local function with_countdown(label, minutes)
   return mark .. countdown .. label:sub(start)
 end
 
+--- The windows of a session that claude-tab opened and whose command has
+--- ended.
+---@param session_id string
+---@param view RexOut_session_view
+---@return RexOut_session_view_windows_item[]
+local function finished_tabs(session_id, view)
+  local tabs = {}
+  for _, window in ipairs(view.windows or {}) do
+    if
+      window.window_id
+      and (window.label or ""):find(LABEL, 1, true)
+      and has_ended(session_id, window)
+    then
+      table.insert(tabs, window)
+    end
+  end
+  return tabs
+end
+
+--- The smaller of two numbers, either of which may be nil.
+---@param a number?
+---@param b number?
+---@return number?
+local function min(a, b)
+  if a == nil or b == nil then
+    return a or b
+  end
+  return math.min(a, b)
+end
+
+--- Counts down the time of a finished tab. Returns the minutes left before it
+--- closes, or nil while it is the active tab, and the seconds until that
+--- answer changes, or nil when it doesn't change by itself.
+---@param id string
+---@param is_active boolean
+---@param now integer
+---@return integer? minutes_left
+---@return integer? seconds_to_change
+local function countdown(id, is_active, now)
+  if is_active then
+    idle_since[id] = nil
+    return nil, nil
+  end
+
+  idle_since[id] = idle_since[id] or now
+  local seconds_left = RETIREMENT_AGE_SECONDS - (now - idle_since[id])
+  local minutes_left = math.ceil(seconds_left / 60)
+  -- The label changes when the seconds left reach the next whole minute
+  -- below, and the tab closes when they reach zero.
+  return minutes_left, seconds_left - (minutes_left - 1) * 60
+end
+
+--- Closes a tab.
+---@param session_id string
+---@param window_id string
+local function close_tab(session_id, window_id)
+  rex.session.close_window({ session_id = session_id, window_id = window_id })
+  idle_since[window_id] = nil
+end
+
+--- Shows the minutes left in the label of a tab, unless it shows them already.
+---@param session_id string
+---@param window RexOut_session_view_windows_item
+---@param minutes integer?
+local function show_countdown(session_id, window, minutes)
+  local label = window.label or ""
+  local new_label = with_countdown(label, minutes)
+  if new_label ~= label then
+    rex.session.set_window_label({
+      session_id = session_id,
+      window_id = window.window_id,
+      label = new_label,
+    })
+  end
+end
+
+--- Counts down and closes the finished tabs of a session. Returns the number
+--- of tabs left open and the seconds until the first countdown changes.
+---@param session_id string
+---@param now integer
+---@param seen table<string, true> gets the ID of each finished tab
+---@return integer open_tabs
+---@return integer? seconds_to_next_change
+local function check_session(session_id, now, seen)
+  -- A script can only view and change the sessions it is attached to.
+  pcall(rex.session.attach, { session_id = session_id })
+  local view = rex.session.view({ session_id = session_id }) or {}
+  local open_tabs = 0
+  ---@type integer?
+  local seconds_to_next_change = nil
+
+  for _, window in ipairs(finished_tabs(session_id, view)) do
+    local id = window.window_id
+    seen[id] = true
+    local minutes_left, seconds_to_change =
+      countdown(id, id == view.active_window_id, now)
+    seconds_to_next_change = min(seconds_to_next_change, seconds_to_change)
+    if minutes_left ~= nil and minutes_left <= 0 then
+      close_tab(session_id, id)
+    else
+      open_tabs = open_tabs + 1
+      show_countdown(session_id, window, minutes_left)
+    end
+  end
+  return open_tabs, seconds_to_next_change
+end
+
+--- Removes the tabs that are no longer finished tabs from a table by window ID.
+---@param by_id table<string, any>
+---@param seen table<string, true>
+local function forget_unseen(by_id, seen)
+  for id in pairs(by_id) do
+    if not seen[id] then
+      by_id[id] = nil
+    end
+  end
+end
+
 --- Counts down and closes the finished tabs, schedules the next check for when
 --- the first countdown changes, and stops this script when no finished tab is
 --- left.
@@ -73,67 +191,18 @@ local function check()
   local now = os.time()
   ---@type table<string, true>
   local seen = {}
-  local finished_tabs = 0
+  local open_tabs = 0
   ---@type integer?
   local seconds_to_next_change = nil
   local sessions = rex.call("session.list") or {}
   for _, session in ipairs(sessions.sessions or {}) do
-    -- A script can only view and change the sessions it is attached to.
-    pcall(rex.session.attach, { session_id = session.session_id })
-    local view = rex.session.view({ session_id = session.session_id }) or {}
-    for _, window in ipairs(view.windows or {}) do
-      local id = window.window_id
-      local label = window.label or ""
-      if
-        id
-        and label:find(LABEL, 1, true)
-        and has_ended(session.session_id, window)
-      then
-        seen[id] = true
-        ---@type integer?
-        local minutes_left = nil
-        if id == view.active_window_id then
-          idle_since[id] = nil
-        else
-          idle_since[id] = idle_since[id] or now
-          local seconds_left = RETIREMENT_AGE_SECONDS - (now - idle_since[id])
-          minutes_left = math.ceil(seconds_left / 60)
-          -- The label changes when the seconds left reach the next whole
-          -- minute below, and the tab closes when they reach zero.
-          local seconds_to_change = seconds_left - (minutes_left - 1) * 60
-          seconds_to_next_change = math.min(
-            seconds_to_next_change or seconds_to_change,
-            seconds_to_change
-          )
-        end
-
-        if minutes_left ~= nil and minutes_left <= 0 then
-          rex.session.close_window({
-            session_id = session.session_id,
-            window_id = id,
-          })
-          idle_since[id] = nil
-        else
-          finished_tabs = finished_tabs + 1
-          local new_label = with_countdown(label, minutes_left)
-          if new_label ~= label then
-            rex.session.set_window_label({
-              session_id = session.session_id,
-              window_id = id,
-              label = new_label,
-            })
-          end
-        end
-      end
-    end
+    local tabs, seconds = check_session(session.session_id, now, seen)
+    open_tabs = open_tabs + tabs
+    seconds_to_next_change = min(seconds_to_next_change, seconds)
   end
-  for id in pairs(idle_since) do
-    if not seen[id] then
-      idle_since[id] = nil
-    end
-  end
+  forget_unseen(idle_since, seen)
 
-  if finished_tabs == 0 then
+  if open_tabs == 0 then
     rex.stop(0)
   end
   if next_check then
