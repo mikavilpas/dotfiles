@@ -33,16 +33,47 @@ eq() {
   fi
 }
 
+# Like eq, but runs a command until it prints what is wanted, for at most five
+# seconds, because the retire script changes the tabs at its own pace. Rex has
+# no event that `rex wait` can wait for when a label changes.
+eventually() {
+  local name=$1 want=$2 got
+  shift 2
+  for _ in $(seq 50); do
+    got=$("$@") || true
+    [ "$got" = "$want" ] && break
+    sleep 0.1
+  done
+  eq "$name" "$got" "$want"
+}
+
 # The labels of the windows of a session, one per line.
 labels() {
   rex window ls --session "$1" --json | jq --raw-output '.windows[].label'
 }
 
-# Opens a tab whose command has ended, and prints its window ID.
+# The number of windows in a session whose label matches a regex.
+count_labels() {
+  labels "$1" | grep --count "$2"
+}
+
+# Waits for a window to close, and prints "closed" when it does. rex wait exits
+# with 3 when the window had closed already.
+closed() {
+  local status=0
+  rex wait "$1" --session "$2" --for 5s >/dev/null 2>&1 || status=$?
+  if [ "$status" = 0 ] || [ "$status" = 3 ]; then
+    echo closed
+  fi
+}
+
+# Opens a tab, waits for its command to end, and prints its window ID.
 finished_tab() {
-  local session=$1 label=$2 focus=$3
-  rex window new "$label" --session "$session" --keep-open --focus="$focus" \
-    --json -- /bin/sh -c true | jq --raw-output '.window_id'
+  local session=$1 label=$2 focus=$3 created
+  created=$(rex window new "$label" --session "$session" --keep-open \
+    --focus="$focus" --json -- /bin/sh -c true)
+  rex wait "$(jq --raw-output '.block_ids[0]' <<<"$created")" --for 5s >/dev/null
+  jq --raw-output '.window_id' <<<"$created"
 }
 
 rex new main >/dev/null
@@ -99,32 +130,31 @@ rex kill main other >/dev/null
 rex new main >/dev/null
 rex new other >/dev/null
 
-finished_tab main "🟢 Claude: in main" false >/dev/null
-finished_tab other "🔴 exit 1 Claude: in other" false >/dev/null
+in_main=$(finished_tab main "🟢 Claude: in main" false)
+in_other=$(finished_tab other "🔴 exit 1 Claude: in other" false)
 active=$(finished_tab main "🟢 Claude: active" true)
-sleep 0.5
 
 # It runs without REX_BLOCK, so it is not inside any session, as when the tab
 # that started it has closed.
 rex "do" --all "$rex_dir/claude-tabs-retire.lua" retirement_age_seconds=2 \
-  --for 6s >"$tmp/retire.log" 2>&1 &
+  --for 10s >"$tmp/retire.log" 2>&1 &
 retire=$!
-sleep 1
 
-eq "the retire script shows the minutes left in a finished tab" \
-  "$(labels main | grep --count '^🟢 1m Claude: in main$')" 1
-eq "the retire script counts down a finished tab in another session" \
-  "$(labels other | grep --count '^🔴 exit 1 1m Claude: in other$')" 1
+eventually "the retire script shows the minutes left in a finished tab" \
+  1 count_labels main '^🟢 1m Claude: in main$'
+eventually "the retire script counts down a finished tab in another session" \
+  1 count_labels other '^🔴 exit 1 1m Claude: in other$'
+# One check counts down every tab, so the active tab has been checked too.
 eq "the retire script does not count down the active tab" \
-  "$(labels main | grep --count '^🟢 Claude: active$')" 1
+  "$(count_labels main '^🟢 Claude: active$')" 1
 
-sleep 2
 eq "the retire script closes a finished tab" \
-  "$(labels main | grep --count 'in main')" 0
+  "$(closed "$in_main" main)" closed
 eq "the retire script closes a finished tab in another session" \
-  "$(labels other | grep --count 'in other')" 0
+  "$(closed "$in_other" other)" closed
 eq "the retire script keeps the active tab" \
-  "$(labels main | grep --count '^🟢 Claude: active$')" 1
+  "$(count_labels main '^🟢 Claude: active$')" 1
+kill "$retire"
 wait "$retire" || true
 
 # Once the active tab is no longer active, it is closed, and the script stops
@@ -139,6 +169,21 @@ eq "the retire script stops before its time runs out" \
   "$([ "$SECONDS" -lt 8 ] && echo yes || echo "no, after $SECONDS s")" yes
 eq "the retire script closes a tab that is no longer active" \
   "$(rex window ls --session main --json | jq --arg id "$active" '[.windows[] | select(.window_id == $id)] | length')" 0
+
+# A session whose Claude has ended keeps only its finished tab, which is then
+# its active tab. Rex can't tell whether I look at it, so the active tab keeps
+# its time only for a while, and closing it closes the session.
+rex new lone >/dev/null
+lone_shell=$(rex window ls --session lone --json | jq --raw-output '.windows[0].window_id')
+finished_tab lone "🟢 Claude: lone" true >/dev/null
+rex window close --session lone "$lone_shell" >/dev/null
+SECONDS=0
+rex "do" --all "$rex_dir/claude-tabs-retire.lua" retirement_age_seconds=1 \
+  max_active_seconds=2 --for 10s >>"$tmp/retire.log" 2>&1 || true
+eq "the retire script closes the session of a lone active tab" \
+  "$(rex ls --json | jq '[.sessions[] | select(.label == "lone")] | length')" 0
+eq "the retire script keeps the active tab for a while" \
+  "$([ "$SECONDS" -ge 2 ] && echo yes || echo "no, closed after $SECONDS s")" yes
 
 echo "$passed passed, $failed failed"
 if [ "$failed" -gt 0 ]; then

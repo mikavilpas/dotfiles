@@ -1,8 +1,13 @@
 -- Closes the tabs that claude-tab opens two minutes after their command ends,
 -- as nvim-early-retirement closes buffers, and shows the minutes left in the
--- label. A tab that is the active tab of its session keeps its time from
--- starting. claude-tab starts this script with `rex do --all` when a command
+-- label. claude-tab starts this script with `rex do --all` when a command
 -- ends, and the script stops when no finished tab is left.
+--
+-- Rex does not tell which session the app shows, so the active tab of a session
+-- may be one that I look at or one in a session I have left, as when it is the
+-- last tab of a session whose Claude has ended. The active tab keeps its time
+-- from starting for at most MAX_ACTIVE_SECONDS, and then counts down as any
+-- other. Closing the last tab of a session closes the session.
 local LABEL = "Claude: "
 
 --- Seconds from the end of a command to the closing of its tab. A test can
@@ -12,6 +17,17 @@ local LABEL = "Claude: "
 local RETIREMENT_AGE_SECONDS = tonumber(
   rex.args and rex.args.retirement_age_seconds
 ) or (2 * 60)
+
+--- Seconds that being the active tab of its session keeps a tab's time from
+--- starting. A test can shorten it with max_active_seconds=N.
+---@type integer
+local MAX_ACTIVE_SECONDS = tonumber(rex.args and rex.args.max_active_seconds)
+  or (10 * 60)
+
+--- When each tab was first seen as the active tab, in seconds since the
+--- epoch, by window ID.
+---@type table<string, integer>
+local active_since = {}
 
 --- When each tab was first seen idle, in seconds since the epoch, by window ID.
 ---@type table<string, integer>
@@ -97,17 +113,24 @@ local function min(a, b)
 end
 
 --- Counts down the time of a finished tab. Returns the minutes left before it
---- closes, or nil while it is the active tab, and the seconds until that
---- answer changes, or nil when it doesn't change by itself.
+--- closes, or nil while being the active tab keeps its time from starting, and
+--- the seconds until that answer changes.
 ---@param id string
 ---@param is_active boolean
 ---@param now integer
 ---@return integer? minutes_left
----@return integer? seconds_to_change
+---@return integer seconds_to_change
 local function countdown(id, is_active, now)
   if is_active then
+    active_since[id] = active_since[id] or now
+  else
+    active_since[id] = nil
+  end
+  local seconds_paused_left = active_since[id]
+    and MAX_ACTIVE_SECONDS - (now - active_since[id])
+  if seconds_paused_left and seconds_paused_left > 0 then
     idle_since[id] = nil
-    return nil, nil
+    return nil, seconds_paused_left
   end
 
   idle_since[id] = idle_since[id] or now
@@ -118,11 +141,17 @@ local function countdown(id, is_active, now)
   return minutes_left, seconds_left - (minutes_left - 1) * 60
 end
 
---- Closes a tab.
+--- Closes a tab, or its session when it is the last window there, because Rex
+--- keeps a session without windows.
 ---@param session_id string
 ---@param window_id string
-local function close_tab(session_id, window_id)
-  rex.session.close_window({ session_id = session_id, window_id = window_id })
+---@param is_last boolean
+local function close_tab(session_id, window_id, is_last)
+  if is_last then
+    rex.call("session.destroy", { session_id = session_id })
+  else
+    rex.session.close_window({ session_id = session_id, window_id = window_id })
+  end
   idle_since[window_id] = nil
 end
 
@@ -153,6 +182,7 @@ local function check_session(session_id, now, seen)
   -- A script can only view and change the sessions it is attached to.
   pcall(rex.session.attach, { session_id = session_id })
   local view = rex.session.view({ session_id = session_id }) or {}
+  local windows_left = #(view.windows or {})
   local open_tabs = 0
   ---@type integer?
   local seconds_to_next_change = nil
@@ -164,7 +194,8 @@ local function check_session(session_id, now, seen)
       countdown(id, id == view.active_window_id, now)
     seconds_to_next_change = min(seconds_to_next_change, seconds_to_change)
     if minutes_left ~= nil and minutes_left <= 0 then
-      close_tab(session_id, id)
+      windows_left = windows_left - 1
+      close_tab(session_id, id, windows_left == 0)
     else
       open_tabs = open_tabs + 1
       show_countdown(session_id, window, minutes_left)
@@ -201,6 +232,7 @@ local function check()
     seconds_to_next_change = min(seconds_to_next_change, seconds)
   end
   forget_unseen(idle_since, seen)
+  forget_unseen(active_since, seen)
 
   if open_tabs == 0 then
     rex.stop(0)
