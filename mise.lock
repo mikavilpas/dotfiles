@@ -92,50 +92,50 @@ url = "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.
 url_api = "https://api.github.com/repos/fish-shell/fish-shell/releases/assets/916888277"
 
 [[tools."aqua:jdx/mise"]]
-version = "2026.12.14"
+version = "2026.12.15"
 backend = "aqua:jdx/mise"
-specifiers = ["2026.12.14"]
+specifiers = ["2026.12.15"]
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64"]
-checksum = "sha256:251c320a4937b4d44c70867df0b93664d4f8e50945aab29c00e28f8df3f9566b"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/907765208"
+checksum = "sha256:4fd69a7c51495ec97d24f301087c101de8e59b6289f73d848dced8fd6c3c77b2"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917869600"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64-musl"]
-checksum = "sha256:251c320a4937b4d44c70867df0b93664d4f8e50945aab29c00e28f8df3f9566b"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/907765208"
+checksum = "sha256:4fd69a7c51495ec97d24f301087c101de8e59b6289f73d848dced8fd6c3c77b2"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917869600"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64"]
-checksum = "sha256:aa3cf13ad70b17d66a224be64f00c8c655163d6c737bdffab97e52468fae2f6c"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/907765907"
+checksum = "sha256:879d75bb6ce93f4845ca8ff1e0923f8930f38c80b622c5738d4724c7ae946854"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917870555"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64-musl"]
-checksum = "sha256:aa3cf13ad70b17d66a224be64f00c8c655163d6c737bdffab97e52468fae2f6c"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/907765907"
+checksum = "sha256:879d75bb6ce93f4845ca8ff1e0923f8930f38c80b622c5738d4724c7ae946854"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917870555"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-arm64"]
-checksum = "sha256:57ee48b83441b48cecab84b88037f114621befa97ec0b67eba05d10a63155548"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/907766241"
+checksum = "sha256:faabf95980a7394b976e059c09f95d33cc25ea2f7f896950e3d80103bc8520e4"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917871149"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-x64"]
-checksum = "sha256:14556265f847538d9a0a5a3c40fc2f70e7802a94ce2e69fa3bee7bfaf11d2afd"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-macos-x64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/907766363"
+checksum = "sha256:c7a732edb8b0bf6756fb5f033e69dc14ae7d7274d1482c8666bdaaa8ad7e2813"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-macos-x64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917871371"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.windows-x64"]
-checksum = "sha256:8770a22f4506c69fce25b1e0ca0704129affa40546ac25c371baed54684db286"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-windows-x64.zip"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/907766642"
+checksum = "sha256:4345c17c966052197a368ec7c25effeb249760c6ecf9158955a63318600303db"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-windows-x64.zip"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917871685"
 provenance = "minisign"
 
 [[tools."aqua:mfontanini/presenterm"]]
@@ -327,37 +327,37 @@ url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259861"
 provenance = "github-attestations"
 
 [[tools.aws-cli]]
-version = "2.44.5"
+version = "2.44.6"
 backend = "aqua:aws/aws-cli"
-specifiers = ["2.44.5"]
+specifiers = ["2.44.6"]
 
 [tools.aws-cli."platforms.linux-arm64"]
-checksum = "sha256:6b06897de683ac09777eb96f8b1a5834fbf16a814f9a81dee23ba9960f43702b"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.5.zip"
+checksum = "sha256:3bcfe314760883f68a7791f9bdb1db6adc6f389f7f3c7fb5c2f0320e383983e6"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.6.zip"
 
 [tools.aws-cli."platforms.linux-arm64-musl"]
-checksum = "sha256:6b06897de683ac09777eb96f8b1a5834fbf16a814f9a81dee23ba9960f43702b"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.5.zip"
+checksum = "sha256:3bcfe314760883f68a7791f9bdb1db6adc6f389f7f3c7fb5c2f0320e383983e6"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.6.zip"
 
 [tools.aws-cli."platforms.linux-x64"]
-checksum = "sha256:3a82acac31f98f4d89e09ac9d2ced10ec21a1092608d433f5b4949bac2688aa5"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.5.zip"
+checksum = "sha256:b708499fae77c88d3ba061ca06ac1b0391f2a743b5f23f1f727a78dff33b5b42"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.6.zip"
 
 [tools.aws-cli."platforms.linux-x64-musl"]
-checksum = "sha256:3a82acac31f98f4d89e09ac9d2ced10ec21a1092608d433f5b4949bac2688aa5"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.5.zip"
+checksum = "sha256:b708499fae77c88d3ba061ca06ac1b0391f2a743b5f23f1f727a78dff33b5b42"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.6.zip"
 
 [tools.aws-cli."platforms.macos-arm64"]
-checksum = "sha256:5cddfc3530bff61d7d1f555de4fd09233d98c808c26a98e989cabc3fcfb674db"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.5.pkg"
+checksum = "sha256:5d46bfdb99fa7f467d43c1d7e3d11daff3bb6cf012d28e5c452df42edf08372a"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.6.pkg"
 
 [tools.aws-cli."platforms.macos-x64"]
-checksum = "sha256:5cddfc3530bff61d7d1f555de4fd09233d98c808c26a98e989cabc3fcfb674db"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.5.pkg"
+checksum = "sha256:5d46bfdb99fa7f467d43c1d7e3d11daff3bb6cf012d28e5c452df42edf08372a"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.6.pkg"
 
 [tools.aws-cli."platforms.windows-x64"]
-checksum = "sha256:3356561d3facb30ae64cfc1a4765c3aae331ad7b8dc778efc1888917a8b6b9bf"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.5.msi"
+checksum = "sha256:cb57bea805495a00952d6380d54d6751f87a3efa743bd35ebd80f5172d128d6c"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.6.msi"
 
 [[tools.bat]]
 version = "0.27.0"
@@ -558,51 +558,51 @@ backend = "cargo:eza"
 specifiers = ["0.23.5"]
 
 [[tools.claude-code]]
-version = "2.1.353"
+version = "2.1.354"
 backend = "aqua:anthropics/claude-code"
-specifiers = ["2.1.353"]
+specifiers = ["2.1.354"]
 
 [tools.claude-code."platforms.linux-arm64"]
-checksum = "sha256:145ebd475ba55b7b20df326f1f1c1845f2c8b3d83e0ce89cc0513894912236c4"
+checksum = "sha256:1695dd17e50701eb2d6f4c26c0275b937157d2f3f0367d2851a73e05b936742e"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/902174760"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917140847"
 
 [tools.claude-code."platforms.linux-arm64-musl"]
-checksum = "sha256:612c4aee1ded6b8d60752feb825c742ee4cadb0820884a5b03d8d6a8751c1fc4"
+checksum = "sha256:da6660e904adefca15527eff7d3ccd2a85e726650444a350bb5c7b4ddb68d153"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/902174270"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917140300"
 
 [tools.claude-code."platforms.linux-x64"]
-checksum = "sha256:5b9c482edaf2426a923bfe0c1aa54f5742c1bbf7c910cadf230574ae3841cad4"
+checksum = "sha256:cb7b59a920a550d04aae0d30a42584387b2f165ceb8443142467417b376045ec"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/902175780"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917141710"
 
 [tools.claude-code."platforms.linux-x64-musl"]
-checksum = "sha256:5640e5400562a4f9e73958cb600c129bbe20d0766b810d1931323ae3da7c2f29"
+checksum = "sha256:af68fdc887ed73bf10beb2155b438e8f2a8aeeff43ce1b8c30704623ed1dd86a"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/902175286"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917141276"
 
 [tools.claude-code."platforms.macos-arm64"]
-checksum = "sha256:8e21992f3d3f9c3e7ee3697ded629c5cc794b6eca9065a162a54e78020e0f534"
+checksum = "sha256:7898dccb2ed6048fa1b19dda86ade112aa1d39634ec89a5011e0ff6e928706a0"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/902170763"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917137746"
 
 [tools.claude-code."platforms.macos-x64"]
-checksum = "sha256:88520ce1128a6965c264042c0b1a6baff4145da53f17a13e93895bea816c8510"
+checksum = "sha256:0b5a818cdb8d824a2cc5b906a300d9a61981e9664d641d0729b4760059727dec"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/902173769"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917139743"
 
 [tools.claude-code."platforms.windows-x64"]
-checksum = "sha256:7337d968510b9e5abfd4fed3c7b13760c309fe4d6a1a66e2502a5cb575904f90"
+checksum = "sha256:acdca2d90d7fe952349b94955e006de216535a1d160aa307f73d7634f1d2d648"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.353/claude-win32-x64.zip"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/902176598"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.354/claude-win32-x64.zip"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/917142613"
 
 [[tools.delta]]
 version = "0.25.0"
@@ -1884,10 +1884,10 @@ specifiers = ["0.29.0"]
 repository = "github.com/fsouza/prettierd"
 
 [[tools."npm:oxlint"]]
-version = "1.98.0"
-aube = { path = ".mise/locks/npm-oxlint/1.98.0", digest = "sha256:08176e56ebd471454848065d9995e8c78ff6a1bf3f29c7db5e4f08be3f73daf5" }
+version = "1.99.0"
+aube = { path = ".mise/locks/npm-oxlint/1.99.0", digest = "sha256:e8d4a2be6465c6862b93baff1bc3416bbfd1253af9fb9e0876c93be2a519e3f2" }
 backend = "npm:oxlint"
-specifiers = ["1.98.0"]
+specifiers = ["1.99.0"]
 
 [tools."npm:oxlint".provenance]
 repository = "github.com/oxc-project/oxc"
