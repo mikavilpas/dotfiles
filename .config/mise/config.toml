@@ -140,7 +140,7 @@ tap_to_click = true
 # renovate: datasource=npm depName=jfrog-cli-v2
 "asdf:mise-plugins/mise-jfrog-cli" = "2.138.1"
 
-"aqua:fish-shell/fish-shell" = "4.9.3"
+"aqua:fish-shell/fish-shell" = "4.10.0"
 "aqua:mfontanini/presenterm" = "0.16.1"
 "aqua:ouch-org/ouch" = "0.8.3"
 "github:Canop/bacon" = "v3.27.0"
