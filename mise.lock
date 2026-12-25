@@ -1013,46 +1013,46 @@ url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x8
 url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741993"
 
 [[tools."github:aaronriekenberg/rust-parallel"]]
-version = "1.25.0"
+version = "1.25.1"
 backend = "github:aaronriekenberg/rust-parallel"
-specifiers = ["v1.25.0"]
+specifiers = ["v1.25.1"]
 unsupported_platforms = ["macos-x64"]
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.linux-arm64"]
-checksum = "sha256:01ffe728d79a9a6d2306b4c94fd16b9dac19be6a18d86da2bc816e6042a77485"
+checksum = "sha256:b30a5c73debe89e224aaefc3097a7cbd77eeb99a78debbfdce7752e59d144d6a"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.0/rust-parallel-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/893251497"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921158274"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.linux-arm64-musl"]
-checksum = "sha256:01ffe728d79a9a6d2306b4c94fd16b9dac19be6a18d86da2bc816e6042a77485"
+checksum = "sha256:b30a5c73debe89e224aaefc3097a7cbd77eeb99a78debbfdce7752e59d144d6a"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.0/rust-parallel-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/893251497"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921158274"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.linux-x64"]
-checksum = "sha256:1dcc6d273f1575e4387927b68854ddaa245f5bf84fec88e71f217e466bc41fb4"
+checksum = "sha256:8bd6c6ebd9b4c2325578b743bbb3b3fd5c26f969558169558b18c501f5d5db00"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.0/rust-parallel-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/893247923"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921155583"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.linux-x64-musl"]
-checksum = "sha256:1dcc6d273f1575e4387927b68854ddaa245f5bf84fec88e71f217e466bc41fb4"
+checksum = "sha256:8bd6c6ebd9b4c2325578b743bbb3b3fd5c26f969558169558b18c501f5d5db00"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.0/rust-parallel-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/893247923"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921155583"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.macos-arm64"]
-checksum = "sha256:67da70372adf210f320d0ab72605364c1f55faf6caca2eb8a441e15895689f09"
+checksum = "sha256:17821a4b5303b8b6bf2deb1ecb5c1d8b203a9dcb15f65cd34f03a3ff53ab12b9"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.0/rust-parallel-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/893249012"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921156213"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.windows-x64"]
-checksum = "sha256:2205ba0f6cd58cd28b78214f929f46ab106b0aa258db487ad80008e48947d75b"
+checksum = "sha256:efbd08559ca3c1562782c384e74d28ba750b83e77287192f96bae1955c07735a"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.0/rust-parallel-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/893250194"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921159112"
 
 [[tools."github:ankitpokhrel/jira-cli"]]
 version = "1.7.0"
@@ -1473,44 +1473,44 @@ url = "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8
 url_api = "https://api.github.com/repos/gitleaks/gitleaks/releases/assets/378333178"
 
 [[tools.glab]]
-version = "1.140.0"
+version = "1.141.0"
 backend = "gitlab:gitlab-org/cli"
-specifiers = ["v1.140.0"]
+specifiers = ["v1.141.0"]
 
 [tools.glab."platforms.linux-arm64"]
-checksum = "sha256:1ba946e3599f9a32ffde4726c11aa9a24e7640ae80c6933a03e754e5600767b5"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_linux_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_linux_arm64%2Etar%2Egz"
+checksum = "sha256:0ecd71faac5a744fbf0abd35224d2bda3a008f6211effd7190020c1f461d0e5e"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_linux_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_linux_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-arm64-musl"]
-checksum = "sha256:1ba946e3599f9a32ffde4726c11aa9a24e7640ae80c6933a03e754e5600767b5"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_linux_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_linux_arm64%2Etar%2Egz"
+checksum = "sha256:0ecd71faac5a744fbf0abd35224d2bda3a008f6211effd7190020c1f461d0e5e"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_linux_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_linux_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-x64"]
-checksum = "sha256:122d79b077a23cebe169e9fc529b2fb94dcb7591babf9dfd6ece0ef32ef12b3c"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_linux_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_linux_amd64%2Etar%2Egz"
+checksum = "sha256:0147da1669cc0833533cc31d444294a9cac14577637eb181a327383c7a063893"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_linux_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_linux_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-x64-musl"]
-checksum = "sha256:122d79b077a23cebe169e9fc529b2fb94dcb7591babf9dfd6ece0ef32ef12b3c"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_linux_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_linux_amd64%2Etar%2Egz"
+checksum = "sha256:0147da1669cc0833533cc31d444294a9cac14577637eb181a327383c7a063893"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_linux_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_linux_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.macos-arm64"]
-checksum = "sha256:e463d3e3323ad8c6e47f9e912ed6d540dd1b847de68db8735511ab4105ab11da"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_darwin_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_darwin_arm64%2Etar%2Egz"
+checksum = "sha256:e2329708f9879a893ade8c74f77c5ad016f3699d8a10832d6d2cfe368c276a01"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_darwin_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_darwin_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.macos-x64"]
-checksum = "sha256:33dadc388df24208e5f2366d1886d098ee1e5c679dd48d33f013336ed3c590b7"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_darwin_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_darwin_amd64%2Etar%2Egz"
+checksum = "sha256:d8b08fddac6a0e5b64af8a850fdc48bf02c770eb5ab2a1bbaea35e4b55735fb4"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_darwin_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_darwin_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.windows-x64"]
-checksum = "sha256:fbe54cfde07d8552f02b424412b91325442a3d95faa719227cd7012b626d8bf1"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_windows_amd64.zip"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_windows_amd64%2Ezip"
+checksum = "sha256:2d6bccaea71af56c65b0666f394ce914b13d93d56df9dc5cafe65d7db7e4898b"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_windows_amd64.zip"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_windows_amd64%2Ezip"
 
 [[tools.go]]
 version = "1.27.5"

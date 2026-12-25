@@ -144,7 +144,7 @@ tap_to_click = true
 "aqua:mfontanini/presenterm" = "0.16.1"
 "aqua:ouch-org/ouch" = "0.8.3"
 "github:Canop/bacon" = "v3.27.0"
-"github:aaronriekenberg/rust-parallel" = "v1.25.0"
+"github:aaronriekenberg/rust-parallel" = "v1.25.1"
 "github:ankitpokhrel/jira-cli" = { version = "1.7.0" }
 "github:atkrad/wait4x" = "3.7.3"
 "github:k1LoW/git-wt" = "0.30.0"
@@ -202,7 +202,7 @@ mika = "3.0.0"
 fnox = "v1.54.0"
 github-cli = "2.108.0"
 yq = "4.55.1"
-glab = "v1.140.0"
+glab = "v1.141.0"
 xh = "0.26.3"
 
 # for evaluating aerospace's tap
