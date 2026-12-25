@@ -4,7 +4,7 @@
 
 export SSH_AUTH_SOCK=/Users/mikavilpas/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/socket.ssh
 
-export PATH=$HOME/bin:/opt/homebrew/bin:/opt/homebrew/sbin:$HOME/go/bin:/usr/local/bin:$HOME/.local/share/bob/nvim-bin:$PATH:$HOME/.luarocks/bin:$HOME/Library/Android/sdk/platform-tools
+export PATH=$HOME/bin:/opt/homebrew/bin:/opt/homebrew/sbin:$HOME/go/bin:/usr/local/bin:"$HOME/Library/Application Support/bob/nvim-bin":$PATH:$HOME/.luarocks/bin:$HOME/Library/Android/sdk/platform-tools
 
 # https://typicode.github.io/husky/how-to.html#for-multiple-commands
 export HUSKY=0

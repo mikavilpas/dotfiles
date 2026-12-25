@@ -26,9 +26,9 @@ export ARTIFACTORY_NPM_TOKEN="dummy"
 set --global --export MANPAGER "sh -c 'col -bx | bat -l man -p'"
 
 fish_add_path $HOME/bin
+fish_add_path "$HOME/Library/Application Support/bob/nvim-bin"
 fish_add_path /opt/homebrew/bin
 fish_add_path $HOME/go/bin/
-fish_add_path $HOME/.local/share/bob/nvim-bin
 fish_add_path $HOME/.luarocks/bin
 fish_add_path $HOME/.cargo/bin
 # mise manages its own version (aqua:jdx/mise) - add its binary to PATH
