@@ -1913,11 +1913,17 @@ aube = { path = ".mise/locks/npm-yaml-language-server/2.0.0", digest = "sha256:0
 backend = "npm:yaml-language-server"
 specifiers = ["2.0.0"]
 
+[tools."npm:yaml-language-server".provenance]
+repository = "github.com/redhat-developer/yaml-language-server"
+
 [[tools.oxfmt]]
 version = "0.75.0"
 aube = { path = ".mise/locks/oxfmt/0.75.0", digest = "sha256:1d4f470a5dbba272218132db6ff9ba1911075d29dcd3253a0e02b4a5037a8a23" }
 backend = "npm:oxfmt"
 specifiers = ["0.75.0"]
+
+[tools.oxfmt.provenance]
+repository = "github.com/oxc-project/oxc"
 
 [[tools."pipx:awslabs.cloudwatch-mcp-server"]]
 version = "0.3.2"
