@@ -92,50 +92,50 @@ url = "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.
 url_api = "https://api.github.com/repos/fish-shell/fish-shell/releases/assets/916888277"
 
 [[tools."aqua:jdx/mise"]]
-version = "2026.12.15"
+version = "2026.12.16"
 backend = "aqua:jdx/mise"
-specifiers = ["2026.12.15"]
+specifiers = ["2026.12.16"]
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64"]
-checksum = "sha256:4fd69a7c51495ec97d24f301087c101de8e59b6289f73d848dced8fd6c3c77b2"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917869600"
+checksum = "sha256:c11d6d4fcf3b59ec5e34d72385e43213f4f6be88a66a11cf56e887d23b0c26d2"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/929588914"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64-musl"]
-checksum = "sha256:4fd69a7c51495ec97d24f301087c101de8e59b6289f73d848dced8fd6c3c77b2"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917869600"
+checksum = "sha256:c11d6d4fcf3b59ec5e34d72385e43213f4f6be88a66a11cf56e887d23b0c26d2"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/929588914"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64"]
-checksum = "sha256:879d75bb6ce93f4845ca8ff1e0923f8930f38c80b622c5738d4724c7ae946854"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917870555"
+checksum = "sha256:a19514b3e813d5352a5399372dcfbb128d3041429491f2d743091253ef1f780e"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/929591948"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64-musl"]
-checksum = "sha256:879d75bb6ce93f4845ca8ff1e0923f8930f38c80b622c5738d4724c7ae946854"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917870555"
+checksum = "sha256:a19514b3e813d5352a5399372dcfbb128d3041429491f2d743091253ef1f780e"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/929591948"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-arm64"]
-checksum = "sha256:faabf95980a7394b976e059c09f95d33cc25ea2f7f896950e3d80103bc8520e4"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917871149"
+checksum = "sha256:3ec9e272d3ece7deaa1170ffd962bea577cd5ed48ee26dcc1b7f7e821549824b"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/929593146"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-x64"]
-checksum = "sha256:c7a732edb8b0bf6756fb5f033e69dc14ae7d7274d1482c8666bdaaa8ad7e2813"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-macos-x64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917871371"
+checksum = "sha256:934b31d4a875680fc4e1c5fb18b7328912c37f96e91473371e51a1f7bf0a9494"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-macos-x64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/929595778"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.windows-x64"]
-checksum = "sha256:4345c17c966052197a368ec7c25effeb249760c6ecf9158955a63318600303db"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.15/mise-v2026.12.15-windows-x64.zip"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/917871685"
+checksum = "sha256:ae81de5ebda7814c01562091dddf047068d65a78d4dc3517445b7ada71172619"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.16/mise-v2026.12.16-windows-x64.zip"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/929599418"
 provenance = "minisign"
 
 [[tools."aqua:mfontanini/presenterm"]]
@@ -327,37 +327,37 @@ url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259861"
 provenance = "github-attestations"
 
 [[tools.aws-cli]]
-version = "2.44.7"
+version = "2.44.8"
 backend = "aqua:aws/aws-cli"
-specifiers = ["2.44.7"]
+specifiers = ["2.44.8"]
 
 [tools.aws-cli."platforms.linux-arm64"]
-checksum = "sha256:82cba68b676b33949cc3e5ba864e3f0f0aaf46609e18a267cbb0ee4dc641b6be"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.7.zip"
+checksum = "sha256:6310548fa94e90bfa2a789495d841076a5997ae484ede67dca89c7e649a8e348"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.8.zip"
 
 [tools.aws-cli."platforms.linux-arm64-musl"]
-checksum = "sha256:82cba68b676b33949cc3e5ba864e3f0f0aaf46609e18a267cbb0ee4dc641b6be"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.7.zip"
+checksum = "sha256:6310548fa94e90bfa2a789495d841076a5997ae484ede67dca89c7e649a8e348"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.8.zip"
 
 [tools.aws-cli."platforms.linux-x64"]
-checksum = "sha256:814ff4b326b77832924082ce5b23a562795d56972db977a6fe0a64ff683c7129"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.7.zip"
+checksum = "sha256:26bcf80dd4a42ea441b4d0e6a993bc517814e4aa2af56d9b943996148cbeae32"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.8.zip"
 
 [tools.aws-cli."platforms.linux-x64-musl"]
-checksum = "sha256:814ff4b326b77832924082ce5b23a562795d56972db977a6fe0a64ff683c7129"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.7.zip"
+checksum = "sha256:26bcf80dd4a42ea441b4d0e6a993bc517814e4aa2af56d9b943996148cbeae32"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.8.zip"
 
 [tools.aws-cli."platforms.macos-arm64"]
-checksum = "sha256:ae11cc569ab44602838b9161251a5893343c19e8963883b25ea1f72e568f710e"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.7.pkg"
+checksum = "sha256:acd55a7f008deb7d7e76a8e2bb6ea59e699f6765fa4af69a042d8db30b9d27b0"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.8.pkg"
 
 [tools.aws-cli."platforms.macos-x64"]
-checksum = "sha256:ae11cc569ab44602838b9161251a5893343c19e8963883b25ea1f72e568f710e"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.7.pkg"
+checksum = "sha256:acd55a7f008deb7d7e76a8e2bb6ea59e699f6765fa4af69a042d8db30b9d27b0"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.8.pkg"
 
 [tools.aws-cli."platforms.windows-x64"]
-checksum = "sha256:3ded51d4331558370a43ba94766c7eddff4b7063c1775a0578318cdff6e8cdca"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.7.msi"
+checksum = "sha256:ae095b9a9e465fc890e0b5b4aa877a7c420e329058008065b66f6b2d897f765c"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.8.msi"
 
 [[tools.bat]]
 version = "0.27.0"
