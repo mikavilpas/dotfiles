@@ -327,37 +327,37 @@ url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259861"
 provenance = "github-attestations"
 
 [[tools.aws-cli]]
-version = "2.44.6"
+version = "2.44.7"
 backend = "aqua:aws/aws-cli"
-specifiers = ["2.44.6"]
+specifiers = ["2.44.7"]
 
 [tools.aws-cli."platforms.linux-arm64"]
-checksum = "sha256:3bcfe314760883f68a7791f9bdb1db6adc6f389f7f3c7fb5c2f0320e383983e6"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.6.zip"
+checksum = "sha256:82cba68b676b33949cc3e5ba864e3f0f0aaf46609e18a267cbb0ee4dc641b6be"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.7.zip"
 
 [tools.aws-cli."platforms.linux-arm64-musl"]
-checksum = "sha256:3bcfe314760883f68a7791f9bdb1db6adc6f389f7f3c7fb5c2f0320e383983e6"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.6.zip"
+checksum = "sha256:82cba68b676b33949cc3e5ba864e3f0f0aaf46609e18a267cbb0ee4dc641b6be"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.7.zip"
 
 [tools.aws-cli."platforms.linux-x64"]
-checksum = "sha256:b708499fae77c88d3ba061ca06ac1b0391f2a743b5f23f1f727a78dff33b5b42"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.6.zip"
+checksum = "sha256:814ff4b326b77832924082ce5b23a562795d56972db977a6fe0a64ff683c7129"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.7.zip"
 
 [tools.aws-cli."platforms.linux-x64-musl"]
-checksum = "sha256:b708499fae77c88d3ba061ca06ac1b0391f2a743b5f23f1f727a78dff33b5b42"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.6.zip"
+checksum = "sha256:814ff4b326b77832924082ce5b23a562795d56972db977a6fe0a64ff683c7129"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.7.zip"
 
 [tools.aws-cli."platforms.macos-arm64"]
-checksum = "sha256:5d46bfdb99fa7f467d43c1d7e3d11daff3bb6cf012d28e5c452df42edf08372a"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.6.pkg"
+checksum = "sha256:ae11cc569ab44602838b9161251a5893343c19e8963883b25ea1f72e568f710e"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.7.pkg"
 
 [tools.aws-cli."platforms.macos-x64"]
-checksum = "sha256:5d46bfdb99fa7f467d43c1d7e3d11daff3bb6cf012d28e5c452df42edf08372a"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.6.pkg"
+checksum = "sha256:ae11cc569ab44602838b9161251a5893343c19e8963883b25ea1f72e568f710e"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.7.pkg"
 
 [tools.aws-cli."platforms.windows-x64"]
-checksum = "sha256:cb57bea805495a00952d6380d54d6751f87a3efa743bd35ebd80f5172d128d6c"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.6.msi"
+checksum = "sha256:3ded51d4331558370a43ba94766c7eddff4b7063c1775a0578318cdff6e8cdca"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.7.msi"
 
 [[tools.bat]]
 version = "0.27.0"
@@ -558,51 +558,51 @@ backend = "cargo:eza"
 specifiers = ["0.23.5"]
 
 [[tools.claude-code]]
-version = "2.1.355"
+version = "2.1.356"
 backend = "aqua:anthropics/claude-code"
-specifiers = ["2.1.355"]
+specifiers = ["2.1.356"]
 
 [tools.claude-code."platforms.linux-arm64"]
-checksum = "sha256:30b57a42b3638dd85bbc3e5caf746c776d1715d93cb09709133b2568c5429812"
+checksum = "sha256:3a29746e5b704567ccfc1b3aa7e6093eb66a733f1b582a7e3f9d1cb51c4e6c35"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919730621"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/923151870"
 
 [tools.claude-code."platforms.linux-arm64-musl"]
-checksum = "sha256:31b35075e2c499cbea1947c8a263d963bfe89ee9e9f11052d173730914b47a90"
+checksum = "sha256:77bd3a1bad68aeade3beb05481ff67e88f39bd2eba9da192fa3b580157ef0c0a"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919730191"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/923151286"
 
 [tools.claude-code."platforms.linux-x64"]
-checksum = "sha256:28a52560aed47003ea0dc7a29b84fb920246950c81c137b48a7833e82c07834a"
+checksum = "sha256:6d1e4ad05fb3225449e2e162413c800b1a2d2371fe01a6e24c0c468b8c80f95a"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919731456"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/923158768"
 
 [tools.claude-code."platforms.linux-x64-musl"]
-checksum = "sha256:9cae3c47cdd1791091e72058215bf062043adef78b2fced4e81479feee6d0f8e"
+checksum = "sha256:b9934ccc2e1551067ff68f5873edbbbd4867d6ad2d600cac7c78446ed271f5c5"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919731044"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/923155679"
 
 [tools.claude-code."platforms.macos-arm64"]
-checksum = "sha256:11e3e3d1da771ebfce8413f90425a4f8d5b10ee0ab28222467362efcd899b6c8"
+checksum = "sha256:5039c3fcdf4a604a3eba82d20c2eb927a8d64b60b4b28aecd5657d8b3320b2f3"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919729242"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/923148320"
 
 [tools.claude-code."platforms.macos-x64"]
-checksum = "sha256:0a3dde34eb23033c7ea505e27bfed1c113ca5459e648f3d0cb175da01f4bf33a"
+checksum = "sha256:c7a15aaeaa5a6aaba0146e4d2239038e37c33850218ae15396eba3be938d4a67"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919729670"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/923150768"
 
 [tools.claude-code."platforms.windows-x64"]
-checksum = "sha256:9f5a6d7f2f9f6c212acfa3359d760063bca03c4b6020515b9746fad1e30be114"
+checksum = "sha256:2b4a7dc1410086615cafd62da59e036e65c6ddbb7528ec03f5f82a15b8bda79e"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.355/claude-win32-x64.zip"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/919732352"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.356/claude-win32-x64.zip"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/923163541"
 
 [[tools.delta]]
 version = "0.25.0"
@@ -2502,50 +2502,50 @@ url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-w
 url_api = "https://api.github.com/repos/JohnnyMorganz/StyLua/releases/assets/875069788"
 
 [[tools.tombi]]
-version = "v1.12.1"
+version = "v1.12.2"
 backend = "aqua:tombi-toml/tombi"
-specifiers = ["v1.12.1"]
+specifiers = ["v1.12.2"]
 
 [tools.tombi."platforms.linux-arm64"]
-checksum = "sha256:44cb07157f8638423b6c3f78f5f7c99286cbc2ff7c70d0de12f68039c4a63d61"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645841"
+checksum = "sha256:4133e4e8aef439a56c0bc9854f90c245c3d119d4dfc418e375fd86a6d2e8f661"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.2/tombi-cli-1.12.2-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/922255047"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-arm64-musl"]
-checksum = "sha256:44cb07157f8638423b6c3f78f5f7c99286cbc2ff7c70d0de12f68039c4a63d61"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645841"
+checksum = "sha256:4133e4e8aef439a56c0bc9854f90c245c3d119d4dfc418e375fd86a6d2e8f661"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.2/tombi-cli-1.12.2-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/922255047"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64"]
-checksum = "sha256:d7b4d8e8934e28fce9675e6bab8208c0f640867c1fffc32f611da0203c6b3f3c"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645938"
+checksum = "sha256:d4b57a0698cc3ddd52817ce7420853d267fd3621338137d2f2f10e380431f6ea"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.2/tombi-cli-1.12.2-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/922255196"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64-musl"]
-checksum = "sha256:d7b4d8e8934e28fce9675e6bab8208c0f640867c1fffc32f611da0203c6b3f3c"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645938"
+checksum = "sha256:d4b57a0698cc3ddd52817ce7420853d267fd3621338137d2f2f10e380431f6ea"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.2/tombi-cli-1.12.2-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/922255196"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-arm64"]
-checksum = "sha256:1ca8be7d5be04c18287559d5021056e85669e36d3e770e65eff5b1674bbbf21e"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645847"
+checksum = "sha256:cda4edcbb284838858ad3385688b34a4680476145ef2e9d9d5cb9df05fbc1a49"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.2/tombi-cli-1.12.2-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/922255034"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-x64"]
-checksum = "sha256:cc4bcc81229226cf8be9ced9125718211232799ff577563fb68b63f29c92fd29"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645850"
+checksum = "sha256:677b4549a79eb197c56244d7123a271a7f63770536c64545fbd33db377e2071d"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.2/tombi-cli-1.12.2-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/922255043"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.windows-x64"]
-checksum = "sha256:0eb30c574f434a2037e7785d5a9de54574d5424bc9249826493003aa33a39d40"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.1/tombi-cli-1.12.1-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/904645934"
+checksum = "sha256:8f5bd1dd53b61e7f2af11de195798bcb940b12ad02096e8f5caffa42cd806d32"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.2/tombi-cli-1.12.2-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/922255202"
 provenance = "github-attestations"
 
 [[tools.tree-sitter]]
