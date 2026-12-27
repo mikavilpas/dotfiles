@@ -1013,46 +1013,46 @@ url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x8
 url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741993"
 
 [[tools."github:aaronriekenberg/rust-parallel"]]
-version = "1.25.1"
+version = "1.26.0"
 backend = "github:aaronriekenberg/rust-parallel"
-specifiers = ["v1.25.1"]
+specifiers = ["v1.26.0"]
 unsupported_platforms = ["macos-x64"]
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.linux-arm64"]
-checksum = "sha256:b30a5c73debe89e224aaefc3097a7cbd77eeb99a78debbfdce7752e59d144d6a"
+checksum = "sha256:7a375af8c4e423938a80c7c339c583942522916f8ddcca59aadfe851149e5142"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921158274"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.26.0/rust-parallel-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/933845389"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.linux-arm64-musl"]
-checksum = "sha256:b30a5c73debe89e224aaefc3097a7cbd77eeb99a78debbfdce7752e59d144d6a"
+checksum = "sha256:7a375af8c4e423938a80c7c339c583942522916f8ddcca59aadfe851149e5142"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921158274"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.26.0/rust-parallel-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/933845389"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.linux-x64"]
-checksum = "sha256:8bd6c6ebd9b4c2325578b743bbb3b3fd5c26f969558169558b18c501f5d5db00"
+checksum = "sha256:85ce83b6e988058598a235cf04856ef57471d5f2dcae1295e1198fdf6bfd1c4a"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921155583"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.26.0/rust-parallel-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/933841861"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.linux-x64-musl"]
-checksum = "sha256:8bd6c6ebd9b4c2325578b743bbb3b3fd5c26f969558169558b18c501f5d5db00"
+checksum = "sha256:85ce83b6e988058598a235cf04856ef57471d5f2dcae1295e1198fdf6bfd1c4a"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921155583"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.26.0/rust-parallel-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/933841861"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.macos-arm64"]
-checksum = "sha256:17821a4b5303b8b6bf2deb1ecb5c1d8b203a9dcb15f65cd34f03a3ff53ab12b9"
+checksum = "sha256:5efea1c184b73c1ac99f12703da26f2fd58bfd62578a658539263611bdf6fead"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921156213"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.26.0/rust-parallel-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/933842268"
 
 [tools."github:aaronriekenberg/rust-parallel"."platforms.windows-x64"]
-checksum = "sha256:efbd08559ca3c1562782c384e74d28ba750b83e77287192f96bae1955c07735a"
+checksum = "sha256:a7b0dcd743e4767990ef125a1a64b7a13c0d674a0c0d1dbe433e34d4ff888009"
 checksum_source = "mise-versions"
-url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.25.1/rust-parallel-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/921159112"
+url = "https://github.com/aaronriekenberg/rust-parallel/releases/download/v1.26.0/rust-parallel-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/aaronriekenberg/rust-parallel/releases/assets/933846603"
 
 [[tools."github:ankitpokhrel/jira-cli"]]
 version = "1.7.0"
@@ -1290,50 +1290,50 @@ url_api = "https://api.github.com/repos/kjanat/actionlint/releases/assets/727138
 provenance = "github-attestations"
 
 [[tools."github:pranshuparmar/witr"]]
-version = "0.4.0"
+version = "0.5.0"
 backend = "github:pranshuparmar/witr"
-specifiers = ["v0.4.0"]
+specifiers = ["v0.5.0"]
 
 [tools."github:pranshuparmar/witr"."platforms.linux-arm64"]
-checksum = "sha256:cbe0293cbfccae2516ea246411142f59e24a6e301a391e930ebdf63bbd558ade"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-arm64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481325"
+checksum = "sha256:411992698289629f792a801369d362d93739b491e891ed0f1b6d097a18b23ada"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-linux-arm64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/934838800"
 provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.linux-arm64-musl"]
-checksum = "sha256:cbe0293cbfccae2516ea246411142f59e24a6e301a391e930ebdf63bbd558ade"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-arm64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481325"
+checksum = "sha256:411992698289629f792a801369d362d93739b491e891ed0f1b6d097a18b23ada"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-linux-arm64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/934838800"
 provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.linux-x64"]
-checksum = "sha256:17edcebf0382ae506caf55804fe0afa24d0e8972ebc72f8eb82c4f2ec69fb93e"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-amd64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481322"
+checksum = "sha256:d229859ebc5d8714560e060312c8f8f1c6002dc26682dc6bed9e6b85802cbceb"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-linux-amd64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/934838864"
 provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.linux-x64-musl"]
-checksum = "sha256:17edcebf0382ae506caf55804fe0afa24d0e8972ebc72f8eb82c4f2ec69fb93e"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-linux-amd64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481322"
+checksum = "sha256:d229859ebc5d8714560e060312c8f8f1c6002dc26682dc6bed9e6b85802cbceb"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-linux-amd64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/934838864"
 provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.macos-arm64"]
-checksum = "sha256:362f575218e1c086cc68670c69f5434e11da635807bb7a1a675cc051a878b937"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-darwin-arm64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481260"
+checksum = "sha256:9c007febee6c65fa0ff975c964b129c122050b275533706438ec6cbfa052b959"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-darwin-arm64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/934838962"
 provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.macos-x64"]
-checksum = "sha256:4742f1c5246ab519c2af7549002448554428e16523e2b5ebd117cfb0727f043c"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-darwin-amd64"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481305"
+checksum = "sha256:d7ecf412ff7df3e69e676c5e3ca3ad5d7a6f95acd7e72093fbd63cf37a0429d3"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-darwin-amd64"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/934838618"
 provenance = "github-attestations"
 
 [tools."github:pranshuparmar/witr"."platforms.windows-x64"]
-checksum = "sha256:f3d3aab9433449c423dac82b9c92a16f3c5be8994a9a1f52a13800dea4ec21c7"
-url = "https://github.com/pranshuparmar/witr/releases/download/v0.4.0/witr-windows-amd64.zip"
-url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/839481377"
+checksum = "sha256:58b7b627e6a3fb0e7626fd66c61b1a348af794aa119e503186d44a0b4cfeb9df"
+url = "https://github.com/pranshuparmar/witr/releases/download/v0.5.0/witr-windows-amd64.zip"
+url_api = "https://api.github.com/repos/pranshuparmar/witr/releases/assets/934839103"
 provenance = "github-attestations"
 
 [[tools."github:reteps/dockerfmt"]]
@@ -2502,50 +2502,50 @@ url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-w
 url_api = "https://api.github.com/repos/JohnnyMorganz/StyLua/releases/assets/875069788"
 
 [[tools.tombi]]
-version = "v1.12.4"
+version = "v1.12.5"
 backend = "aqua:tombi-toml/tombi"
-specifiers = ["v1.12.4"]
+specifiers = ["v1.12.5"]
 
 [tools.tombi."platforms.linux-arm64"]
-checksum = "sha256:97cb219250e6d98ccc39f370c1a1df09efbb7599e8d76eb47a051bccf394033d"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.4/tombi-cli-1.12.4-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/931802778"
+checksum = "sha256:f87a646da094ee712a283faa6fc68d24044f976edbad83a5b195263107eac37a"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254077"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-arm64-musl"]
-checksum = "sha256:97cb219250e6d98ccc39f370c1a1df09efbb7599e8d76eb47a051bccf394033d"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.4/tombi-cli-1.12.4-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/931802778"
+checksum = "sha256:f87a646da094ee712a283faa6fc68d24044f976edbad83a5b195263107eac37a"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254077"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64"]
-checksum = "sha256:29fd93753c61cef4cbf001b3fceab524087985ed320631dc486797063f142b53"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.4/tombi-cli-1.12.4-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/931802946"
+checksum = "sha256:231620e05e1fb5a7b44af9323098df4cf299b6ac427c965925613c55e22ee5f2"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254316"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64-musl"]
-checksum = "sha256:29fd93753c61cef4cbf001b3fceab524087985ed320631dc486797063f142b53"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.4/tombi-cli-1.12.4-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/931802946"
+checksum = "sha256:231620e05e1fb5a7b44af9323098df4cf299b6ac427c965925613c55e22ee5f2"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254316"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-arm64"]
-checksum = "sha256:c8cabc5ee14bb8ad8d69f7ae6d0b02fd06da12f13a5255dacd473a53d79d52f8"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.4/tombi-cli-1.12.4-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/931802777"
+checksum = "sha256:ac90037b2e73327454549454d75c8afd43a10de2757a6b3af6f5a4c51210a109"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254073"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-x64"]
-checksum = "sha256:0d9ca2765101cdcc11dacc6bd3af450505e0a03a0cac9c0306443dbde922c412"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.4/tombi-cli-1.12.4-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/931802769"
+checksum = "sha256:df94e38632caffb4ba38c210b0cdef986a7374eea71fb10ae74e3eedc887b756"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254076"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.windows-x64"]
-checksum = "sha256:f4e2cde595088d1d001df74b05dbe74f2916adb9e63375ed9382be405388af63"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.4/tombi-cli-1.12.4-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/931802933"
+checksum = "sha256:5a267843649122a12e8ee9e9452a0c6d7d46456861e5979fe685b59cccd80e66"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.5/tombi-cli-1.12.5-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/935254261"
 provenance = "github-attestations"
 
 [[tools.tree-sitter]]
