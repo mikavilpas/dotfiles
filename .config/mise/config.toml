@@ -138,13 +138,13 @@ tap_to_click = true
 "cargo:eza" = "0.23.5"
 
 # renovate: datasource=npm depName=jfrog-cli-v2
-"asdf:mise-plugins/mise-jfrog-cli" = "2.138.1"
+"asdf:mise-plugins/mise-jfrog-cli" = "2.139.0"
 
 "aqua:fish-shell/fish-shell" = "4.10.0"
 "aqua:mfontanini/presenterm" = "0.16.1"
 "aqua:ouch-org/ouch" = "0.8.3"
 "github:Canop/bacon" = "v3.27.0"
-"github:aaronriekenberg/rust-parallel" = "v1.25.1"
+"github:aaronriekenberg/rust-parallel" = "v1.26.0"
 "github:ankitpokhrel/jira-cli" = { version = "1.7.0" }
 "github:atkrad/wait4x" = "3.7.3"
 "github:k1LoW/git-wt" = "0.30.0"
