@@ -18,5 +18,5 @@
     "oxlint": "1.99.0",
     "oxlint-tsgolint": "7.1.2000"
   },
-  "packageManager": "pnpm@12.30.1"
+  "packageManager": "pnpm@12.31.0"
 }
