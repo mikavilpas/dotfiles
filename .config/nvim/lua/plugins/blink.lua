@@ -10,7 +10,7 @@ return {
   "saghen/blink.cmp",
   -- version = false,
   version = "*",
-  -- dir = "~/git/blink.cmp/",
+  -- dir = "~/git/other/blink.cmp/",
   -- build = "cargo build --release",
   dependencies = {
     "rafamadriz/friendly-snippets",
@@ -18,7 +18,7 @@ return {
       -- ~/.local/share/nvim/lazy/blink-ripgrep.nvim/lua/blink-ripgrep/init.lua
       "mikavilpas/blink-ripgrep.nvim",
       version = "*",
-      -- dir = "~/git/blink-ripgrep.nvim/",
+      -- dir = "~/git/mikavilpas/blink-ripgrep.nvim/",
     },
     -- completes github issues/PRs (#), mentions (@) and commits (:) via `gh`
     "Kaiser-Yang/blink-cmp-git",

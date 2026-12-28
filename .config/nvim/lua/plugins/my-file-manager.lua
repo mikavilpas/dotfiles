@@ -6,7 +6,7 @@ return {
   {
     "mikavilpas/yazi.nvim",
     version = "*",
-    -- dir = "~/git/yazi.nvim/",
+    -- dir = "~/git/mikavilpas/yazi.nvim/",
     event = "UiEnter",
     keys = {
       { "<up>", "<cmd>Yazi<cr>", desc = "Open yazi" },

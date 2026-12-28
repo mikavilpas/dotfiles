@@ -50,7 +50,7 @@ return {
   {
     "mikavilpas/tsugit.nvim",
     version = "*",
-    -- dir = "~/git/tsugit.nvim/",
+    -- dir = "~/git/mikavilpas/tsugit.nvim/",
     keys = {
       {
         "<right>",
