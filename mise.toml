@@ -57,6 +57,10 @@ echo "Pulling main from origin"
 retry -attempts=6 -sleep=5s git pull --ff-only origin main
 echo "Running mise install"
 mise install
+
+echo "Running mise bootstrap packages apply"
+mise bootstrap packages apply --yes
+
 echo "Running mise bootstrap packages up --manager brew"
 mise bootstrap packages up --manager brew --yes
 '''
