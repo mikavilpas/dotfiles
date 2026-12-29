@@ -28,10 +28,7 @@ depends = ["stylua", "oxfmt"]
 [tasks.test-rex]
 description = "Test the hint keys and the Claude tabs of the Rex configuration"
 dir = "{{config_root}}"
-run = [
-  "rex do .config/rex/test/init_test.lua",
-  ".config/rex/test/claude_tabs_test.sh",
-]
+run = ["rex do .config/rex/test/init_test.lua", ".config/rex/test/claude_tabs_test.sh"]
 
 [tasks.auto-update]
 description = "Fast-forward main from origin, then install tools and packages"

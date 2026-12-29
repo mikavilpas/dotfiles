@@ -13,7 +13,7 @@
     "wait-on": "9.5.1"
   },
   "devDependencies": {
-    "@tui-sandbox/library": "13.0.7",
+    "@tui-sandbox/library": "14.0.0",
     "@types/node": "26.6.12",
     "@types/tinycolor2": "1.4.6",
     "assert": "2.1.0",
