@@ -11,5 +11,11 @@ export default defineConfig({
     ".mise/locks",
     ".repro",
     "CHANGELOG.md",
+
+    // mise fmt handles these
+    "mise.toml",
+    ".config/mise/config.toml",
+    "scripts/.mise.toml",
+    "integration-tests/test-environment/.config/mise/config.toml",
   ],
 })

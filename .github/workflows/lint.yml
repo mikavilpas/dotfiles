@@ -44,3 +44,18 @@ jobs:
         env:
           CYPRESS_INSTALL_BINARY: "0"
       - run: pnpm run lint
+
+  mise-fmt:
+    runs-on: ubuntu-26.04
+    steps:
+      # https://github.com/rvben/rumdl?tab=readme-ov-file#github-actions
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
+        name: Install mise
+        with:
+          install: false
+
+      - name: Run mise fmt
+        run: mise fmt --check --all --verbose
