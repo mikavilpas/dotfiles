@@ -92,50 +92,50 @@ url = "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.
 url_api = "https://api.github.com/repos/fish-shell/fish-shell/releases/assets/916888277"
 
 [[tools."aqua:jdx/mise"]]
-version = "2026.12.17"
+version = "2026.12.18"
 backend = "aqua:jdx/mise"
-specifiers = ["2026.12.17"]
+specifiers = ["2026.12.18"]
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64"]
-checksum = "sha256:a7d165f9e551d204b96ceefa0b7a3b108867486e99675056773a0772bfbad66e"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.17/mise-v2026.12.17-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/937083987"
+checksum = "sha256:1e267ea95f1f0e93cf4f6680ab571056137983e46086ad7ead94c2e4fa191c15"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/940032734"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-arm64-musl"]
-checksum = "sha256:a7d165f9e551d204b96ceefa0b7a3b108867486e99675056773a0772bfbad66e"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.17/mise-v2026.12.17-linux-arm64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/937083987"
+checksum = "sha256:1e267ea95f1f0e93cf4f6680ab571056137983e46086ad7ead94c2e4fa191c15"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-linux-arm64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/940032734"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64"]
-checksum = "sha256:b917bf57a14119f8684b72e73ec17ce966bd68557a50786a349f2532cf5277b8"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.17/mise-v2026.12.17-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/937086463"
+checksum = "sha256:fb85ca19c97b380c478f422ae12cdcfa2d3e9eab474f77d680f1fb45969a8ce2"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/940034652"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.linux-x64-musl"]
-checksum = "sha256:b917bf57a14119f8684b72e73ec17ce966bd68557a50786a349f2532cf5277b8"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.17/mise-v2026.12.17-linux-x64-musl.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/937086463"
+checksum = "sha256:fb85ca19c97b380c478f422ae12cdcfa2d3e9eab474f77d680f1fb45969a8ce2"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-linux-x64-musl.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/940034652"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-arm64"]
-checksum = "sha256:724274b42e33c104086a3c8b887f2272e6ed2e0deff399b8dab142645e808e4b"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.17/mise-v2026.12.17-macos-arm64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/937087425"
+checksum = "sha256:f150c7a0dd4ae3fe45515fc341afba7bd783990e71a72323e80db7bd8e481e33"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-macos-arm64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/940035838"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.macos-x64"]
-checksum = "sha256:174bb2f94463dbd2513215d0792cc8e0df63c4e3c81c23c04f5bea011f81f080"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.17/mise-v2026.12.17-macos-x64.tar.gz"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/937087611"
+checksum = "sha256:8b42466f4f88d24d49d4c6c507f91232ed595aea42022d481f0430183cceb382"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-macos-x64.tar.gz"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/940036307"
 provenance = "minisign"
 
 [tools."aqua:jdx/mise"."platforms.windows-x64"]
-checksum = "sha256:9d2d613e68016cfb18301b162655628c05de604148d6f0079bbd5e854fc301c9"
-url = "https://github.com/jdx/mise/releases/download/v2026.12.17/mise-v2026.12.17-windows-x64.zip"
-url_api = "https://api.github.com/repos/jdx/mise/releases/assets/937088613"
+checksum = "sha256:6d172ed81c93cca21e40afd742a1a53e430bd5ad14ce19a2ccfe02aff9dd9324"
+url = "https://github.com/jdx/mise/releases/download/v2026.12.18/mise-v2026.12.18-windows-x64.zip"
+url_api = "https://api.github.com/repos/jdx/mise/releases/assets/940037519"
 provenance = "minisign"
 
 [[tools."aqua:mfontanini/presenterm"]]
@@ -454,50 +454,50 @@ url = "https://github.com/MordechaiHadad/bob/releases/download/v4.3.0/bob-window
 url_api = "https://api.github.com/repos/MordechaiHadad/bob/releases/assets/691936996"
 
 [[tools.bottom]]
-version = "0.16.0"
+version = "0.16.1"
 backend = "aqua:ClementTsang/bottom"
-specifiers = ["0.16.0"]
+specifiers = ["0.16.1"]
 
 [tools.bottom."platforms.linux-arm64"]
-checksum = "sha256:875cf8a077804e81ba5c8248bc06a88bf0afde434bb93d8accf00264d577c50c"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/937212152"
+checksum = "sha256:0db49818f061daaf60883c22a3af9005d1a7cf7297130f0c6c3d326d1c274f7b"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/942753942"
 provenance = "github-attestations"
 
 [tools.bottom."platforms.linux-arm64-musl"]
-checksum = "sha256:288f5fe1c8589d5b7ff4d608e9baef23d85b4d18051985c0f82db9a50b544613"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/937212186"
+checksum = "sha256:acd6f7ffcc717c5b1d701c64cfd07069998def4fc424b7213e242869c7ce1c56"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/942753946"
 provenance = "github-attestations"
 
 [tools.bottom."platforms.linux-x64"]
-checksum = "sha256:4d81e693b797f73e9c12afbf10d808ca03d0ebfc3d3c9ea0dfaae849508dcf2c"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/937212593"
+checksum = "sha256:7e0b3307950d458a97dd0a764a1c9a9427d61eb43d8e314e092059149f325b16"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/942754246"
 provenance = "github-attestations"
 
 [tools.bottom."platforms.linux-x64-musl"]
-checksum = "sha256:5d4b33f6fc0f21746d8a83f199079874a877b7e00739d5426e6ac575167963de"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/937212602"
+checksum = "sha256:fcb1170a90dd45e267eba4f6c886153439280dba60dbc6f5fdff289d887f2cb1"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/942754262"
 provenance = "github-attestations"
 
 [tools.bottom."platforms.macos-arm64"]
-checksum = "sha256:fcfe9c14dcc9d0e84958e1dd3c0521f03dbbb1057475458bc800a2d00805de0e"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/937212066"
+checksum = "sha256:9bd941113c315444957d1b672214841ec5b28f7ce1929f7d515e33f051ae3580"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/942753850"
 provenance = "github-attestations"
 
 [tools.bottom."platforms.macos-x64"]
-checksum = "sha256:e41b1516987cf3fc1536df7fdac8ef2280e3eed372bd0d0cd407c211e8fa1c7f"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/937212505"
+checksum = "sha256:ba0f9b0b8322ea5fe0163c5007a1b267a42ad5d0b7f272513c4069a174ed5a2b"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/942754179"
 provenance = "github-attestations"
 
 [tools.bottom."platforms.windows-x64"]
-checksum = "sha256:0d35d771fade51a04649c464530b42ba69d2820aae50568c5c94c5866d8799af"
-url = "https://github.com/ClementTsang/bottom/releases/download/0.16.0/bottom_x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/937212573"
+checksum = "sha256:f6cdb5cff471340a28ed4e9b0b770b3bcda0940a579b6dc5b8e42b49b454d0f9"
+url = "https://github.com/ClementTsang/bottom/releases/download/0.16.1/bottom_x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/ClementTsang/bottom/releases/assets/942754199"
 provenance = "github-attestations"
 
 [[tools.cargo-binstall]]
@@ -733,49 +733,49 @@ url_api = "https://api.github.com/repos/sharkdp/fd/releases/assets/719974267"
 provenance = "github-attestations"
 
 [[tools.fnox]]
-version = "1.54.0"
+version = "1.55.0"
 backend = "packslip:github.com/jdx/fnox"
-specifiers = ["v1.54.0"]
+specifiers = ["v1.55.0"]
 
 [tools.fnox."platforms.linux-arm64"]
-checksum = "sha256:6f107f635092a8757dced7d473c6a746e947f2137717dc23d6414caa058e66b2"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:8ce78051ad9db431afaa07b941005872dab084a0c82b3a1f4e52aad87f7dc020"
+url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-aarch64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.linux-arm64-musl"]
-checksum = "sha256:f9db4d0b97629a67346fa90a634226697fed6bfd21e3e109aa691ca5af6be750"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-unknown-linux-musl.tar.gz"
+checksum = "sha256:77b304408dc09a08abcefb775bf445c5a3bb74b1b252a81e448cc7c0b3612150"
+url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-aarch64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.linux-x64"]
-checksum = "sha256:ce30a18f373b16e6a5eff53641fe223863589b13a5b572c6e12872cc8d33f9ce"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:f5509433c00514fc4e44f31b186acc0814d11eb2147067f4977cf890a5950f44"
+url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.linux-x64-musl"]
-checksum = "sha256:a43f2e75566d591cba240662b1a1c165d0f57183e1e87df696408b5e35b8f238"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-unknown-linux-musl.tar.gz"
+checksum = "sha256:a02d247e72e6108b6b840cf23287cebde522650ef4b52ef8f284d22f13f9a128"
+url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-x86_64-unknown-linux-musl.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.macos-arm64"]
-checksum = "sha256:6c15346867e441bf0e8cac2083e897b08c075f46ce9fb8162bad308e53b1521d"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-apple-darwin.tar.gz"
+checksum = "sha256:4e2f81e4db5cafb2d1eaca95fea891e94e90bc0991a5383230f3e698a2b6a6b4"
+url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-aarch64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.macos-x64"]
-checksum = "sha256:3bfcee57166cd195b4985ee1284ce63fb61559aac2f29620bfaff7cd9487b903"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-apple-darwin.tar.gz"
+checksum = "sha256:472413f32c795aab205216ba325e17ac6f35346d0edf88d9afc8033b5fc0e4b2"
+url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-x86_64-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
 [tools.fnox."platforms.windows-x64"]
-checksum = "sha256:f4cb992d97372db09c85be33f02484d576917ecd226abd87f7ab7bf2104ddbd8"
-url = "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-pc-windows-msvc.zip"
+checksum = "sha256:722d54b039458be3a6f1c99310043a6ed4b729e6b081db39c5aac658ddb51892"
+url = "https://github.com/jdx/fnox/releases/download/v1.55.0/fnox-x86_64-pc-windows-msvc.zip"
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
@@ -2502,50 +2502,50 @@ url = "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.7.0/stylua-w
 url_api = "https://api.github.com/repos/JohnnyMorganz/StyLua/releases/assets/875069788"
 
 [[tools.tombi]]
-version = "v1.12.6"
+version = "v1.12.7"
 backend = "aqua:tombi-toml/tombi"
-specifiers = ["v1.12.6"]
+specifiers = ["v1.12.7"]
 
 [tools.tombi."platforms.linux-arm64"]
-checksum = "sha256:ed7922c2b435a6c45b31d8b10342134f8fcc02a0047f5cafd160d986f42c14ec"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/937643489"
+checksum = "sha256:4df3a04d485f35069b5a65a93b145aba386591473b8d6a0721e18b3266e90dad"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.7/tombi-cli-1.12.7-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/944968485"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-arm64-musl"]
-checksum = "sha256:ed7922c2b435a6c45b31d8b10342134f8fcc02a0047f5cafd160d986f42c14ec"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/937643489"
+checksum = "sha256:4df3a04d485f35069b5a65a93b145aba386591473b8d6a0721e18b3266e90dad"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.7/tombi-cli-1.12.7-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/944968485"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64"]
-checksum = "sha256:5448404fc0e09107037bd8ad5e2e25a5ffdccd0a4f1c1480b48d6b4d16bc3c9c"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/937644357"
+checksum = "sha256:5290a3849fdc877c1fc403ed424f2b065d3ff43fa34a40fa7d6df5432114c72d"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.7/tombi-cli-1.12.7-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/944968558"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.linux-x64-musl"]
-checksum = "sha256:5448404fc0e09107037bd8ad5e2e25a5ffdccd0a4f1c1480b48d6b4d16bc3c9c"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/937644357"
+checksum = "sha256:5290a3849fdc877c1fc403ed424f2b065d3ff43fa34a40fa7d6df5432114c72d"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.7/tombi-cli-1.12.7-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/944968558"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-arm64"]
-checksum = "sha256:9d4075fefe2357db5920e6b753f2a836ac6820c2eda135b246f0e956b66c9939"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/937643484"
+checksum = "sha256:0aa9a21ff6b5fd71bc7c22ff748d6fa90c49358d84ce2191adceab62fe4ba240"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.7/tombi-cli-1.12.7-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/944968480"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.macos-x64"]
-checksum = "sha256:b2401d54ae2fd8e4894f8dfc70d48a8f9dcd0ca07a6b104b634608152eaa1220"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/937643488"
+checksum = "sha256:1de54fba2182e919404cbc77bb034b6ac1bdfbee184d9a41cbab53d334f588d8"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.7/tombi-cli-1.12.7-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/944968481"
 provenance = "github-attestations"
 
 [tools.tombi."platforms.windows-x64"]
-checksum = "sha256:5da8117fdadc6ae0968a38daba3bb4aa26b10bee84285cbbb9f5ff85bf6d9703"
-url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.6/tombi-cli-1.12.6-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/937643591"
+checksum = "sha256:ffad50e16fd3e8fd69c128647e0c8de8964bdeed40a32d41ad5d84c7b5595652"
+url = "https://github.com/tombi-toml/tombi/releases/download/v1.12.7/tombi-cli-1.12.7-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/tombi-toml/tombi/releases/assets/944968553"
 provenance = "github-attestations"
 
 [[tools.tree-sitter]]

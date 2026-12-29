@@ -130,7 +130,7 @@ tap_to_click = true
 # let renovate manage the version for mise itself. Note that in a new
 # installation this is a chicken-and-egg issue, so mise will need to be
 # bootstrapped with e.g. homebrew for the first installation.
-"aqua:jdx/mise" = "2026.12.17"
+"aqua:jdx/mise" = "2026.12.18"
 
 # renovate: datasource=crate depName=cargo-nextest
 "cargo:cargo-nextest" = "0.9.154"
@@ -164,7 +164,7 @@ atuin = "18.29.0"
 aws-cli = { version = "2.44.8", symlink_bins = "true" }
 bat = "0.27.0"
 bob = "4.3.0"
-bottom = "0.16.0"
+bottom = "0.16.1"
 cargo-binstall = "1.31.0"
 claude-code = "2.1.358"
 delta = "0.25.0"
@@ -188,7 +188,7 @@ shellcheck = "0.12.0"
 shfmt = "3.15.0"
 starship = "1.28.1"
 stylua = "2.7.0"
-tombi = "v1.12.6"
+tombi = "v1.12.7"
 tree-sitter = "0.27.3"
 typos = "1.53.0"
 usage = "7.7.0"
@@ -199,7 +199,7 @@ zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
 go = "1.27.5"
 mika = "3.0.0"
-fnox = "v1.54.0"
+fnox = "v1.55.0"
 github-cli = "2.108.0"
 yq = "4.55.1"
 glab = "v1.141.0"
