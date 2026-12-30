@@ -130,7 +130,7 @@ tap_to_click = true
 # let renovate manage the version for mise itself. Note that in a new
 # installation this is a chicken-and-egg issue, so mise will need to be
 # bootstrapped with e.g. homebrew for the first installation.
-"aqua:jdx/mise" = "2026.12.19"
+"aqua:jdx/mise" = "2026.12.20"
 
 # renovate: datasource=crate depName=cargo-nextest
 "cargo:cargo-nextest" = "0.9.154"
@@ -191,7 +191,7 @@ stylua = "2.7.0"
 tombi = "v1.12.8"
 tree-sitter = "0.27.3"
 typos = "1.53.0"
-usage = "7.7.0"
+usage = "7.8.0"
 uv = "0.14.0"
 watchexec = "2.9.1"
 zizmor = "1.33.1"
