@@ -130,7 +130,7 @@ tap_to_click = true
 # let renovate manage the version for mise itself. Note that in a new
 # installation this is a chicken-and-egg issue, so mise will need to be
 # bootstrapped with e.g. homebrew for the first installation.
-"aqua:jdx/mise" = "2026.12.20"
+"aqua:jdx/mise" = "2026.12.21"
 
 # renovate: datasource=crate depName=cargo-nextest
 "cargo:cargo-nextest" = "0.9.154"
@@ -153,7 +153,7 @@ tap_to_click = true
 "github:reteps/dockerfmt" = "1.0.0"
 "github:tekumara/typos-lsp" = "v0.1.59"
 "npm:@fsouza/prettierd" = "0.29.0"
-"npm:oxlint" = "1.99.0"
+"npm:oxlint" = "1.100.0"
 "npm:oxlint-tsgolint" = "7.1.2000"
 "npm:typescript" = "7.1.2"
 "npm:yaml-language-server" = "2.0.0"
@@ -172,11 +172,11 @@ dotenv-linter = "4.0.0"
 fd = "10.5.2"
 fzf = "0.77.0"
 gitleaks = "8.30.1"
-hadolint = "2.17.0"
+hadolint = "2.18.0"
 hyperfine = "2.0.0"
 jq = "1.8.2"
 lazydocker = "0.25.2"
-lychee = "0.24.2"
+lychee = "0.25.0"
 oxfmt = "0.75.0"
 ripgrep = { version = "16.0.0", exe = "rg" }
 rtk = "v1.4.0"
@@ -188,12 +188,12 @@ shellcheck = "0.12.0"
 shfmt = "3.15.0"
 starship = "1.28.1"
 stylua = "2.7.0"
-tombi = "v1.12.8"
+tombi = "v1.12.10"
 tree-sitter = "0.27.3"
 typos = "1.53.0"
 usage = "7.8.0"
 uv = "0.14.0"
-watchexec = "2.9.1"
+watchexec = "2.10.0"
 zizmor = "1.33.1"
 zoxide = "0.11.0"
 jouet = { version = "0.0.6", workflow = "release.yml@refs/heads/main" }
