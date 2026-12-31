@@ -176,7 +176,7 @@ hadolint = "2.18.0"
 hyperfine = "2.0.0"
 jq = "1.8.2"
 lazydocker = "0.25.2"
-lychee = "0.25.0"
+lychee = "0.24.2"
 oxfmt = "0.75.0"
 ripgrep = { version = "16.0.0", exe = "rg" }
 rtk = "v1.4.0"
