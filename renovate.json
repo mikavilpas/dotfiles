@@ -36,6 +36,11 @@
       "matchDepNames": ["lychee"],
       "matchJsonata": ["version = '0.25.0'"],
       "minimumReleaseAge": "11 days"
+    },
+    {
+      "description": ["this delta version is missing altogether", "https://github.com/dandavison/delta/releases"],
+      "matchDepNames": ["delta"],
+      "allowedVersions": "!/^0\\.26\\.0$/"
     }
   ]
 }
