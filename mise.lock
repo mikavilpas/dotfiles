@@ -1013,7 +1013,7 @@ url = "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x8
 url_api = "https://api.github.com/repos/Canop/bacon/releases/assets/870741993"
 
 [[tools."github:aaronriekenberg/rust-parallel"]]
-version = "1.26.0"
+version = "v1.26.0"
 backend = "github:aaronriekenberg/rust-parallel"
 specifiers = ["v1.26.0"]
 unsupported_platforms = ["macos-x64"]
@@ -1290,7 +1290,7 @@ url_api = "https://api.github.com/repos/kjanat/actionlint/releases/assets/727138
 provenance = "github-attestations"
 
 [[tools."github:pranshuparmar/witr"]]
-version = "0.5.0"
+version = "v0.5.0"
 backend = "github:pranshuparmar/witr"
 specifiers = ["v0.5.0"]
 
