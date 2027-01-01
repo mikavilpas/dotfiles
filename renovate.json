@@ -29,9 +29,13 @@
       "groupName": "fish-shell"
     },
     {
-      "description": ["https://github.com/watchexec/watchexec/issues/1209"],
-      "matchDepNames": ["watchexec"],
-      "allowedVersions": "!/^2\\.9\\.0/"
+      "description": [
+        "https://github.com/lycheeverse/lychee/issues/2389",
+        "aarch64-apple-darwin binary is missing, disable for a week or so"
+      ],
+      "matchDepNames": ["lychee"],
+      "allowedVersions": "!/^0\\.25\\.00/",
+      "matchJsonata": ["$now() < 2027-01-08T00:00:00Z"]
     }
   ]
 }
