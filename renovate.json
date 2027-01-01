@@ -31,11 +31,11 @@
     {
       "description": [
         "https://github.com/lycheeverse/lychee/issues/2389",
-        "aarch64-apple-darwin binary is missing, disable for a week or so"
+        "aarch64-apple-darwin binary is missing in 0.25.0, give upstream time to add it"
       ],
       "matchDepNames": ["lychee"],
-      "allowedVersions": "!/^0\\.25\\.00/",
-      "matchCurrentAge": "< 7 days"
+      "matchJsonata": ["version = '0.25.0'"],
+      "minimumReleaseAge": "11 days"
     }
   ]
 }
