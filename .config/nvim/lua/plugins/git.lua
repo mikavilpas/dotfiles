@@ -61,6 +61,7 @@ return {
       },
       {
         "<leader>gl",
+        mode = { "n", "v" },
         function()
           local current_file = vim.fn.expand("%")
           require("tsugit").toggle_for_file(current_file, {}, { "--screen-mode", "normal" })
