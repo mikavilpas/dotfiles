@@ -1,0 +1,8 @@
+# mise re-reads every config it has ever loaded. In these folders that makes
+# macOS ask for permission again after each mise update.
+ignored_config_paths = [
+  "~/Desktop",
+  "~/Documents",
+  "~/Downloads",
+  "~/Library/CloudStorage",
+]
