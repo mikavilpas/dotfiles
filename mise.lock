@@ -605,46 +605,46 @@ url = "https://github.com/anthropics/claude-code/releases/download/v2.1.358/clau
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/931991558"
 
 [[tools.delta]]
-version = "0.26.2"
+version = "0.26.3"
 backend = "aqua:dandavison/delta"
-specifiers = ["0.26.2"]
+specifiers = ["0.26.3"]
 unsupported_platforms = ["macos-x64"]
 
 [tools.delta."platforms.linux-arm64"]
-checksum = "sha256:505a95239df7a6fd958d22d4da9849b6873dcb64a73ee7bdec856535d30b5cca"
+checksum = "sha256:55cb094e98d559d1449475dd9309d92e5f24abc1762dcf6e7cc8ea718ec96da1"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/968479003"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969952272"
 
 [tools.delta."platforms.linux-arm64-musl"]
-checksum = "sha256:505a95239df7a6fd958d22d4da9849b6873dcb64a73ee7bdec856535d30b5cca"
+checksum = "sha256:55cb094e98d559d1449475dd9309d92e5f24abc1762dcf6e7cc8ea718ec96da1"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/968479003"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969952272"
 
 [tools.delta."platforms.linux-x64"]
-checksum = "sha256:4a2ed92dcf59d1a067517b2089b18f7c9c03f969c6f2c91649d88448a3fee8fc"
+checksum = "sha256:ed6731aac082ff1007f884aba210a71a846bd2b94e31ddba6d2f7ead9008b916"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/968468836"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969947457"
 
 [tools.delta."platforms.linux-x64-musl"]
-checksum = "sha256:1f7d1d415cf26e880161d6dd5ae622d88e5c9d58a70878e35fb2a66014c3a202"
+checksum = "sha256:b9fb6e6d85b4fa2524b96d9aca47ae3c012de6a0257031a3c64ef368d5380ace"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/968477188"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969944794"
 
 [tools.delta."platforms.macos-arm64"]
-checksum = "sha256:12d904dea46e03a7e096dd22a4cf7ef6d872a5e83e5fe48d14bec9c38d4df14c"
+checksum = "sha256:1b054def8f4fd734720751810576e6f283e8160d352ba12a620ced87c608eecd"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/968474882"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969947955"
 
 [tools.delta."platforms.windows-x64"]
-checksum = "sha256:59b35592bd2ff93a1ca1df3d3a8e7001d69165c07124a817be30aa1720202121"
+checksum = "sha256:84f9f47b4cb8d2bb91f15969af45b76dcf2dfc66645b00beadb1b85dfa572f18"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.26.2/delta-0.26.2-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/968478913"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969947060"
 
 [[tools.dotenv-linter]]
 version = "4.0.0"
